@@ -82,7 +82,7 @@ translate Chinese day14_wolf_start_65a84817:
 translate Chinese day14_wolf_start_a20cefa7:
 
     # "..."
-    ""
+    "..."
 
 # game/script morocco wolf.rpy:51
 translate Chinese day14_wolf_start_02a04b49:
@@ -418,7 +418,7 @@ translate Chinese day14_wolf_start_ee1c068b:
 translate Chinese day14_wolf_start_8337703c_1:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:202
 translate Chinese day14_wolf_start_de4b0596:
@@ -610,7 +610,7 @@ translate Chinese day14_wolf_start_e754678e:
 translate Chinese day14_wolf_start_233bfc5e:
 
     # sailmullein ". . ."
-    sailmullein ""
+    sailmullein "..."
 
 # game/script morocco wolf.rpy:315
 translate Chinese day14_wolf_start_89f9b3fb:
@@ -694,7 +694,7 @@ translate Chinese day14_wolf_start_61599d1e:
 translate Chinese day14_wolf_start_8337703c_2:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:366
 translate Chinese day14_wolf_start_e020aea5:
@@ -790,31 +790,31 @@ translate Chinese day14_wolf_start_4518ba09:
 translate Chinese day14_wolf_start_495ea5ca:
 
     # a "And we're also securely moored in the fair port of Mogador, therefore needing no more than one man for checking we don't float off to sea, yes?"
-    a "而且我们也已安全停泊在摩加多尔这个优良港口，因此只需要一个人检查我们不会漂到海上去，对吧？"
+    a "而且我们也已安全停泊在摩加多尔这个优良港口，因此只需要一个人检查我们不会漂到海上去，是吧？"
 
 # game/script morocco wolf.rpy:406
 translate Chinese day14_wolf_start_9efb4b57_1:
 
     # w "Yes."
-    w ""
+    w "是的。"
 
 # game/script morocco wolf.rpy:410
 translate Chinese day14_wolf_start_ab270a38:
 
     # a "In fact, some would argue even a single man on watch would be in excess, given the constant presence on the ship and the impossibility of a sudden and inexplicable detachment from the pier, yes?"
-    a "事实上，有些人甚至会认为连一个人瞭望都多余，毕竟船上一直有人，也不可能突然莫名其妙地从码头脱离，对吧？"
+    a "事实上，有些人甚至会认为连一个人瞭望都多余，毕竟船上一直有人，也不可能突然莫名其妙地从码头脱离，是吧？"
 
 # game/script morocco wolf.rpy:412
 translate Chinese day14_wolf_start_9efb4b57_2:
 
     # w "Yes."
-    w ""
+    w "是的。"
 
 # game/script morocco wolf.rpy:416
 translate Chinese day14_wolf_start_cf9e6335:
 
     # a "Yes...?"
-    a "是……？"
+    a "是的……？"
 
 # game/script morocco wolf.rpy:420
 translate Chinese day14_wolf_start_26ca5cf7:
@@ -880,7 +880,7 @@ translate Chinese day14_wolf_start_856ffb5b:
 translate Chinese day14_wolf_start_8337703c_3:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:450
 translate Chinese day14_wolf_start_22f4abcf:
@@ -964,7 +964,7 @@ translate Chinese day14_wolf_start_4026fe7a:
 translate Chinese day14_wolf_start_30c0fa90:
 
     # "At first you think he might be waiting for you to say something, but you soon realize he's looking well past you."
-    ""
+    "起初，你觉得他可能在等你说点什么，但是你很快就意识到了他的目光越过了你，看向别处。"
 
 # game/script morocco wolf.rpy:499
 translate Chinese day14_wolf_start_cca26f79:
@@ -1012,7 +1012,7 @@ translate Chinese day14_wolf_start_4fd6bb91:
 translate Chinese day14_wolf_start_8337703c_4:
 
     # w ". . ."
-    w ""
+    w " ..."
 
 # game/script morocco wolf.rpy:526
 translate Chinese day14_wolf_start_4b5fcb45:
@@ -1096,7 +1096,7 @@ translate Chinese day14_wolf_start_d39ee16e:
 translate Chinese day14_wolf_start_8337703c_5:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:566
 translate Chinese day14_wolf_start_d9f6e763:
@@ -1108,7 +1108,7 @@ translate Chinese day14_wolf_start_d9f6e763:
 translate Chinese day14_wolf_start_8337703c_6:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:578
 translate Chinese day14_wolf_start_f0c691a7:
@@ -1198,7 +1198,7 @@ translate Chinese day14_wolf_start_7f5ec5e9:
 translate Chinese day_14_wolf_ruins_e077ac62:
 
     # "You follow him up the pier, past the docks, well into the inner part of the harbor."
-    ""
+    "你跟着他走上栈桥，经过一处处码头，一直深入港湾内侧。"
 
 # game/script morocco wolf.rpy:657
 translate Chinese day_14_wolf_ruins_a5397f77:
@@ -1258,7 +1258,7 @@ translate Chinese day_14_wolf_ruins_dd68269a:
 translate Chinese day_14_wolf_ruins_6a65776e:
 
     # "You nudge people aside, then push, trying to stop just short of shoving.{w} You realize your {i}excuse me, sorry, pardon me{/i}'s are worthless in this foreign land."
-    ""
+    "你侧身把人轻轻挤开，后来干脆直接推搡，尽量克制着不变成猛撞。{w}你意识到，在这片陌生的土地上，那些 {i}借过、抱歉、劳驾{/i}根本毫无用处。"
 
 # game/script morocco wolf.rpy:684
 translate Chinese day_14_wolf_ruins_11293ffb:
@@ -1336,7 +1336,7 @@ translate Chinese day_14_wolf_ruins_6598c187:
 translate Chinese day_14_wolf_ruins_8414259a:
 
     # "You gulp nervously. But at this point, you're tired of being treated like a complete stranger. "
-    ""
+    "你焦虑地咽了口唾沫。可到这了这会儿，你已经厌倦了被当做彻头彻尾的外人。"
 
 # game/script morocco wolf.rpy:744
 translate Chinese day_14_wolf_ruins_b8fe0eaf:
@@ -1354,7 +1354,7 @@ translate Chinese day_14_wolf_ruins_692f97c6:
 translate Chinese day_14_wolf_ruins_ba398fb5:
 
     # "Wolf startles."
-    "Wolf吓了一跳。"
+    "Wolf被吓了一跳。"
 
 # game/script morocco wolf.rpy:760
 translate Chinese day_14_wolf_ruins_9d935d99:
@@ -1366,7 +1366,7 @@ translate Chinese day_14_wolf_ruins_9d935d99:
 translate Chinese day_14_wolf_ruins_4690a4a6:
 
     # "Knuckles connect with your face."
-    ""
+    "拳头狠狠砸在了你的脸上。"
 
 # game/script morocco wolf.rpy:774
 translate Chinese day_14_wolf_ruins_81006887:
@@ -1384,7 +1384,7 @@ translate Chinese day_14_wolf_ruins_a4e92637:
 translate Chinese day_14_wolf_ruins_7dcf718e:
 
     # w "What?"
-    w ""
+    w "什么？"
 
 # game/script morocco wolf.rpy:780
 translate Chinese day_14_wolf_ruins_9306be0d:
@@ -1420,7 +1420,7 @@ translate Chinese day_14_wolf_ruins_5c8a792c:
 translate Chinese day_14_wolf_ruins_4db5cd40:
 
     # "For a second there, you were {i}sure{/i} he was about to introduce his knuckles to your face."
-    "有那么一瞬间，你{i}确信{/i}他要把指关节招呼到你脸上了。"
+    "有那么一瞬间，你{i}确信{/i}他要把拳头招呼到你脸上了。"
 
 # game/script morocco wolf.rpy:799
 translate Chinese day_14_wolf_ruins_2ee4e62d:
@@ -1444,7 +1444,7 @@ translate Chinese day_14_wolf_ruins_ceba22d6:
 translate Chinese day_14_wolf_ruins_875ce35a:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:807
 translate Chinese day_14_wolf_ruins_349fddf2:
@@ -1540,7 +1540,7 @@ translate Chinese day_14_wolf_ruins_64cd1717:
 translate Chinese day_14_wolf_ruins_8ad632ae:
 
     # "You knew you could probably never be able to best him in a fight. You didn't realize, up until now, how one-sided that beatdown would be."
-    ""
+    "你早知道真打起来，你大概率赢不了他。可直到此刻你才明白，这场殴打会是如此一边倒的碾压。"
 
 # game/script morocco wolf.rpy:845
 translate Chinese day_14_wolf_ruins_9ef26f9f:
@@ -1582,7 +1582,7 @@ translate Chinese day_14_wolf_ruins_ef761465:
 translate Chinese day_14_wolf_ruins_0d04128e:
 
     # w "..."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:864
 translate Chinese day_14_wolf_ruins_4e4b3a2b:
@@ -1870,19 +1870,19 @@ translate Chinese day_14_wolf_ruins_a2134e69:
 translate Chinese day_14_wolf_ruins_3aa8d651:
 
     # "Wolf raises an eyebrow."
-    "Wolf挑起眉梢"
+    "Wolf挑起眉梢。"
 
 # game/script morocco wolf.rpy:996
 translate Chinese day_14_wolf_ruins_7dcf718e_1:
 
     # w "What?"
-    w ""
+    w "什么？"
 
 # game/script morocco wolf.rpy:1000
 translate Chinese day_14_wolf_ruins_e8763d15:
 
     # p "Nothing."
-    p "没什么"
+    p "没什么。"
 
 # game/script morocco wolf.rpy:1004
 translate Chinese day_14_wolf_ruins_74c73241:
@@ -1972,7 +1972,7 @@ translate Chinese day_14_wolf_ruins_bb693538:
 translate Chinese day_14_wolf_ruins_e240cf19:
 
     # p "Nothing. Just thinking about, uh... {w}Never mind."
-    p ""
+    p "没什么。我只是想着，呃...{w}不管了。"
 
 # game/script morocco wolf.rpy:1050
 translate Chinese day_14_wolf_ruins_aacf25c8:
@@ -2194,7 +2194,7 @@ translate Chinese day_14_wolf_ruins_bfe1cce6:
 translate Chinese day_14_wolf_ruins_71da5ad7:
 
     # p "I mean, that clearly wasn't the point of this... exercise."
-    p "的目的。"
+    p "我的意思是，显然，这并不是这场较量的本意。"
 
 # game/script morocco wolf.rpy:1170
 translate Chinese day_14_wolf_ruins_9647e62c:
@@ -2374,7 +2374,7 @@ translate Chinese day_14_wolf_ruins_3f4090e2:
 translate Chinese day_14_wolf_ruins_bb693538_1:
 
     # w "... What?"
-    w ""
+    w "...什么？"
 
 # game/script morocco wolf.rpy:1260
 translate Chinese day_14_wolf_ruins_c10511b9:
@@ -2398,7 +2398,7 @@ translate Chinese day_14_wolf_ruins_63b8fa1e:
 translate Chinese day_14_wolf_ruins_8337703c:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:1272
 translate Chinese day_14_wolf_ruins_fa97472d:
@@ -2620,7 +2620,7 @@ translate Chinese day_14_wolf_ruins_03e4832e:
 translate Chinese day_14_wolf_ruins_8337703c_1:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:1391
 translate Chinese day_14_wolf_ruins_418541c3:
@@ -2758,7 +2758,7 @@ translate Chinese day_14_wolf_ruins_376dc32f:
 translate Chinese day_14_wolf_ruins_8337703c_2:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:1443
 translate Chinese day_14_wolf_ruins_905cec35:
@@ -3196,7 +3196,7 @@ translate Chinese day_14_wolf_ruins_bc21695c:
 translate Chinese day_14_wolf_ruins_6764dccc:
 
     # "It takes you a few seconds to realize you're lying down on a hard floor."
-    ""
+    "过了好几秒你才反应过来，自己正躺在坚硬的地板上。"
 
 # game/script morocco wolf.rpy:1627
 translate Chinese day_14_wolf_ruins_837bd980:
@@ -3328,13 +3328,13 @@ translate Chinese day_14_wolf_ruins_4b128782:
 translate Chinese day_14_wolf_ruins_8b6d5087:
 
     # p "Wolf?"
-    p ""
+    p "Wolf？"
 
 # game/script morocco wolf.rpy:1677
 translate Chinese day_14_wolf_ruins_7dcf718e_2:
 
     # w "What?"
-    w ""
+    w "什么？"
 
 # game/script morocco wolf.rpy:1679
 translate Chinese day_14_wolf_ruins_9ccf95ab:
@@ -3358,7 +3358,7 @@ translate Chinese day_14_wolf_ruins_a2ea5cfe:
 translate Chinese day_14_wolf_ruins_8337703c_3:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:1687
 translate Chinese day_14_wolf_ruins_a9f1e27f:
@@ -3376,7 +3376,7 @@ translate Chinese day_14_wolf_ruins_0d3bae85:
 translate Chinese day_14_wolf_ruins_2b36b7ba_1:
 
     # p "I won't. Promise."
-    p ""
+    p "我不会的。我保证。"
 
 # game/script morocco wolf.rpy:1693
 translate Chinese day_14_wolf_ruins_d523c4cf:
@@ -3394,7 +3394,7 @@ translate Chinese day_14_wolf_ruins_8960b4c9:
 translate Chinese day_14_wolf_ruins_8534ca42:
 
     # ". . ."
-    ""
+    "..."
 
 # game/script morocco wolf.rpy:1701
 translate Chinese day_14_wolf_ruins_a8f69b55:
@@ -3478,7 +3478,7 @@ translate Chinese day_14_wolf_ruins_9d39d640:
 translate Chinese day_14_wolf_ruins_8534ca42_1:
 
     # ". . ."
-    ""
+    "..."
 
 # game/script morocco wolf.rpy:1729
 translate Chinese day_14_wolf_ruins_00c939a3:
@@ -3526,7 +3526,7 @@ translate Chinese day_14_wolf_ruins_2469db5d:
 translate Chinese day_14_wolf_ruins_8534ca42_2:
 
     # ". . ."
-    ""
+    "..."
 
 # game/script morocco wolf.rpy:1748
 translate Chinese day_14_wolf_ruins_74e0333e:
@@ -3790,7 +3790,7 @@ translate Chinese day_14_wolf_ruins_bdefbcc3:
 translate Chinese day_14_wolf_ruins_9c2aa349:
 
     # p "I, uh..."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:1867
 translate Chinese day_14_wolf_ruins_00223427:
@@ -3826,7 +3826,7 @@ translate Chinese day_14_wolf_ruins_436b26b2:
 translate Chinese day_14_wolf_ruins_8337703c_4:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:1881
 translate Chinese day_14_wolf_ruins_e695669f:
@@ -3886,7 +3886,7 @@ translate Chinese day_14_wolf_ruins_30527d28:
 translate Chinese day_14_wolf_ruins_300701d2:
 
     # p "I..."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:1903
 translate Chinese day_14_wolf_ruins_45ce95be:
@@ -3910,7 +3910,7 @@ translate Chinese day_14_wolf_ruins_600623ba:
 translate Chinese day_14_wolf_ruins_8337703c_5:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:1911
 translate Chinese day_14_wolf_ruins_40dfcfc7:
@@ -3946,7 +3946,7 @@ translate Chinese day_14_wolf_ruins_149ffe5c:
 translate Chinese day_14_wolf_ruins_8337703c_6:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:1923
 translate Chinese day_14_wolf_ruins_7b481cc6:
@@ -4222,7 +4222,7 @@ translate Chinese day_14_wolf_ruins_92adf7cd:
 translate Chinese day_14_wolf_ruins_0d04128e_1:
 
     # w "..."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2034
 translate Chinese day_14_wolf_ruins_f967e19c:
@@ -4330,7 +4330,7 @@ translate Chinese day_14_wolf_ruins_cca7e978:
 translate Chinese day_14_wolf_ruins_73017248:
 
     # w ". . . ?"
-    w ""
+    w "...？"
 
 # game/script morocco wolf.rpy:2081
 translate Chinese day_14_wolf_ruins_6e56d912:
@@ -4342,7 +4342,7 @@ translate Chinese day_14_wolf_ruins_6e56d912:
 translate Chinese day_14_wolf_ruins_8337703c_7:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2089
 translate Chinese day_14_wolf_ruins_9bb0c7ae:
@@ -4456,13 +4456,13 @@ translate Chinese day_14_wolf_ruins_9a0d4d44:
 translate Chinese day_14_wolf_ruins_8337703c_8:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2175
 translate Chinese day_14_wolf_ruins_b7e760b8_1:
 
     # p "And..."
-    p ""
+    p "还有..."
 
 # game/script morocco wolf.rpy:2177
 translate Chinese day_14_wolf_ruins_6b954122:
@@ -4474,13 +4474,13 @@ translate Chinese day_14_wolf_ruins_6b954122:
 translate Chinese day_14_wolf_ruins_35e2ec77_1:
 
     # "{cps=2}. . .{/cps}"
-    ""
+    "{cps=2}...{/cps}"
 
 # game/script morocco wolf.rpy:2227
 translate Chinese day_14_wolf_ruins_0d04128e_2:
 
     # w "..."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2234
 translate Chinese day_14_wolf_ruins_6a4a0c51:
@@ -4678,7 +4678,7 @@ translate Chinese day_14_wolf_ruins_4b813ae6:
 translate Chinese day_14_wolf_ruins_8534ca42_3:
 
     # ". . ."
-    ""
+    "..."
 
 # game/script morocco wolf.rpy:2317
 translate Chinese day_14_wolf_ruins_598566bf:
@@ -4726,7 +4726,7 @@ translate Chinese day_14_wolf_ruins_1abf38c3:
 translate Chinese day_14_wolf_ruins_7858ebe6_1:
 
     # p "Uh..."
-    p ""
+    p "呃..."
 
 # game/script morocco wolf.rpy:2339
 translate Chinese day_14_wolf_ruins_8a09436f:
@@ -4840,7 +4840,7 @@ translate Chinese day_14_wolf_ruins_c2d496f8:
 translate Chinese day_14_wolf_ruins_c8ea8a4a:
 
     # p "..."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:2384
 translate Chinese day_14_wolf_ruins_f79102de:
@@ -4864,85 +4864,85 @@ translate Chinese day_14_wolf_ruins_55c73d04:
 translate Chinese day_14_wolf_ruins_436b26b2_1:
 
     # p "I don't understand you, Wolf."
-    p ""
+    p "我真的理解不了你，Wolf。"
 
 # game/script morocco wolf.rpy:2392
 translate Chinese day_14_wolf_ruins_8337703c_9:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2394
 translate Chinese day_14_wolf_ruins_e695669f_1:
 
     # p "I don't understand why you're like this."
-    p ""
+    p "我不懂你为什么要这样。"
 
 # game/script morocco wolf.rpy:2398
 translate Chinese day_14_wolf_ruins_765f871c_1:
 
     # p "I'm not stupid, you know?"
-    p ""
+    p "我不蠢，你知道吗？"
 
 # game/script morocco wolf.rpy:2400
 translate Chinese day_14_wolf_ruins_bedf0eeb_1:
 
     # p "Back then, something caused the way you lashed out at me that day."
-    p ""
+    p "那时候，一定是有什么原因，才让你那天对我大发雷霆。"
 
 # game/script morocco wolf.rpy:2402
 translate Chinese day_14_wolf_ruins_bdd25c87_1:
 
     # p "And today, something caused you practically fleeing through the harbor."
-    p ""
+    p "而今天，也一定是有什么事，才让你几乎是仓皇逃离港湾。"
 
 # game/script morocco wolf.rpy:2404
 translate Chinese day_14_wolf_ruins_33601eb4_1:
 
     # p "Sorry, I mean... I don't think there's anything wrong with you."
-    p ""
+    p "抱歉，我的意思是...我不觉得你有什么问题。"
 
 # game/script morocco wolf.rpy:2406
 translate Chinese day_14_wolf_ruins_af6013b1_1:
 
     # p "You're smart. You always seem to know what to do or how to react."
-    p ""
+    p "你很机智。你似乎总是能知道该做什么，或者该怎么应对。"
 
 # game/script morocco wolf.rpy:2408
 translate Chinese day_14_wolf_ruins_503994dc_1:
 
     # p "Your world is clearly far larger than mine."
-    p ""
+    p "你的世界，显然远比我的辽阔。"
 
 # game/script morocco wolf.rpy:2410
 translate Chinese day_14_wolf_ruins_f75347fd_1:
 
     # p "But you behave like you're afraid of sharing it with anyone else."
-    p ""
+    p "可你却表现得仿佛害怕把这份天地分享给任何人。"
 
 # game/script morocco wolf.rpy:2412
 translate Chinese day_14_wolf_ruins_30527d28_1:
 
     # w "Why do you even care?"
-    w ""
+    w "你又何必在意呢？"
 
 # game/script morocco wolf.rpy:2414
 translate Chinese day_14_wolf_ruins_300701d2_1:
 
     # p "I..."
-    p ""
+    p "我..."
 
 # game/script morocco wolf.rpy:2416
 translate Chinese day_14_wolf_ruins_45ce95be_1:
 
     # p "I care because you do."
-    p ""
+    p "我在意，是因为你在意。"
 
 # game/script morocco wolf.rpy:2418
 translate Chinese day_14_wolf_ruins_f7c0c0e9:
 
     # p "You... I don't know, saved my life might be too far. But... "
-    p ""
+    p "你...我也说不清楚，说你救了我都命好像有点言过其实。但是..."
 
 # game/script morocco wolf.rpy:2420
 translate Chinese day_14_wolf_ruins_fae1e6e1:
@@ -4966,7 +4966,7 @@ translate Chinese day_14_wolf_ruins_edad3f4d:
 translate Chinese day_14_wolf_ruins_8337703c_10:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2428
 translate Chinese day_14_wolf_ruins_d7ba8d7d:
@@ -4984,49 +4984,49 @@ translate Chinese day_14_wolf_ruins_a6343b42:
 translate Chinese day_14_wolf_ruins_40dfcfc7_1:
 
     # p "I think... {w}I think deep down, you care."
-    p ""
+    p "我觉得...{w}我觉得在心底深处，你是在意的。"
 
 # game/script morocco wolf.rpy:2434
 translate Chinese day_14_wolf_ruins_1a427001_1:
 
     # p "I don't know if it's because of me specifically, or because we're crew."
-    p ""
+    p "我不知道，这份在意，究竟是单单为我，还是只是因为我们是同船的伙伴。"
 
 # game/script morocco wolf.rpy:2436
 translate Chinese day_14_wolf_ruins_863cdcbd_1:
 
     # p "On the far side of the world, only able to rely on each other."
-    p ""
+    p "远在天涯海角，我们只能互相依靠。"
 
 # game/script morocco wolf.rpy:2438
 translate Chinese day_14_wolf_ruins_5cf8574e_1:
 
     # p "I think you care. But it's like you're forcing yourself not to."
-    p ""
+    p "我觉得你在意。但你却像是在逼着自己不去在意。"
 
 # game/script morocco wolf.rpy:2440
 translate Chinese day_14_wolf_ruins_149ffe5c_1:
 
     # p "And I don't know what to make of that."
-    p ""
+    p "而我实在看不懂这到底是为什么。"
 
 # game/script morocco wolf.rpy:2442
 translate Chinese day_14_wolf_ruins_8337703c_11:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2444
 translate Chinese day_14_wolf_ruins_7b481cc6_1:
 
     # "Wolf is silent."
-    ""
+    "Wolf沉默着。"
 
 # game/script morocco wolf.rpy:2446
 translate Chinese day_14_wolf_ruins_e332e84f_1:
 
     # "He stares at the water, ripples reflecting a distorted version of his face."
-    ""
+    "他凝望着水面，涟漪映出一张扭曲的、属于他的脸。"
 
 # game/script morocco wolf.rpy:2448
 translate Chinese day_14_wolf_ruins_3c7f3526:
@@ -5182,7 +5182,7 @@ translate Chinese day_14_wolf_ruins_e012aaab:
 translate Chinese day_14_wolf_ruins_6186867a_1:
 
     # "You nod."
-    ""
+    "你点了点头。"
 
 # game/script morocco wolf.rpy:2525
 translate Chinese day_14_wolf_ruins_ecf88b3b:
@@ -5248,7 +5248,7 @@ translate Chinese day_14_wolf_ruins_3d82df83:
 translate Chinese day_14_wolf_ruins_c8ea8a4a_1:
 
     # p "..."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:2549
 translate Chinese day_14_wolf_ruins_624d294e:
@@ -5338,7 +5338,7 @@ translate Chinese day_14_wolf_ruins_707534fb:
 translate Chinese day_14_wolf_ruins_f1d90117:
 
     # w "Hmm?"
-    w ""
+    w "嗯？"
 
 # game/script morocco wolf.rpy:2585
 translate Chinese day_14_wolf_ruins_5bc4cd9a:
@@ -5368,7 +5368,7 @@ translate Chinese day_14_wolf_ruins_b3fe7ca7:
 translate Chinese day_14_wolf_ruins_0d04128e_3:
 
     # w "..."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2595
 translate Chinese day_14_wolf_ruins_ec76642e:
@@ -5404,7 +5404,7 @@ translate Chinese day_14_wolf_ruins_4aecdd4e:
 translate Chinese day_14_wolf_ruins_c8ea8a4a_2:
 
     # p "..."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:2607
 translate Chinese day_14_wolf_ruins_4f571819:
@@ -5416,7 +5416,7 @@ translate Chinese day_14_wolf_ruins_4f571819:
 translate Chinese day_14_wolf_ruins_16b8cb94:
 
     # "Silence."
-    "死寂般的沉默"
+    "死寂般的沉默。"
 
 # game/script morocco wolf.rpy:2613
 translate Chinese day_14_wolf_ruins_eb27d380:
@@ -5488,7 +5488,7 @@ translate Chinese day_14_wolf_ruins_a7dcaa47:
 translate Chinese day_14_wolf_ruins_16b58d0e:
 
     # w "More than just \"This person should die.\""
-    w ""
+    w "不止是单纯觉得“这个人该死。”"
 
 # game/script morocco wolf.rpy:2639
 translate Chinese day_14_wolf_ruins_0b447ecb:
@@ -5518,13 +5518,13 @@ translate Chinese day_14_wolf_ruins_bbafa4f5:
 translate Chinese day_14_wolf_ruins_9ef77e3b_1:
 
     # "You swallow."
-    ""
+    "你吞了吞口水。"
 
 # game/script morocco wolf.rpy:2650
 translate Chinese day_14_wolf_ruins_e8c4180a:
 
     # "A certain officer comes to mind. {w}But just as you think back to the humiliation he inflicted upon you, you realize you wouldn't push things that far."
-    ""
+    "你脑中浮现出某个军官的身影。{w}可就在你回想他施加于你的种种羞辱时，你意识到，自己并不会做到那般地步。"
 
 # game/script morocco wolf.rpy:2652
 translate Chinese day_14_wolf_ruins_64094d0d:
@@ -5596,7 +5596,7 @@ translate Chinese day_14_wolf_ruins_df305c60:
 translate Chinese day_14_wolf_ruins_8337703c_12:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2680
 translate Chinese day_14_wolf_ruins_26368ad3:
@@ -5632,7 +5632,7 @@ translate Chinese day_14_wolf_ruins_9fdb57f4:
 translate Chinese day_14_wolf_ruins_875ce35a_1:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:2694
 translate Chinese day_14_wolf_ruins_c1cd0cb1:
@@ -5656,7 +5656,7 @@ translate Chinese day_14_wolf_ruins_4c73707a:
 translate Chinese day_14_wolf_ruins_8337703c_13:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2704
 translate Chinese day_14_wolf_ruins_3c2db802:
@@ -5776,7 +5776,7 @@ translate Chinese day_14_wolf_ruins_6e4e4a22:
 translate Chinese day_14_wolf_ruins_f9595cda:
 
     # w "People. They're hard."
-    w "人群。他们很坚硬。"
+    w "人群。他们很坚强。"
 
 # game/script morocco wolf.rpy:2753
 translate Chinese day_14_wolf_ruins_a7b5db93:
@@ -5812,7 +5812,7 @@ translate Chinese day_14_wolf_ruins_b2febc3f:
 translate Chinese day_14_wolf_ruins_cb64e404:
 
     # "And..."
-    ""
+    "并且..."
 
 # game/script morocco wolf.rpy:2765
 translate Chinese day_14_wolf_ruins_a2f7dde1:
@@ -5962,7 +5962,7 @@ translate Chinese day_14_wolf_ruins_c48c969b:
 translate Chinese day_14_wolf_ruins_8337703c_14:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2821
 translate Chinese day_14_wolf_ruins_9995d350:
@@ -5986,19 +5986,19 @@ translate Chinese day_14_wolf_ruins_d9890ba5:
 translate Chinese day_14_wolf_ruins_8337703c_15:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2831
 translate Chinese day_14_wolf_ruins_875ce35a_2:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:2833
 translate Chinese day_14_wolf_ruins_8337703c_16:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2837
 translate Chinese day_14_wolf_ruins_4dd2a8bb:
@@ -6016,7 +6016,7 @@ translate Chinese day_14_wolf_ruins_2c4de430:
 translate Chinese day_14_wolf_ruins_875ce35a_3:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:2843
 translate Chinese day_14_wolf_ruins_4f2c4a73:
@@ -6088,7 +6088,7 @@ translate Chinese day_14_wolf_ruins_5b2fbc4b:
 translate Chinese day_14_wolf_ruins_923162c1:
 
     # w "So..."
-    w ""
+    w "所以..."
 
 # game/script morocco wolf.rpy:2881
 translate Chinese day_14_wolf_ruins_23181cf6:
@@ -6106,7 +6106,7 @@ translate Chinese day_14_wolf_ruins_ddb2b728:
 translate Chinese day_14_wolf_ruins_9c2aa349_1:
 
     # p "I, uh..."
-    p ""
+    p "我，呃..."
 
 # game/script morocco wolf.rpy:2887
 translate Chinese day_14_wolf_ruins_12cd3a24:
@@ -6172,7 +6172,7 @@ translate Chinese day_14_wolf_ruins_35eeb8ff:
 translate Chinese day_14_wolf_ruins_0d04128e_4:
 
     # w "..."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:2914
 translate Chinese day_14_wolf_ruins_72b2323f:
@@ -6310,7 +6310,7 @@ translate Chinese day_14_wolf_ruins_dfd80610:
 translate Chinese day_14_wolf_ruins_bb8e4b4e:
 
     # a "..."
-    a ""
+    a "..."
 
 # game/script morocco wolf.rpy:3008
 translate Chinese day_14_wolf_ruins_cfedecf4:
@@ -6352,7 +6352,7 @@ translate Chinese day_14_wolf_ruins_2883274c:
 translate Chinese day_14_wolf_ruins_8ea5ec61:
 
     # p "Nothing sir, I was just a little..."
-    p ""
+    p "没有，长官，我只是有一点..."
 
 # game/script morocco wolf.rpy:3024
 translate Chinese day_14_wolf_ruins_e777ebc7:
@@ -6442,7 +6442,7 @@ translate Chinese day_14_wolf_ruins_eed947f0:
 translate Chinese day_14_wolf_ruins_26c8c55e:
 
     # a ". . ."
-    a ""
+    a "..."
 
 # game/script morocco wolf.rpy:3068
 translate Chinese day_14_wolf_ruins_ee548023:
@@ -6472,7 +6472,7 @@ translate Chinese day_14_wolf_ruins_68f06682:
 translate Chinese day_14_wolf_ruins_43ec7abc:
 
     # p "Thank you, sir."
-    p "谢谢您，长官"
+    p "谢谢您，长官。"
 
 # game/script morocco wolf.rpy:3083
 translate Chinese day_14_wolf_ruins_8a9a9a9b:
@@ -6520,7 +6520,7 @@ translate Chinese day_14_wolf_ruins_2f818a3f:
 translate Chinese day_14_wolf_ruins_f5928b22:
 
     # p "No, sir."
-    p ""
+    p "不会的，长官。"
 
 # game/script morocco wolf.rpy:3111
 translate Chinese day_14_wolf_ruins_83160c31:
@@ -6532,7 +6532,7 @@ translate Chinese day_14_wolf_ruins_83160c31:
 translate Chinese day_14_wolf_ruins_c8ea8a4a_3:
 
     # p "..."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:3115
 translate Chinese day_14_wolf_ruins_0b6dad4f:
@@ -6682,19 +6682,19 @@ translate Chinese day_14_wolf_ruins_2f835378:
 translate Chinese day_14_wolf_ruins_875ce35a_4:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:3197
 translate Chinese day_14_wolf_ruins_8337703c_17:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:3199
 translate Chinese day_14_wolf_ruins_26c8c55e_1:
 
     # a ". . ."
-    a ""
+    a "..."
 
 # game/script morocco wolf.rpy:3201
 translate Chinese day_14_wolf_ruins_526a4307:
@@ -6706,13 +6706,13 @@ translate Chinese day_14_wolf_ruins_526a4307:
 translate Chinese day_14_wolf_ruins_8337703c_18:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:3207
 translate Chinese day_14_wolf_ruins_26c8c55e_2:
 
     # a ". . ."
-    a ""
+    a "..."
 
 # game/script morocco wolf.rpy:3211
 translate Chinese day_14_wolf_ruins_972929f0:
@@ -6832,7 +6832,7 @@ translate Chinese day_14_wolf_ruins_f735ecac:
 translate Chinese day_14_wolf_ruins_5bd513fc:
 
     # w "Other than drowning him in the harbor? No."
-    w ""
+    w "除了把他沉进港湾里淹死之外？没有。"
 
 # game/script morocco wolf.rpy:3269
 translate Chinese day_14_wolf_ruins_ee5f2242:
@@ -6844,7 +6844,7 @@ translate Chinese day_14_wolf_ruins_ee5f2242:
 translate Chinese day_14_wolf_ruins_8337703c_19:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:3275
 translate Chinese day_14_wolf_ruins_872850e7:
