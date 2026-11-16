@@ -15166,7 +15166,7 @@ translate Chinese day16_afterplan_da1e95d4:
 translate Chinese day16_afterplan_678a3beb:
 
     # "He's surrounding himself with guards and official-looking bureaucrats, or so you assume."
-    "他身边围着护卫，还有一些看着像官员的人，至少你是这么猜的。"
+    "他身边围着卫兵，还有一些看着像官员的人，至少你是这么猜的。"
 
 # game/script morocco wolf.rpy:7532
 translate Chinese day16_afterplan_c84704e6:
@@ -15424,31 +15424,31 @@ translate Chinese day16_afterplan_00d2c303:
 translate Chinese day16_afterplan_1c46599d:
 
     # rs "As you can surmise by my helping hands, I was given authorization to search your ship for anything that might help my case. "
-    rs ""
+    rs "你看我带了人手，想必也能猜到，我得到许可搜查贵船，搜集对本案有利的证物。"
 
 # game/script morocco wolf.rpy:7701
 translate Chinese day16_afterplan_2eda5c0d:
 
     # rs "Let's get to that, shall we?"
-    rs ""
+    rs "那我们就进入正题，好吧？"
 
 # game/script morocco wolf.rpy:7703
 translate Chinese day16_afterplan_6d0a6dcd:
 
     # "He gives the guards a signal with his hand."
-    ""
+    "他朝卫兵打了个手势。"
 
 # game/script morocco wolf.rpy:7709
 translate Chinese day16_afterplan_2ea2da1e:
 
     # "They board the Conway without deigning anyone of a single stare. Arthur moves aside."
-    ""
+    "他们登上Conway号，不屑看任何人一眼。Arthur往一旁退开。"
 
 # game/script morocco wolf.rpy:7716
 translate Chinese day16_afterplan_76834361:
 
     # "One of them grabs Wolf's wrists and lifts them up. Another starts searching him thoroughly and aggressively."
-    ""
+    "其中一名卫兵抓住Wolf的手腕，把他的胳膊抬起来。另一个随即粗暴地对他仔细搜身。"
 
 # game/script morocco wolf.rpy:7718
 translate Chinese day16_afterplan_b14ae9ed:
