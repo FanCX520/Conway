@@ -15454,193 +15454,193 @@ translate Chinese day16_afterplan_76834361:
 translate Chinese day16_afterplan_b14ae9ed:
 
     # "He sticks his hands under his shirt, in his breeches, with complete disregard for any sense of personal space. Wolf lets him without a single sign of discomfort."
-    ""
+    "他把手伸进Wolf的衬衣、裤腰里搜查，全然不顾半点私人边界。沃尔夫任由他搜，脸上没有一丝不适。"
 
 # game/script morocco wolf.rpy:7722
 translate Chinese day16_afterplan_06a873a6:
 
     # "He only flinches when he pulls out the fife. {w}And flinches even harder when it's tossed aside, bouncing over the deck. But says nothing."
-    ""
+    "直到对方掏出那支横笛时，他才猛然一震。{w}而横笛被随手扔开、在甲板上弹滚的那一刻，他更是浑身一紧。但什么也没说。"
 
 # game/script morocco wolf.rpy:7730
 translate Chinese day16_afterplan_5f763d0e:
 
     # "The guard barks something you don't understand to René. He replies angrily in French, looking at Arthur."
-    ""
+    "卫兵对着René吼了几句，你没听明白。René用法语怒气冲冲地回话，看向Arthur。"
 
 # game/script morocco wolf.rpy:7732
 translate Chinese day16_afterplan_47883d02:
 
     # "He says something drily in response. The guards hurry down into the ship."
-    ""
+    "他冷淡地回了一句。卫兵们连忙下到船舱里去。"
 
 # game/script morocco wolf.rpy:7734
 translate Chinese day16_afterplan_6d42b604:
 
     # "They come back a few minutes later with Wolf's bag. {w}They rip it open, spreading its contents all over the deck."
-    ""
+    "他们几分钟后回来了，拿着Wolf的包。{w}他们直接把包撕开，里面的东西散落了一地。"
 
 # game/script morocco wolf.rpy:7736
 translate Chinese day16_afterplan_13311e13:
 
     # "And they don't find the coin."
-    ""
+    "但他们没有找到硬币。"
 
 # game/script morocco wolf.rpy:7738
 translate Chinese day16_afterplan_2a8b6059:
 
     # "Minutes pass as they search. But... they don't seem to find anything of interest. Just clothes, random leftover scraps ships biscuits, nothing out of the ordinary."
-    ""
+    "他们搜查了几分钟。但...他们似乎没有找到任何可疑的东西。只有衣服，零碎的船用硬饼干，并无异常。"
 
 # game/script morocco wolf.rpy:7740
 translate Chinese day16_afterplan_31efc335:
 
     # "Part of you takes notice of how exceedingly anonymous Wolf's belongings are. Makes sense. {w}Another part is starting to understand that the more time they spend filtering through his things, the clearer it gets that there's nothing they can use."
-    ""
+    "你心里留意到，沃尔夫的随身物品普通得毫无辨识度。这也说得通。{w}而你同时渐渐意识到，他们翻查得越久，就越能明白，这里找不到任何能拿来治他的把柄。"
 
 # game/script morocco wolf.rpy:7742
 translate Chinese day16_afterplan_e045e9e0:
 
     # "And Arthur isn't letting that momentum stall."
-    ""
+    "Arthur也没让这股有利的势头停下来。"
 
 # game/script morocco wolf.rpy:7751
 translate Chinese day16_afterplan_8b7ab685:
 
     # a "Apparently, we are being pestered by a {i}private{/i} individual attempting to enact justice on behalf of a foreign power, with no available proof whatsoever."
-    a ""
+    a "显然，我们正被一个{i}私人身份{/i}的人纠缠，他要替外邦势力执行裁决，却拿不出任何证据。"
 
 # game/script morocco wolf.rpy:7753
 translate Chinese day16_afterplan_1fb31039:
 
     # a "We are civilized people or am I mistaken? And that means we follow the rule of law with the need to produce the required evidence rather than mere accusations."
-    a ""
+    a "我们都是文明人，没说错吧？这就意味着，我们应当依法办事，必须拿出确凿的证据，而不是仅凭一面之词指控他人。"
 
 # game/script morocco wolf.rpy:7755
 translate Chinese day16_afterplan_c0425de0:
 
     # "A member of the crowd translates into the ear of the closest and most important-looking official. {w}Arthur speaks slowly, making sure each of his words makes it through the language barrier."
-    ""
+    "人群中有一人凑到那位看起来地位最高的官员耳边，低声翻译。{w}Arthur说得很慢，确保他的每一个词都能跨越语言障碍传到对方耳中。"
 
 # game/script morocco wolf.rpy:7759
 translate Chinese day16_afterplan_ff9e0e66:
 
     # a "Is this what Mogador has to offer to merchant ships passing through? Petty bullies trying to will wild flights of fancy into existence?"
-    a ""
+    a "难道Mogador就是这样对待途径此地的商船吗？任由蛮横小人凭着凭空臆想，硬把无稽之谈当成事实？"
 
 # game/script morocco wolf.rpy:7761
 translate Chinese day16_afterplan_a2a12253:
 
     # a "I shall have to inform the captain that this port may not be as condusive to foreign trade as the Sultan promised the world. And he shall have to inform the company and government.{w} We would rather our ships find more... receptive trading partners, I believe."
-    a ""
+    a "我得告知船长，这座港口的通商环境，恐怕并不像苏丹向世人许诺的那样适合对外贸易。船长再通报给商行与本国官府。{w}依我看，我们宁愿让船只去寻找更...愿意接纳我们的贸易伙伴。"
 
 # game/script morocco wolf.rpy:7765
 translate Chinese day16_afterplan_9d7f806c:
 
     # "The murmurs turn a darker shade of shocked. Hurried words in a language you can't speak."
-    ""
+    "人群的窃窃私语里，惊惶更重了几分。人们语速急促地说着你听不懂的话。"
 
 # game/script morocco wolf.rpy:7774
 translate Chinese day16_afterplan_78c5e1e6:
 
     # "René tries to quell the doubts, certainly talking to the officials about how Arthur must be bluffing. They don't seem impressed."
-    ""
+    "René试图平息众人的疑虑，不停向官员辩解，说亚瑟一定是在虚张声势。但官员们无动于衷。"
 
 # game/script morocco wolf.rpy:7776
 translate Chinese day16_afterplan_85850f41:
 
     # "There's some polite back-and-forth in a language you don't know. Then some more French that you can't make out. Then..."
-    ""
+    "他们用你听不懂的语言客气地来回争辩。接着又说了几句法语，你依旧听不明白。然后..."
 
 # game/script morocco wolf.rpy:7778
 translate Chinese day16_afterplan_5700d611:
 
     # "René starts getting some unkind looks from the bureaucrats."
-    ""
+    "官员们看向René的眼神，变得冷淡不悦。"
 
 # game/script morocco wolf.rpy:7780
 translate Chinese day16_afterplan_8111199a:
 
     # "They exchange a few words with him. He replies with a huffy tone, then with barely restrained anger."
-    ""
+    "他们和他交谈了几句。他先是气鼓鼓地回话，随后怒火几乎按捺不住。"
 
 # game/script morocco wolf.rpy:7782
 translate Chinese day16_afterplan_dbb2e0d8:
 
     # "The officials reply with polite but clearly adverse tones. {w}They're keeping it civil, but they're clearly more and more cross."
-    ""
+    "官员客气地回应，但语气明显带着反对。{w}他们维持着表面的体面，可怒意越来越藏不住了。"
 
 # game/script morocco wolf.rpy:7786
 translate Chinese day16_afterplan_b1b6a913:
 
     # "Until one of them start shouting at René. And then the dam breaks."
-    ""
+    "直到一名官员开口斥责René。紧接着，局面彻底失控。"
 
 # game/script morocco wolf.rpy:7795
 translate Chinese day16_afterplan_d0496a05:
 
     # p "Should we..."
-    p ""
+    p "我们应该..."
 
 # game/script morocco wolf.rpy:7799
 translate Chinese day16_afterplan_8aab924d:
 
     # a "No. Let it play out."
-    a ""
+    a "别。静观其变。"
 
 # game/script morocco wolf.rpy:7808
 translate Chinese day16_afterplan_def3c4a4:
 
     # "You can't tell what's happening, but you can tell that René is getting a very informal earful from some very angry people of power."
-    ""
+    "你听不清他们在吵什么，但能看出来，René正在被几位手握权势的人狠狠训斥。"
 
 # game/script morocco wolf.rpy:7815
 translate Chinese day16_afterplan_8f53b793:
 
     # "His irate tone is quickly replaced by bewilderment and a hint of pleading, but to no avail."
-    ""
+    "他原先愤怒的语气很快变成茫然，还带上一丝恳求，可毫无用处。"
 
 # game/script morocco wolf.rpy:7817
 translate Chinese day16_afterplan_0af27bbd:
 
     # "Soon, the public officials all leave—not all at once, but once again, it only takes one to turn the tide against the snake."
-    ""
+    "很快，官员们纷纷离去 —— 他们并非一同动身，但只要有一人带头，局势就已经对这条蛇不利了。"
 
 # game/script morocco wolf.rpy:7819
 translate Chinese day16_afterplan_6303534b:
 
     # "He remains there on the pier, along with a handful of confused guards."
-    ""
+    "他独自留在码头上，身边只剩几个茫然无措的卫兵。"
 
 # game/script morocco wolf.rpy:7827
 translate Chinese day16_afterplan_f6311a58:
 
     # a "Mr. Serrault..."
-    a ""
+    a "Serrault先生..."
 
 # game/script morocco wolf.rpy:7831
 translate Chinese day16_afterplan_f9ccad9d:
 
     # rs "What! What do you want!?"
-    rs ""
+    rs "什么！你们想要什么！？"
 
 # game/script morocco wolf.rpy:7835
 translate Chinese day16_afterplan_43d4f2ac:
 
     # a "Are you familiar with the Netherlands?"
-    a ""
+    a "你熟悉尼德兰吗？"
 
 # game/script morocco wolf.rpy:7839
 translate Chinese day16_afterplan_14e17fb6:
 
     # rs "I... What are you trying to..."
-    rs ""
+    rs "我...你想干什么..."
 
 # game/script morocco wolf.rpy:7843
 translate Chinese day16_afterplan_1b294228:
 
     # a "Fascinating country, that one. Besieged by tidal waves, its people have for centuries held steadfast against the encroaching water and fought back with wild fervor, willing arable land into being through sheer persistence and genius."
-    a ""
+    a "那是个很了不起的国度。饱受海潮侵袭，那里的人们数百年来始终坚守，对抗步步紧逼的海水。他们满怀狂热奋力抗争，凭着坚韧与智慧，硬生生造出可供耕种的土地。"
 
 # game/script morocco wolf.rpy:7845
 translate Chinese day16_afterplan_7352285b:
@@ -15670,7 +15670,7 @@ translate Chinese day16_afterplan_0fa85751:
 translate Chinese day16_afterplan_03e6e4f0:
 
     # rs ". . ."
-    rs ""
+    rs "..."
 
 # game/script morocco wolf.rpy:7859
 translate Chinese day16_afterplan_beb17707:
@@ -15784,13 +15784,13 @@ translate Chinese day16_afterplan_8965b6ec:
 translate Chinese day16_afterplan_8534ca42:
 
     # ". . ."
-    ""
+    "..."
 
 # game/script morocco wolf.rpy:7921
 translate Chinese day16_afterplan_dedea76c:
 
     # ". . . . ."
-    ""
+    "....."
 
 # game/script morocco wolf.rpy:7923
 translate Chinese day16_afterplan_ab88a0ea:
