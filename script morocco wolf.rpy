@@ -15604,7 +15604,7 @@ translate Chinese day16_afterplan_8f53b793:
 translate Chinese day16_afterplan_0af27bbd:
 
     # "Soon, the public officials all leave—not all at once, but once again, it only takes one to turn the tide against the snake."
-    "很快，官员们纷纷离去 —— 他们并非一同动身，但只要有一人带头，局势就已经对这条蛇不利了。"
+    "很快，官员们纷纷离去——他们并非一同动身，但只要有一人带头，局势就已经对这条蛇不利了。"
 
 # game/script morocco wolf.rpy:7819
 translate Chinese day16_afterplan_6303534b:
@@ -15844,421 +15844,421 @@ translate Chinese day16_afterplan_676033e3:
 translate Chinese day16_afterplan_0f6f4fdd:
 
     # "He walks back to where the fife fell during his frisking, picking it up and slipping it into his breeches."
-    ""
+    "他走回方才搜身时横笛掉落的地方，捡起笛子，塞进裤裆。"
 
 # game/script morocco wolf.rpy:7962
 translate Chinese day16_afterplan_126e27d1:
 
     # "Then, slowly, he picks his clothes and the pieces of his bag up."
-    ""
+    "然后，他缓缓地捡起散落的衣服和包的碎片。"
 
 # game/script morocco wolf.rpy:7967
 translate Chinese day16_afterplan_442b33a0:
 
     # "Then he heads below deck."
-    ""
+    "而后，他走近舱内。"
 
 # game/script morocco wolf.rpy:7969
 translate Chinese day16_afterplan_5544ad19:
 
     # rs "{i}Putain...{/i}"
-    rs ""
+    rs "{i}妈的...{/i}"
 
 # game/script morocco wolf.rpy:7976
 translate Chinese day16_afterplan_006b7257:
 
     # "René looks at you, then at Arthur, then back at you again. You can see endless fantasies of violence playing out behind his eyes."
-    ""
+    "René看了看你，然后看了看Arthur，然后又看向了你。你看得出，无数施暴的念头正在他眼底盘旋。"
 
 # game/script morocco wolf.rpy:7981
 translate Chinese day16_afterplan_a0efc8c2:
 
     # "But, no matter how hard he wills it, reality writes its terms in much stronger ink. {w}He spits on the wooden pier and, finally, storms off without attempting a theatrical goodbye."
-    ""
+    "可任凭他心中如何渴求，现实落笔的定论，终究墨色深重，难以篡改。{w}他往木质码头啐了一口，最后愤然离去，没有上演任何故作姿态的道别。"
 
 # game/script morocco wolf.rpy:7985
 translate Chinese day16_afterplan_9b9af47f:
 
     # "Arthur nods."
-    ""
+    "Arthur点了点头。"
 
 # game/script morocco wolf.rpy:7994
 translate Chinese day16_afterplan_b13f170e:
 
     # a "And that is that, recruit. Curtain call."
-    a ""
+    a "到此为止了，新兵。幕落。"
 
 # game/script morocco wolf.rpy:7998
 translate Chinese day16_afterplan_d4a13919:
 
     # a "I would recommend avoiding heading into town for the rest of our stay after what you just did. I wouldn't put it past Mr. Serrault to pull some dirty tricks, but as long as you and Mr. Hvidt remain around the docks and piers, things should be fine."
-    a ""
+    a "我劝你，在咱们停留的余下时日里，别进城了。经你刚才这么一闹，Serrault先生难保不会耍阴招。不过只要你和Hvidt先生待在码头一带，就不会出事。"
 
 # game/script morocco wolf.rpy:8000
 translate Chinese day16_afterplan_ab6c4394:
 
     # a "And aboard the {i}Conway{/i}, of course. You'll always enjoy safety here."
-    a ""
+    a "当然，{i}Conway号{/i}上也是。在这里，你始终是安全的。"
 
 # game/script morocco wolf.rpy:8004
 translate Chinese day16_afterplan_41140ec0:
 
     # "The sun is finally making its way up the edge of the world. The first few lazy sailors—enjoying the last few days of idleness they can afford before resuming their duty—are starting to crowd the deck."
-    ""
+    "朝阳终于攀上天际的边缘。几名闲散的水手——趁着重执勤务前仅剩的几日清闲——慢悠悠登上甲板，渐渐聚了过来。"
 
 # game/script morocco wolf.rpy:8006
 translate Chinese day16_afterplan_ad4a3533:
 
     # "They're none the wiser, you think. That they came this close to losing one of their own. {w}Laughter, banter, a few very sparse orders start to fill the air."
-    ""
+    "他们一无所知，你心里暗想。方才他们差一点，就要失去同伴了。{w}笑语、打趣，寥寥几道简短的口令，渐渐漫在空气里。"
 
 # game/script morocco wolf.rpy:8008
 translate Chinese day16_afterplan_196b0f2b:
 
     # "Arthur, lost in thought, idly follows their moves with his eyes."
-    ""
+    "Arthur陷入沉思，漫不经心地看着他们往来走动。"
 
 # game/script morocco wolf.rpy:8010
 translate Chinese day16_afterplan_7de6438e:
 
     # "Then he focuses back to you, as if only now noticing you're still standing beside him."
-    ""
+    "而后他收回思绪看向你，仿佛直到此刻才发觉，你还站在他身侧。"
 
 # game/script morocco wolf.rpy:8016
 translate Chinese day16_afterplan_8eb8a656:
 
     # a "Yes, recruit? Anything you need?"
-    a ""
+    a "咋了，新兵？你需要什么吗？"
 
 # game/script morocco wolf.rpy:8018
 translate Chinese day16_afterplan_875ce35a:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:8020
 translate Chinese day16_afterplan_98720c2f:
 
     # p "Sir?"
-    p ""
+    p "长官？"
 
 # game/script morocco wolf.rpy:8022
 translate Chinese day16_afterplan_fa5a3fd9:
 
     # a "What is it?"
-    a ""
+    a "咋了？"
 
 # game/script morocco wolf.rpy:8024
 translate Chinese day16_afterplan_3df6972f:
 
     # p "You knew about the coin all along."
-    p ""
+    p "你自始至终都知道那枚硬币的事。"
 
 # game/script morocco wolf.rpy:8028
 translate Chinese day16_afterplan_a4e6b72e:
 
     # a "Runt... I'm the first mate. I have decades of sailing experience."
-    a ""
+    a "小鬼...我是大副。在海上闯荡几十年了。"
 
 # game/script morocco wolf.rpy:8030
 translate Chinese day16_afterplan_e3ae3b5e:
 
     # a "I spent coins from countries whose name you can't pronounce in ports you will never even hear about."
-    a ""
+    a "我用过各式各样异国的钱币，它们所属的邦国、停泊的口岸，你连名字都闻所未闻。"
 
 # game/script morocco wolf.rpy:8032
 translate Chinese day16_afterplan_d513d3ec:
 
     # a "I knew that was a French coin since the first time he held it."
-    a ""
+    a "他第一次拿出那枚钱币时，我就认出这是法兰西的钱币了。"
 
 # game/script morocco wolf.rpy:8034
 translate Chinese day16_afterplan_40f3d1a3:
 
     # p "But...{w} If you knew, then why the ruse?"
-    p ""
+    p "但是...{w}你既然早就知道，又为何要设这个局？"
 
 # game/script morocco wolf.rpy:8036
 translate Chinese day16_afterplan_6b7e4b02:
 
     # "Arthur sighs. It's a deep, almost rumbling sound."
-    ""
+    "Arthur叹了口气。一声沉厚的叹息，几乎带着隆隆的低响。"
 
 # game/script morocco wolf.rpy:8038
 translate Chinese day16_afterplan_1372cc2f:
 
     # a "Because, as important as rules and regulations are, there is more to being crew than following them."
-    a ""
+    a "虽说规章必不可缺，可船员的本分，远不止循规蹈矩而已。"
 
 # game/script morocco wolf.rpy:8040
 translate Chinese day16_afterplan_998a086b:
 
     # a "I chose to trust in Mr. Hvidt, and he in turn chose to trust in me. But he also chose to trust in {i}you{/i}."
-    a ""
+    a "我选择相信Hvidt先生，他也相信我。但他也选择了相信{i}你{/i}。"
 
 # game/script morocco wolf.rpy:8044
 translate Chinese day16_afterplan_fd7beca7:
 
     # a "I had to see for myself that his trust was well-earned."
-    a ""
+    a "我得亲自确认，他这份信任没有托付错人。"
 
 # game/script morocco wolf.rpy:8048
 translate Chinese day16_afterplan_c1735f71:
 
     # a "I was curious to see if he wasn't a fool for trusting you."
-    a ""
+    a "我也好奇，他信任你，到底是不是一时糊涂。"
 
 # game/script morocco wolf.rpy:8050
 translate Chinese day16_afterplan_bb5cfde1:
 
     # p "But... I still don't understand."
-    p ""
+    p "但...我还是不理解。"
 
 # game/script morocco wolf.rpy:8052
 translate Chinese day16_afterplan_323cbf67:
 
     # p "Why go through all the trouble of setting this up? Why not just tell him to toss the coin overboard, and... and that's it?"
-    p ""
+    p "何苦费这么大周折布这个局？为何不直接叫他把硬币丢进海里，一了百了？"
 
 # game/script morocco wolf.rpy:8057
 translate Chinese day16_afterplan_075d282a:
 
     # a "Runt?"
-    a ""
+    a "小鬼？"
 
 # game/script morocco wolf.rpy:8059
 translate Chinese day16_afterplan_061e5381:
 
     # p "Yes?"
-    p ""
+    p "咋了？"
 
 # game/script morocco wolf.rpy:8061
 translate Chinese day16_afterplan_7422a161:
 
     # a "I believe this belongs to Mr. Hvidt."
-    a ""
+    a "我觉得，这是Hvidt的东西。"
 
 # game/script morocco wolf.rpy:8065
 translate Chinese day16_afterplan_e2e6e265:
 
     # "It's... the coin. French king, hole and all. Almost comically tiny, in Arthur's large hands. {w}He had it the whole time."
-    ""
+    "是...这枚硬币。法兰西国王的头像，带着穿孔，一应俱全。在Arthur宽大的手掌里，它小得近乎滑稽。{w}原来，这东西一直在他手上。"
 
 # game/script morocco wolf.rpy:8067
 translate Chinese day16_afterplan_545019a6:
 
     # "You swallow as he places it in your palm."
-    ""
+    "他把钱币放到你掌心时，你喉头一紧。"
 
 # game/script morocco wolf.rpy:8069
 translate Chinese day16_afterplan_be3fd392:
 
     # a "Bring it to him."
-    a ""
+    a "把这个给他。"
 
 # game/script morocco wolf.rpy:8071
 translate Chinese day16_afterplan_1c7b3d0f:
 
     # a "That will be all."
-    a ""
+    a "别的不必多说了。"
 
 # game/script morocco wolf.rpy:8073
 translate Chinese day16_afterplan_98720c2f_1:
 
     # p "Sir?"
-    p ""
+    p "长官？"
 
 # game/script morocco wolf.rpy:8077
 translate Chinese day16_afterplan_29f73c33:
 
     # a "I'm warning you, runt. My temper has been ground {i}very{/i} short this morning."
-    a ""
+    a "我警告你，小鬼。我今天早上的耐心，{i}已经{/i}磨得所剩无几了。"
 
 # game/script morocco wolf.rpy:8079
 translate Chinese day16_afterplan_4bae719f:
 
     # a "{i}Weigh your next line carefully.{/i}"
-    a ""
+    a "{i}好好斟酌你下一句话。{/i}"
 
 # game/script morocco wolf.rpy:8081
 translate Chinese day16_afterplan_875ce35a_1:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:8083
 translate Chinese day16_afterplan_db1f5e1a:
 
     # p "Why?"
-    p ""
+    p "为什么？"
 
 # game/script morocco wolf.rpy:8085
 translate Chinese day16_afterplan_26c8c55e:
 
     # a ". . ."
-    a ""
+    a "..."
 
 # game/script morocco wolf.rpy:8087
 translate Chinese day16_afterplan_674f5053:
 
     # "The years weigh heavily on his face."
-    ""
+    "岁月的重担沉沉压在他脸上。"
 
 # game/script morocco wolf.rpy:8089
 translate Chinese day16_afterplan_4a1b4a99:
 
     # "For a second, you catch a glimpse of all the miles of foam and waves that accumulated on Arthur's back. But it's just a glimpse."
-    ""
+    "刹那之间，你仿佛看见，无数浪涛航程都沉甸甸压在Arthur肩头。可这一瞥，转瞬即逝。"
 
 # game/script morocco wolf.rpy:8091
 translate Chinese day16_afterplan_640371d8:
 
     # a "Maybe one day you will understand."
-    a ""
+    a "或许有朝一日，你会明白的。"
 
 # game/script morocco wolf.rpy:8095
 translate Chinese day16_afterplan_6aa47ef3:
 
     # a "Until then... Enjoy what little of your shore leave you have left. And try not to bother me anymore."
-    a ""
+    a "在那之前...好好享受余下不多的停泊假期吧。别再来烦我了。"
 
 # game/script morocco wolf.rpy:8099
 translate Chinese day16_afterplan_de87b5b3:
 
     # a "You're dismissed."
-    a ""
+    a "解散吧。"
 
 # game/script morocco wolf.rpy:8116
 translate Chinese day16_afterplan_087b12a3:
 
     # p "It's over."
-    p ""
+    p "结束了。"
 
 # game/script morocco wolf.rpy:8118
 translate Chinese day16_afterplan_c8509b23:
 
     # "The insides of the Conway are quiet. Most sailors being out and about, drinking booze and visiting new places, make for a pretty solitary ship."
-    ""
+    "Conway号舱内一片寂静。大多数水手都外出了，或是喝酒，或是逛新鲜地方，整艘船因此显得格外冷清。"
 
 # game/script morocco wolf.rpy:8120
 translate Chinese day16_afterplan_821dc2aa:
 
     # "It fits Wolf well."
-    ""
+    "这般氛围，倒是很合Wolf。"
 
 # game/script morocco wolf.rpy:8122
 translate Chinese day16_afterplan_9b95af7d:
 
     # w "So it is. It's over."
-    w ""
+    w "是啊。一切都结束了。"
 
 # game/script morocco wolf.rpy:8124
 translate Chinese day16_afterplan_4af5ec6e:
 
     # p "I'm glad. Things were getting a bit too tense up there. {w}I can't wait to return to worrying about... bilge water and ropes, or whatever they'll make us do next."
-    p ""
+    p "我很开心。刚才那阵气氛实在太紧绷。{w}我巴不得接下来只需要操心...舱底污水、缆绳，或是其他指派给我们的活计。"
 
 # game/script morocco wolf.rpy:8126
 translate Chinese day16_afterplan_9a526f1d:
 
     # p "And, uh..."
-    p ""
+    p "还有，呃..."
 
 # game/script morocco wolf.rpy:8129
 translate Chinese day16_afterplan_95646dad:
 
     # "You fish the coin out of your breeches."
-    ""
+    "你从裤袋里摸出那枚硬币。"
 
 # game/script morocco wolf.rpy:8131
 translate Chinese day16_afterplan_30edf5a7:
 
     # p "This is yours."
-    p ""
+    p "这是你的。"
 
 # game/script morocco wolf.rpy:8133
 translate Chinese day16_afterplan_8337703c_1:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:8138
 translate Chinese day16_afterplan_e017191e:
 
     # "Wolf takes it without saying a word. He holds it in his paw, looking at it with no expressed emotion."
-    ""
+    "Wolf一言不发，接过钱币。他用宽大的手掌托着它，凝视着，面上看不出一丝情绪。"
 
 # game/script morocco wolf.rpy:8140
 translate Chinese day16_afterplan_26ebf7a3:
 
     # w "So that's where it disappeared to."
-    w ""
+    w "原来这就是它消失的缘由。"
 
 # game/script morocco wolf.rpy:8142
 translate Chinese day16_afterplan_4dd2a6af:
 
     # p "Arthur said it might be a risk.{w} Well, he didn't exactly say that. I put two and two together and figured there was {i}something{/i} I could do to help."
-    p ""
+    p "Arthur提过这可能有风险。{w}不过，他并没有直白点明。我自己琢磨一番，想到我可以做点{i}什么{/i}来帮上忙。"
 
 # game/script morocco wolf.rpy:8144
 translate Chinese day16_afterplan_8eeeed3c:
 
     # "Wolf says nothing. He just stares at the coin."
-    ""
+    "Wolf什么也没说。他只是看着这枚硬币。"
 
 # game/script morocco wolf.rpy:8146
 translate Chinese day16_afterplan_aa210b47:
 
     # p "I... didn't expect you to lie to him about your name, back then. I thought he'd earned your trust. Or at least your respect."
-    p ""
+    p "我...没想到你那时会对他隐瞒真名。我原以为，他已经赢得了你的信任，至少也该获得你的敬重。"
 
 # game/script morocco wolf.rpy:8150
 translate Chinese day16_afterplan_08ae85e2:
 
     # w "I didn't lie."
-    w ""
+    w "我没有撒谎。"
 
 # game/script morocco wolf.rpy:8152
 translate Chinese day16_afterplan_8d004f41:
 
     # w "The name on those papers, that wasn't me. Not anymore."
-    w ""
+    w "那些文件上的名字，已经不再属于我了。"
 
 # game/script morocco wolf.rpy:8154
 translate Chinese day16_afterplan_5538b734:
 
     # p "That's word games. You know what I mean."
-    p ""
+    p "这只是文字游戏。你明白我的意思。"
 
 # game/script morocco wolf.rpy:8158
 translate Chinese day16_afterplan_ad4abc2d:
 
     # w "If you say so."
-    w ""
+    w "随你这么说吧。"
 
 # game/script morocco wolf.rpy:8160
 translate Chinese day16_afterplan_ff46a0d3:
 
     # w "Whatever happened in the past... I'm not that person anymore. Hearing that name has become too painful."
-    w ""
+    w "无论昔日发生过什么...过去的那个我早已不复存在。听到那个名字，对我来说过于煎熬。"
 
 # game/script morocco wolf.rpy:8162
 translate Chinese day16_afterplan_4962b747:
 
     # w "My name is Wolf. I'm another face in a crowd. That's all there is to me, and that's all I want there to be."
-    w ""
+    w "我是Wolf。我只是人群里一个不起眼的面孔。这就是我的全部，也正是我想要的全部。"
 
 # game/script morocco wolf.rpy:8166
 translate Chinese day16_afterplan_881eac99:
 
     # p "Was Wolf the best you could come up with?"
-    p ""
+    p "你就只能想到Wolf这个名字吗？"
 
 # game/script morocco wolf.rpy:8168
 translate Chinese day16_afterplan_9c9f27f9:
 
     # "His eyes suddenly target you."
-    ""
+    "他猛地抬眼看向你。"
 
 # game/script morocco wolf.rpy:8170
 translate Chinese day16_afterplan_1bd00e36:
