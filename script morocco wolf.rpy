@@ -16612,19 +16612,19 @@ translate Chinese day16_morocco_wolf_not_a_date_aa381b3c:
 translate Chinese day16_morocco_wolf_not_a_date_0a53e4f1:
 
     # "The two of you dive into the hustle and bustle of the docks."
-    ""
+    "你们二人走进喧闹熙攘的码头人群里。"
 
 # game/script morocco wolf.rpy:8384
 translate Chinese day16_morocco_wolf_not_a_date_2ab181c4:
 
     # "Early as it is, the piers and narrow alleys are already filled with sailors and merchants handling wares of various provenance."
-    ""
+    "天色尚早，码头与窄巷里就已经挤满水手和商贩，忙着打理来自四面八方的货物。"
 
 # game/script morocco wolf.rpy:8386
 translate Chinese day16_morocco_wolf_not_a_date_b440b94b:
 
     # "You and Wolf mix with the crowd, paying careful attention not to stray too far from where the Conway is anchored."
-    ""
+    "你和Wolf混在人群里，留心着不远离Conway号停泊的位置。"
 
 # game/script morocco wolf.rpy:8388
 translate Chinese day16_morocco_wolf_not_a_date_9a9a4d0e:
@@ -20162,7 +20162,7 @@ translate Chinese strings:
 
     # game/script morocco wolf.rpy:2240
     old "\"I... Where am I?...What happened?\""
-    new ""
+    new "我...我在哪？...发生了什么？"
 
     # game/script morocco wolf.rpy:3591
     old "Ask if you can sit next to him"
@@ -20242,7 +20242,7 @@ translate Chinese strings:
 
     # game/script morocco wolf.rpy:7663
     old "\"... Who, me?\""
-    new ""
+    new "...谁，我？"
 
     # game/script morocco wolf.rpy:7669
     old "\"I have no clue what's going on here.\""
