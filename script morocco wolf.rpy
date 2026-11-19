@@ -16246,7 +16246,7 @@ translate Chinese day16_afterplan_ff46a0d3:
 translate Chinese day16_afterplan_4962b747:
 
     # w "My name is Wolf. I'm another face in a crowd. That's all there is to me, and that's all I want there to be."
-    w "我是Wolf。我只是人群里一个不起眼的面孔。这就是我的全部，也正是我想要的全部。"
+    w "我是Wolf。我只是人群里一个不起眼的人。这就是我的全部，也正是我想要的全部。"
 
 # game/script morocco wolf.rpy:8166
 translate Chinese day16_afterplan_881eac99:
@@ -16264,349 +16264,349 @@ translate Chinese day16_afterplan_9c9f27f9:
 translate Chinese day16_afterplan_1bd00e36:
 
     # p "I'm just saying. It's very...{w} on-the-nose."
-    p ""
+    p "我只是说。这名字太...{w}直白了。"
 
 # game/script morocco wolf.rpy:8172
 translate Chinese day16_afterplan_07e50d8e:
 
     # w "That's what makes it work."
-    w ""
+    w "正因如此，它才合适。"
 
 # game/script morocco wolf.rpy:8174
 translate Chinese day16_afterplan_fef196e9:
 
     # p "It's what makes it obvious. Could have gone with... Bob."
-    p ""
+    p "要的就是这种直白。我也可以叫...Bob。"
 
 # game/script morocco wolf.rpy:8176
 translate Chinese day16_afterplan_5ca3d823:
 
     # p "No? Jebediah perhaps?"
-    p ""
+    p "不喜欢？那Jebediah呢？"
 
 # game/script morocco wolf.rpy:8180
 translate Chinese day16_afterplan_36eb56d7:
 
     # "He snarls, his eyes having returned to the coin already."
-    ""
+    "他闷哼一声，目光重新落回那枚钱币上。"
 
 # game/script morocco wolf.rpy:8182
 translate Chinese day16_afterplan_28bbd7c3:
 
     # "You take the hint."
-    ""
+    "你识趣地闭了嘴。"
 
 # game/script morocco wolf.rpy:8186
 translate Chinese day16_afterplan_8337703c_2:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:8188
 translate Chinese day16_afterplan_40f6e308:
 
     # w "I owe Arthur. And... {w}I owe you."
-    w ""
+    w "我欠Arthur一份人情。还有...我也欠你的。"
 
 # game/script morocco wolf.rpy:8190
 translate Chinese day16_afterplan_1023c7be:
 
     # w "Not used to saying it. But... thank you. I owe you."
-    w ""
+    w "我向来不说这种话。但是...谢谢你。我欠你的。"
 
 # game/script morocco wolf.rpy:8192
 translate Chinese day16_afterplan_59016c19:
 
     # "You smile. A hint of sweetness, at last? Facade coming crumbling down?"
-    ""
+    "你笑了。终于透出一丝暖意？莫非这层伪装快要崩塌了？"
 
 # game/script morocco wolf.rpy:8196
 translate Chinese day16_afterplan_81608c29:
 
     # w "Hmm..."
-    w ""
+    w "嗯..."
 
 # game/script morocco wolf.rpy:8198
 translate Chinese day16_afterplan_35743654:
 
     # w "Don't like how it feels. {w}How can I pay you back? I don't want any debts."
-    w ""
+    w "这种滋味可不好受。我该如何报答你？我不愿欠下人情。"
 
 # game/script morocco wolf.rpy:8200
 translate Chinese day16_afterplan_f6f8449e:
 
     # "Your smile turns into a chuckle. There's the Wolf you know."
-    ""
+    "你脸上的笑意变成一声轻笑。这才是你认识的Wolf。"
 
 # game/script morocco wolf.rpy:8202
 translate Chinese day16_afterplan_87eec5f2:
 
     # "Emotionally closed off, and aggressively so. But... Something's different about it, this time. {w}There's a—"
-    ""
+    "他素来把心绪紧锁，拒人于千里。可这一回，又有些不一样。{w}仿佛有一丝——"
 
 # game/script morocco wolf.rpy:8204
 translate Chinese day16_afterplan_f9ee2b26:
 
     # "Suddenly your stomach makes its presence known. Loudly."
-    ""
+    "突然你的肚子咕咕作响，动静不小。"
 
 # game/script morocco wolf.rpy:8206
 translate Chinese day16_afterplan_2d50ae18:
 
     # p "Well... Arthur recommended to stay either on the Conway or near the docks until we sail off again."
-    p ""
+    p "好吧...Arthur嘱咐过，在启航之前，我们要么待在Conway号上，要么就在码头附近活动。"
 
 # game/script morocco wolf.rpy:8208
 translate Chinese day16_afterplan_c9715a11:
 
     # p "I'm thinking... how about breakfast at the port's inn?"
-    p ""
+    p "我在想...要不我们去港口的客栈吃早饭？"
 
 # game/script morocco wolf.rpy:8212
 translate Chinese day16_afterplan_1b983fe7:
 
     # w "Breakfast?"
-    w ""
+    w "吃早饭？"
 
 # game/script morocco wolf.rpy:8214
 translate Chinese day16_afterplan_d0632b35:
 
     # p "Yeah, breakfast. I haven't had a bite since yesterday afternoon, the least you can do is buy me breakfast."
-    p ""
+    p "嗯，早饭。我昨天下午开始就没吃任何东西了，至少你可以请我吃早餐吧。"
 
 # game/script morocco wolf.rpy:8218
 translate Chinese day16_afterplan_45e31acb:
 
     # p "And no funny business. No dice or cards to weasel yourself out of it or steal my food again."
-    p ""
+    p "并且，你不能耍花招。别再拿骰子纸牌耍滑赖账，或者抢我的东西吃。"
 
 # game/script morocco wolf.rpy:8222
 translate Chinese day16_afterplan_7826d57d:
 
     # p "And don't try to cheap out on me. I know your wage. It's the same as mine."
-    p ""
+    p "也别想着抠抠搜搜地糊弄我。我清楚你的薪饷，跟我的一样。"
 
 # game/script morocco wolf.rpy:8226
 translate Chinese day16_afterplan_cc69e7f0:
 
     # w "... Heh."
-    w ""
+    w "...嘿。"
 
 # game/script morocco wolf.rpy:8230
 translate Chinese day16_afterplan_1591ac19:
 
     # w "Fine, yeah. I'm buying you breakfast. I'm feeling hungry myself, to be honest."
-    w ""
+    w "行行行。我请你吃早饭。说实话，我也饿了。"
 
 # game/script morocco wolf.rpy:8232
 translate Chinese day16_afterplan_f35479ca:
 
     # w "Don't expect me to stick around much for the rest of the day, though. But yeah, breakfast. I'll do that."
-    w ""
+    w "不过别指望我今天余下时间都陪着你。但早饭没问题，我请。"
 
 # game/script morocco wolf.rpy:8236
 translate Chinese day16_afterplan_1f24cccf:
 
     # w "But no more singing, do you understand?"
-    w ""
+    w "但是你不许再唱歌了，懂吗？"
 
 # game/script morocco wolf.rpy:8238
 translate Chinese day16_afterplan_c8ac3a01:
 
     # p "Not one peep. Only because it's you though, I'm already feeling the urge."
-    p ""
+    p "一声都不出。也就对你才肯答应，我这会儿都按捺不住想一展歌喉了。"
 
 # game/script morocco wolf.rpy:8240
 translate Chinese day16_afterplan_a75faf2f:
 
     # w "I mean it."
-    w ""
+    w "我可是认真的。"
 
 # game/script morocco wolf.rpy:8242
 translate Chinese day16_afterplan_cc911d72:
 
     # p "I know! I'm kidding Wolf. Come on, surely you're better at picking up when I'm joking around by now."
-    p ""
+    p "晓得啦！我逗你的，Wolf。拜托，你该学会分辨我什么时候在开玩笑了。"
 
 # game/script morocco wolf.rpy:8244
 translate Chinese day16_afterplan_8337703c_3:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:8246
 translate Chinese day16_afterplan_98e1d1f8:
 
     # w "I'm just never quite sure with you..."
-    w ""
+    w "我只是从来摸不透你..."
 
 # game/script morocco wolf.rpy:8248
 translate Chinese day16_afterplan_5bc9943d:
 
     # w "Let's head to that inn, then. And..."
-    w ""
+    w "那咱就往客栈那去吧。然后..."
 
 # game/script morocco wolf.rpy:8252
 translate Chinese day16_afterplan_3a688257:
 
     # w "... Wait, are you asking me out?"
-    w ""
+    w "...等等，你这是在约我？"
 
 # game/script morocco wolf.rpy:8254
 translate Chinese day16_afterplan_66333ede:
 
     # "Your stomach grumbles even louder."
-    ""
+    "你的肚子又叫了一声，动静比刚才还大。"
 
 # game/script morocco wolf.rpy:8256
 translate Chinese day16_afterplan_bbdb93b3:
 
     # p "Wolf. {i}Food{/i}. If you're thinking about it that way, that's entirely on you."
-    p ""
+    p "Wolf。{i}只是去吃饭{/i}。你要往那方面想，那就是你自己想多了。"
 
 # game/script morocco wolf.rpy:8260
 translate Chinese day16_afterplan_96c67a17:
 
     # p "Though... I never went and actually repaired your shirt as I said I would. Maybe we could do that as well?"
-    p ""
+    p "不过...之前说好要帮你补衬衫，我一直没动手。要不吃完早饭一并弄了？"
 
 # game/script morocco wolf.rpy:8262
 translate Chinese day16_afterplan_3ba8f9ce:
 
     # w "That doesn't sound like I'd be repaying my debt to you."
-    w ""
+    w "这可不像是我在报答你。"
 
 # game/script morocco wolf.rpy:8264
 translate Chinese day16_afterplan_d4e61355:
 
     # p "Not directly, but what you'd have to do for me to fix it woul-"
-    p ""
+    p "算不上直接报恩，可要我帮你补衣服，你得付出的代价会——"
 
 # game/script morocco wolf.rpy:8270
 translate Chinese day16_afterplan_ea2b4676:
 
     # w "... Oh, shut up."
-    w ""
+    w "...够了，闭嘴。"
 
 # game/script morocco wolf.rpy:8272
 translate Chinese day16_afterplan_7a673c84:
 
     # w "That's what I mean when I say I'm never quite sure... Joking one sentence, being an idiot in another."
-    w ""
+    w "我就是这个意思，我总摸不准你...前一句还在说笑，下一句就开始胡闹。"
 
 # game/script morocco wolf.rpy:8274
 translate Chinese day16_afterplan_d4cde063:
 
     # p "Shhh, Wolf..."
-    p ""
+    p "嘘，Wolf..."
 
 # game/script morocco wolf.rpy:8276
 translate Chinese day16_afterplan_122348cb:
 
     # w "Let's just go."
-    w ""
+    w "咱们走吧。"
 
 # game/script morocco wolf.rpy:8280
 translate Chinese day16_afterplan_fa2a434d:
 
     # w "... Oh, shut up. Let's just go."
-    w ""
+    w "...够了，闭嘴。咱们走吧。"
 
 # game/script morocco wolf.rpy:8286
 translate Chinese day16_afterplan_fa2a434d_1:
 
     # w "... Oh, shut up. Let's just go."
-    w ""
+    w "...够了，闭嘴。咱们走吧。"
 
 # game/script morocco wolf.rpy:8321
 translate Chinese day16_morocco_wolf_not_a_date_f8f5970c:
 
     # "It's a beautiful morning out here on the deck."
-    ""
+    "甲板上，晨光正好。"
 
 # game/script morocco wolf.rpy:8323
 translate Chinese day16_morocco_wolf_not_a_date_9752e964:
 
     # "Not swelteringly hot—not yet, at least. Couple clouds scattered about. A cool wind blows from the sea."
-    ""
+    "不算酷热——至少眼下还没有。天上零散飘着几朵云，海风徐徐，凉意沁人。"
 
 # game/script morocco wolf.rpy:8329
 translate Chinese day16_morocco_wolf_not_a_date_ddc2a4c0:
 
     # "It feels like freedom on your fur."
-    ""
+    "自由的气息拂过你的皮毛。"
 
 # game/script morocco wolf.rpy:8331
 translate Chinese day16_morocco_wolf_not_a_date_e3bc193a:
 
     # "You repress a chuckle. {w}{i}\"Like freedom on my fur\"{/i}? Now you're just being melodramatic."
-    ""
+    "你忍住一声轻笑。{w}{i}“自由拂过皮毛”{/i}？你这也太煽情了。"
 
 # game/script morocco wolf.rpy:8335
 translate Chinese day16_morocco_wolf_not_a_date_3fdfa362:
 
     # w "Pleasant breeze."
-    w ""
+    w "风挺舒服的。"
 
 # game/script morocco wolf.rpy:8341
 translate Chinese day16_morocco_wolf_not_a_date_92e057e4:
 
     # p "Yeah, we're having some good weather today."
-    p ""
+    p "是啊，今天天气真不错。"
 
 # game/script morocco wolf.rpy:8343
 translate Chinese day16_morocco_wolf_not_a_date_7261aca2:
 
     # p "I suppose we had good weather every day we've been here. Maybe I shouldn't be surprised at this point."
-    p ""
+    p "话说我们在这的日子里，天天都是好天气。或许现在我也不应该觉得意外了。"
 
 # game/script morocco wolf.rpy:8347
 translate Chinese day16_morocco_wolf_not_a_date_9095d9d4:
 
     # "Wolf nods. His face shows no emotion, but the approval is perceivable."
-    ""
+    "Wolf点了点头。他面无表情，但可以看出来他认同你。"
 
 # game/script morocco wolf.rpy:8351
 translate Chinese day16_morocco_wolf_not_a_date_4775feef:
 
     # p "It feels like freedom on my fur."
-    p ""
+    p "浑身皮毛都透着一股自在。"
 
 # game/script morocco wolf.rpy:8353
 translate Chinese day16_morocco_wolf_not_a_date_3aa8d651:
 
     # "Wolf raises an eyebrow."
-    ""
+    "Wolf扬了扬眉。"
 
 # game/script morocco wolf.rpy:8355
 translate Chinese day16_morocco_wolf_not_a_date_f2c3caa5:
 
     # w "Freedom in your what?..."
-    w ""
+    w "自在在你的什么上面？..."
 
 # game/script morocco wolf.rpy:8357
 translate Chinese day16_morocco_wolf_not_a_date_785f8d0b:
 
     # p "Fu-"
-    p ""
+    p "毛——"
 
 # game/script morocco wolf.rpy:8361
 translate Chinese day16_morocco_wolf_not_a_date_8ce8a61e:
 
     # w "Never mind..."
-    w ""
+    w "算了，当我没说..."
 
 # game/script morocco wolf.rpy:8363
 translate Chinese day16_morocco_wolf_not_a_date_f6fcc9b7:
 
     # w "Sure. Whatever you say."
-    w ""
+    w "行吧。随你怎么说。"
 
 # game/script morocco wolf.rpy:8368
 translate Chinese day16_morocco_wolf_not_a_date_aa381b3c:
 
     # w "Let's get some breakfast."
-    w ""
+    w "吃早饭去。"
 
 # game/script morocco wolf.rpy:8376
 translate Chinese day16_morocco_wolf_not_a_date_0a53e4f1:
