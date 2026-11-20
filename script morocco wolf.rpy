@@ -16630,223 +16630,223 @@ translate Chinese day16_morocco_wolf_not_a_date_b440b94b:
 translate Chinese day16_morocco_wolf_not_a_date_9a9a4d0e:
 
     # "Smells of spices and sweat and sand and sea salt start to fill the air. The chatter and clattering slowly grows in intensity."
-    ""
+    "空气里飘着香料、汗味、沙土和海盐的味道。人声与器物碰撞的嘈杂，渐渐愈发喧闹。"
 
 # game/script morocco wolf.rpy:8390
 translate Chinese day16_morocco_wolf_not_a_date_209c8908:
 
     # p "So hey... Breakfast! Any idea where to look?"
-    p ""
+    p "话说...咱们的早饭！你可有头绪去哪吃？"
 
 # game/script morocco wolf.rpy:8392
 translate Chinese day16_morocco_wolf_not_a_date_a79133b4:
 
     # "Wolf shrugs while dodging a worker carrying a rather large box."
-    ""
+    "Wolf耸了耸肩，侧身躲开一个扛着大箱子的工人。"
 
 # game/script morocco wolf.rpy:8394
 translate Chinese day16_morocco_wolf_not_a_date_980e3f73:
 
     # w "Look for the first place that catches your eye. I'm not picky."
-    w ""
+    w "随便找一家你看中的，我不挑。"
 
 # game/script morocco wolf.rpy:8396
 translate Chinese day16_morocco_wolf_not_a_date_f39ca2bf:
 
     # "You scan the harbor. Your eyes rest on a building that resembles a place you could reasonably grab a bite at."
-    ""
+    "你环视港口，目光落在一处建筑上，看着像是能落脚吃点东西的地方。"
 
 # game/script morocco wolf.rpy:8400
 translate Chinese day16_morocco_wolf_not_a_date_ff895f7b:
 
     # "You gesture to Wolf, and he follows."
-    ""
+    "你朝Wolf打了个手势，然后他跟过来了。"
 
 # game/script morocco wolf.rpy:8415
 translate Chinese day16_morocco_wolf_not_a_date_ac5d72bd:
 
     # "Inside, the bar—or tavern, you can't really tell—is populated by other sailors and travelers, sporting more European attires than most of the crowds around the place."
-    ""
+    "里头分不清是酒吧还是小酒馆，坐的全是水手和过路客，比起码头别处的人，这里不少人都穿着欧式衣裳。"
 
 # game/script morocco wolf.rpy:8417
 translate Chinese day16_morocco_wolf_not_a_date_0e1c822b:
 
     # "There's a marten behind the counter, a woman. Missing an arm, though it doesn't appear to hinder her much as she fills and hands a mug to another patron."
-    ""
+    "柜台后头是只母貂，缺了一条胳膊，但这并没怎么影响她，她斟好酒，把杯子递给一位客人。"
 
 # game/script morocco wolf.rpy:8426
 translate Chinese day16_morocco_wolf_not_a_date_37166b8f:
 
     # "She spots you coming in, gesturing at you to get closer."
-    ""
+    "她注意到你们进来了，打个手势让你们凑近些。"
 
 # game/script morocco wolf.rpy:8428
 translate Chinese day16_morocco_wolf_not_a_date_9d656414:
 
     # "As you reach the counter, she says something in French."
-    ""
+    "你们走到柜台时，她用法语说了些话。"
 
 # game/script morocco wolf.rpy:8430
 translate Chinese day16_morocco_wolf_not_a_date_f2ed1f65:
 
     # p "Uh, I'm sorry... Breakfast? Brr-eakfast?"
-    p ""
+    p "呃，不好意思...早饭？有——早饭吗？"
 
 # game/script morocco wolf.rpy:8434
 translate Chinese day16_morocco_wolf_not_a_date_9962a018:
 
     # "You mime food going into your mouth with your hand. {w}The marten nods, then grabs a mug and heads for one of the taps."
-    ""
+    "你用手比了个往嘴里送食物的动作。{w}那只貂点了点头，拿起杯子走向酒龙头。"
 
 # game/script morocco wolf.rpy:8436
 translate Chinese day16_morocco_wolf_not_a_date_c2eaf277:
 
     # p "No, no, wait—not beer! Breakfast! Food!"
-    p ""
+    p "不，不，等等——不是酒！早饭！食物！"
 
 # game/script morocco wolf.rpy:8441
 translate Chinese day16_morocco_wolf_not_a_date_53c41885:
 
     # "The woman stops. Wolf smirks."
-    ""
+    "母貂停了下来。Wolf偷偷笑着。"
 
 # game/script morocco wolf.rpy:8443
 translate Chinese day16_morocco_wolf_not_a_date_a1ba0f33:
 
     # w "What, not thirsty?"
-    w ""
+    w "咋了，你不渴？"
 
 # game/script morocco wolf.rpy:8445
 translate Chinese day16_morocco_wolf_not_a_date_3bcef77c:
 
     # p "No! I mean, uh... Breakfast!{w} Nom-nom!"
-    p ""
+    p "不渴！我的意思是，呃...早饭！{w}啊呜啊呜！(英文拟声词，模仿咀嚼东西的声音)"
 
 # game/script morocco wolf.rpy:8453
 translate Chinese day16_morocco_wolf_not_a_date_25afe51c:
 
     # "Wolf gently pushes you aside as the marten raises an eyebrow."
-    ""
+    "貂挑了挑眉，Wolf轻轻把你往旁边拉开。"
 
 # game/script morocco wolf.rpy:8457
 translate Chinese day16_morocco_wolf_not_a_date_6b7a1e27:
 
     # w "Stop making a scene. Just go grab a seat somewhere.{w} I'll handle it. It's my treat."
-    w ""
+    w "别闹笑话了。找位置坐好。{w}交给我。我请客。"
 
 # game/script morocco wolf.rpy:8461
 translate Chinese day16_morocco_wolf_not_a_date_4713fd3f:
 
     # w "What are you getting?"
-    w ""
+    w "你想要吃什么？"
 
 # game/script morocco wolf.rpy:8465
 translate Chinese day16_morocco_wolf_not_a_date_60e31090:
 
     # w "What do you want for breakfast?" nointeract
-    w "" nointeract
+    w "你早饭想吃什么？" nointeract
 
 # game/script morocco wolf.rpy:8473
 translate Chinese day16_morocco_wolf_not_a_date_fc2190de:
 
     # w "Going for something heavier than usual?"
-    w ""
+    w "要不要来点比平时更顶饱的？"
 
 # game/script morocco wolf.rpy:8475
 translate Chinese day16_morocco_wolf_not_a_date_46afbf65:
 
     # p "Hey, no risk of rough seas today. What's in my stomach stays in my stomach."
-    p ""
+    p "嘿，今天不用担心风浪。吃进肚子里的东西，稳得住。"
 
 # game/script morocco wolf.rpy:8479
 translate Chinese day16_morocco_wolf_not_a_date_9e8c6875:
 
     # w "All right. Go get us somewhere to sit, I'll get the food."
-    w ""
+    w "行。你去找位置坐，我来取餐。"
 
 # game/script morocco wolf.rpy:8487
 translate Chinese day16_morocco_wolf_not_a_date_01cd0ec3:
 
     # w "... No need to go cheap. I'm buying."
-    w ""
+    w "...不用挑便宜的，我请客。"
 
 # game/script morocco wolf.rpy:8489
 translate Chinese day16_morocco_wolf_not_a_date_75af9e3b:
 
     # p "It's not that, I'd just... rather have the usual."
-    p ""
+    p "不是那个意思，我只是...还是想吃往常吃的那些。"
 
 # game/script morocco wolf.rpy:8491
 translate Chinese day16_morocco_wolf_not_a_date_aa85bae5:
 
     # p "Well, the usual I would have back home. I think I miss it."
-    p ""
+    p "是我在家常吃的那种。我有点想念了。"
 
 # game/script morocco wolf.rpy:8493
 translate Chinese day16_morocco_wolf_not_a_date_b93fbc19:
 
     # "Wolf looks at you for a few seconds longer than usual."
-    ""
+    "Wolf看着你，目光停留得比平时久一些。"
 
 # game/script morocco wolf.rpy:8497
 translate Chinese day16_morocco_wolf_not_a_date_663c1dae:
 
     # "Then he nods towards the tables."
-    ""
+    "而后，他朝餐桌的方向点了点头。"
 
 # game/script morocco wolf.rpy:8505
 translate Chinese day16_morocco_wolf_not_a_date_0345e33c:
 
     # w "Do you even know what that's like?"
-    w ""
+    w "你真的知道那是什么滋味吗？"
 
 # game/script morocco wolf.rpy:8507
 translate Chinese day16_morocco_wolf_not_a_date_b52ea5a4:
 
     # p "Maybe I enjoy being surprised."
-    p ""
+    p "说不定我就爱这种惊喜。"
 
 # game/script morocco wolf.rpy:8509
 translate Chinese day16_morocco_wolf_not_a_date_9a40ddb1:
 
     # w "That makes one of us."
-    w ""
+    w "也就你是这样。"
 
 # game/script morocco wolf.rpy:8513
 translate Chinese day16_morocco_wolf_not_a_date_7e6ae2ce:
 
     # "He turns towards the marten. You head for the tables."
-    ""
+    "他转身走向那只貂，你则朝餐桌走去。"
 
 # game/script morocco wolf.rpy:8523
 translate Chinese day16_morocco_wolf_not_a_date_36738211:
 
     # "You look for a spot where you can enjoy your food in peace. It's not hard - the tavern isn't particularly populated at this time of the morning."
-    ""
+    "你打算找个清静的位子好好吃饭，这事不难——早上这会儿酒馆没多少客人。"
 
 # game/script morocco wolf.rpy:8525
 translate Chinese day16_morocco_wolf_not_a_date_6fae1ccb:
 
     # "You wonder if it's because you're earlier than the usual crowd, or if the usual crowd eats breakfast before dawn and by now everyone's already hard at work."
-    ""
+    "你心里犯嘀咕，不知道是你们来早了，还是这帮人天没亮就吃完早饭，早就开工去了。"
 
 # game/script morocco wolf.rpy:8529
 translate Chinese day16_morocco_wolf_not_a_date_7e3d9520:
 
     # "Either way, you sit down in a calm corner and wait."
-    ""
+    "不管怎样，你找了个安静的角落坐下等待。"
 
 # game/script morocco wolf.rpy:8535
 translate Chinese day16_morocco_wolf_not_a_date_6154201b:
 
     # "Wolf soon returns with food in his paws."
-    ""
+    "没过多久，Wolf端着食物回来了。"
 
 # game/script morocco wolf.rpy:8537
 translate Chinese day16_morocco_wolf_not_a_date_98000c52:
 
     # w "Here you go. Go wild."
-    w ""
+    w "来吧。尽情吃吧。"
 
 # game/script morocco wolf.rpy:8543
 translate Chinese day16_morocco_wolf_not_a_date_a760c5b7:
