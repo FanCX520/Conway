@@ -16924,7 +16924,7 @@ translate Chinese day16_morocco_wolf_not_a_date_cbd77bfa:
 translate Chinese day16_morocco_wolf_not_a_date_ac3f968a:
 
     # w "That's {i}jben{/i}."
-    w "那是{i}杰本鲜酪{/i}。"
+    w "那是{i}jben{/i}(摩洛哥鲜羊酪)。"
 
 # game/script morocco wolf.rpy:8575
 translate Chinese day16_morocco_wolf_not_a_date_474580f8:
@@ -17110,205 +17110,206 @@ translate Chinese day16_morocco_wolf_not_a_date_2e625085:
 translate Chinese day16_morocco_wolf_not_a_date_a77ee7a7:
 
     # p "Not that I have much experience, hah... He's the only Frenchman I've ever met. But if they're all like him..."
-    p ""
+    p "虽说我也没多少见识，哈哈...他是我见过的头一个法兰西人。可要是他们全都像他这样..."
 
 # game/script morocco wolf.rpy:8658
 translate Chinese day16_morocco_wolf_not_a_date_830e56b2:
 
     # p "You won't believe what he offered when I went to him."
-    p ""
+    p "你肯定想不到，我去找他的时候，他提出了什么条件。"
 
 # game/script morocco wolf.rpy:8662
 translate Chinese day16_morocco_wolf_not_a_date_166aa538:
 
     # p "Thought he had me all buttered up, but didn't think that this cat has some tricks in his own bag."
-    p ""
+    p "他以为把我拿捏住了，却没想到我这只猫也自有几招后手。"
 
 # game/script morocco wolf.rpy:8664
 translate Chinese day16_morocco_wolf_not_a_date_480bb60c:
 
     # p "That guy was so full of himself... Serves him right that he looked like a complete fool in the end."
-    p ""
+    p "那人太自负了...最后落得个洋相百出的结果，活该。"
 
 # game/script morocco wolf.rpy:8666
 translate Chinese day16_morocco_wolf_not_a_date_8337703c_1:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:8668
 translate Chinese day16_morocco_wolf_not_a_date_0aa633fc:
 
     # "Well. You tried."
-    ""
+    "好吧。你尽力了。"
 
 # game/script morocco wolf.rpy:8670
 translate Chinese day16_morocco_wolf_not_a_date_9c68affd:
 
     # "Wolf doesn't pick up on your banter. He just stares at you with a neutral expression."
-    ""
+    "Wolf没跟上你的打趣。他面无表情地看着你。"
 
 # game/script morocco wolf.rpy:8672
 translate Chinese day16_morocco_wolf_not_a_date_9989e2b7:
 
     # "Chit-chat. Might as well ask him to breathe underwater."
-    ""
+    "闲聊打趣。想让他接话，无异于让他在水下呼吸。"
 
 # game/script morocco wolf.rpy:8674
 translate Chinese day16_morocco_wolf_not_a_date_e18efa9d:
 
     # "But, suddenly, something unexpected happens."
-    ""
+    "但突然间，不可思议的事发生了。"
 
 # game/script morocco wolf.rpy:8678
 translate Chinese day16_morocco_wolf_not_a_date_7e3588ce:
 
     # w "Well, uh..."
-    w ""
+    w "好吧，呃..."
 
 # game/script morocco wolf.rpy:8681
 translate Chinese day16_morocco_wolf_not_a_date_8be9de9d:
 
     # "He wipes some porridge off his mouth with the back of his paw."
-    ""
+    "他用爪背擦去嘴角沾到的粥。"
 
 # game/script morocco wolf.rpy:8685
 translate Chinese day16_morocco_wolf_not_a_date_2159f71c:
 
     # w "A friend of mine used to say..."
-    w ""
+    w "我曾经有个朋友说过..."
 
 # game/script morocco wolf.rpy:8689
 translate Chinese day16_morocco_wolf_not_a_date_b9f160e6:
 
     # "He slows down, thinking of words he hasn't said out loud in a really, really long time."
-    ""
+    "他语速放缓，琢磨着那些许久许久没有说出口的话。"
 
 # game/script morocco wolf.rpy:8691
 translate Chinese day16_morocco_wolf_not_a_date_e45a0236:
 
     # w "Never trust a people who take one consonant and five... uh, {i}vowels{/i} to say \"bird.\""
-    w ""
+    w "千万别信那种人，他们光为说一个“鸟”字，用上一个辅音，外加五个...呃，{i}元音{/i}。"
+    # 译注：此处Wolf想借用繁复拗口的法语，隐喻花言巧语之人不可信。
 
 # game/script morocco wolf.rpy:8693
 translate Chinese day16_morocco_wolf_not_a_date_f580265e:
 
     # p "Bird?"
-    p ""
+    p "鸟？"
 
 # game/script morocco wolf.rpy:8695
 translate Chinese day16_morocco_wolf_not_a_date_349c9be2:
 
     # w "Bird. {w}In French, it's {i}oiseau{/i}. It's written with a lot of weird letters. {w}Or so I'm told. She knew how to write, I didn't."
-    w ""
+    w "鸟。{w}法语里是{i}oiseau{/i}。拼写一堆稀奇古怪的字母。{w}至少我听说是这样。她识字，我不认字。"
 
 # game/script morocco wolf.rpy:8702
 translate Chinese day16_morocco_wolf_not_a_date_432c40fb:
 
     # w "Never seen it written out myself. Just thought it sounded funny."
-    w ""
+    w "我从没见过这个词怎么写，只听着觉得好笑。"
 
 # game/script morocco wolf.rpy:8704
 translate Chinese day16_morocco_wolf_not_a_date_4549ffaa:
 
     # "It takes a few seconds for your brain to fully register what's happening."
-    ""
+    "过了好一会儿，你脑子才彻底转过弯来。"
 
 # game/script morocco wolf.rpy:8706
 translate Chinese day16_morocco_wolf_not_a_date_c7f84aa8:
 
     # "He's trying to make conversation. And he's trying his hardest."
-    ""
+    "他在试着和你搭话。而且他已经很努力了。"
 
 # game/script morocco wolf.rpy:8708
 translate Chinese day16_morocco_wolf_not_a_date_c108b7dc:
 
     # "It's... not good. But it is his hardest."
-    ""
+    "这...虽然效果一般。但这是他尽力的样子了。"
 
 # game/script morocco wolf.rpy:8710
 translate Chinese day16_morocco_wolf_not_a_date_671d5e6f:
 
     # p "Oh, that makes sense. {w}Hah, yeah! That's... that's kind of funny."
-    p ""
+    p "哦，那就说得通了。{w}哈，是啊！还...还挺有意思的。"
 
 # game/script morocco wolf.rpy:8712
 translate Chinese day16_morocco_wolf_not_a_date_875ce35a_1:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:8714
 translate Chinese day16_morocco_wolf_not_a_date_8337703c_2:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:8716
 translate Chinese day16_morocco_wolf_not_a_date_92d25674:
 
     # p "... wait a second.{w} You speak French?!"
-    p ""
+    p "...等等。{w}你会说法语？！"
 
 # game/script morocco wolf.rpy:8720
 translate Chinese day16_morocco_wolf_not_a_date_4d62fced:
 
     # "A passing hint of a smile shadows Wolf's mouth."
-    ""
+    "一丝浅浅的笑意掠过沃尔夫的嘴角。"
 
 # game/script morocco wolf.rpy:8722
 translate Chinese day16_morocco_wolf_not_a_date_4d2da5c9:
 
     # w "Yeah. Decently. Not really by choice."
-    w ""
+    w "是的。说得还行。可不是我自愿学的。"
 
 # game/script morocco wolf.rpy:8724
 translate Chinese day16_morocco_wolf_not_a_date_3574a20b:
 
     # w "Enough to make out most of René's conversations. And to order us breakfast. {w}Was forced to pick it up to survive, for a bit."
-    w ""
+    w "听懂René说的大半内容没问题，点早饭也够用。{w}当初是被逼着学的，为了活下去。"
 
 # game/script morocco wolf.rpy:8726
 translate Chinese day16_morocco_wolf_not_a_date_a587ab6c:
 
     # w "Heh. A tad more than a bit, maybe."
-    w ""
+    w "呵，或许不只是一小段日子。"
 
 # game/script morocco wolf.rpy:8730
 translate Chinese day16_morocco_wolf_not_a_date_2ca2c9d2:
 
     # w "Met someone from Morocco too, while learning. He gave us some {i}jben{/i}. That's how I know the name."
-    w ""
+    w "学的时候还认识过一个Morocco人。他给过我们{i}jben{/i}(摩洛哥鲜羊酪)，我就是这么知道这个名字的。"
 
 # game/script morocco wolf.rpy:8732
 translate Chinese day16_morocco_wolf_not_a_date_3a017ddb:
 
     # p "You're one frustratingly mysterious canine, you know?"
-    p ""
+    p "你这只狼，神秘得真让人摸不透，知道吗？"
 
 # game/script morocco wolf.rpy:8736
 translate Chinese day16_morocco_wolf_not_a_date_a1e66753:
 
     # "Wolf flicks one ear, taking another spoonful of his porridge. If your comment has any impact, negative or otherwise, he doesn't show."
-    ""
+    "Wolf抖了抖一只耳朵，又舀了一勺粥。你的话不管有没有让他上心，是好是坏，他都没显露出来。"
 
 # game/script morocco wolf.rpy:8740
 translate Chinese day16_morocco_wolf_not_a_date_e0bac5eb:
 
     # w "Suits me just fine."
-    w ""
+    w "这样反倒合我心意。"
 
 # game/script morocco wolf.rpy:8742
 translate Chinese day16_morocco_wolf_not_a_date_875ce35a_2:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:8744
 translate Chinese day16_morocco_wolf_not_a_date_b0d9f99f:
 
     # "His newfound chattiness stops there. Once more, porridge is the most important thing in the world to him."
-    ""
+    "他难得打开的话匣子就此合上。对他而言，眼下粥又成了世上头等要紧的事。"
 
 # game/script morocco wolf.rpy:8746
 translate Chinese day16_morocco_wolf_not_a_date_ee628a2c:
