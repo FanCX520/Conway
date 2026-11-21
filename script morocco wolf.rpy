@@ -16852,259 +16852,259 @@ translate Chinese day16_morocco_wolf_not_a_date_98000c52:
 translate Chinese day16_morocco_wolf_not_a_date_a760c5b7:
 
     # "He places a plate on your side of the table. On it, a few slices of bread and some artfully placed butter on top."
-    ""
+    "他将盘子推到你面前。盘里放着几片面包，上头的黄油摆得还挺讲究。"
 
 # game/script morocco wolf.rpy:8545
 translate Chinese day16_morocco_wolf_not_a_date_553bec3a:
 
     # "You answered without thinking. Only now you realize how odd your request must have seemed to the woman at the counter."
-    ""
+    "你不假思索地应了一声，这才后知后觉，方才你说想要的东西，在柜台那老板娘听来实在古怪。"
 
 # game/script morocco wolf.rpy:8547
 translate Chinese day16_morocco_wolf_not_a_date_cfc1c1e7:
 
     # "It's not exactly food commonly found in a public house. But, you think biting into the fresh bread, it still tastes exactly like it should."
-    ""
+    "酒馆里可不常供应这种吃食。可你咬下一口新鲜面包，心里想着，味道分毫不差，就是记忆里的那个味儿。"
 
 # game/script morocco wolf.rpy:8549
 translate Chinese day16_morocco_wolf_not_a_date_8a520c79:
 
     # "You lick the butter off your lips. On the other side of the table, Wolf is focused on the contents of his bowl."
-    ""
+    "你舔了舔嘴角的黄油。桌子对面的Wolf正埋头吃着碗里的食物。"
 
 # game/script morocco wolf.rpy:8553
 translate Chinese day16_morocco_wolf_not_a_date_a455c5cc:
 
     # "The eggs are scrambled and a little spicy. The marten at the counter might have thrown in something with some kick."
-    ""
+    "炒蛋带着一点辣味。柜台那只貂老板娘说不定往里加了些提劲的香料。"
 
 # game/script morocco wolf.rpy:8555
 translate Chinese day16_morocco_wolf_not_a_date_58ce692a:
 
     # "It's a bit stronger than you're used to, but it's not bad."
-    ""
+    "味道比你习惯的要重一点，不过还不错。"
 
 # game/script morocco wolf.rpy:8557
 translate Chinese day16_morocco_wolf_not_a_date_fb02b91e:
 
     # "Sausages are sausages. Unremarkable, you think - probably gotten off a ship judging from the chewiness."
-    ""
+    "香肠也就那样，平平无奇。你心里想着——瞧这嚼劲，多半是船上运来的货。"
 
 # game/script morocco wolf.rpy:8559
 translate Chinese day16_morocco_wolf_not_a_date_dbf36269:
 
     # "Overall, a solid way to start the day. On the other side of the table, Wolf stares into his bowl."
-    ""
+    "总的来说，这顿早饭吃得很踏实，算是不错的开场。桌子对面的Wolf，看着自己的碗。"
 
 # game/script morocco wolf.rpy:8563
 translate Chinese day16_morocco_wolf_not_a_date_65ff1fb5:
 
     # "Wolf hands you a plate with... something you recognise in shapes you don't."
-    ""
+    "Wolf递给你一个盘子，里面的东西你认得是什么，但模样却和你熟悉的不一样。"
 
 # game/script morocco wolf.rpy:8565
 translate Chinese day16_morocco_wolf_not_a_date_1bd5fe44:
 
     # "One half of your meal is bread, that's for sure. It's round and quite flat, but definitely not flatbread. Just... slim. A disc of bread."
-    ""
+    "你这份早饭有一半是面包，这点没错。它圆圆的，很薄，但又不是薄饼。就是...薄薄一片的圆面包。"
 
 # game/script morocco wolf.rpy:8567
 translate Chinese day16_morocco_wolf_not_a_date_0d3c78a9:
 
     # "You poke at it. It's softer than you expected, but still quite solid."
-    ""
+    "你戳了戳它。它的质感比你想的要更软，但还是相当扎实。"
 
 # game/script morocco wolf.rpy:8569
 translate Chinese day16_morocco_wolf_not_a_date_cbd77bfa:
 
     # "The other half of your meal is... cheese, you think? Something white, but not the solid block of aged milk you're familiar with."
-    ""
+    "另一半食物...你猜是奶酪？白白的，但不是你熟悉的那种紧实的陈年干酪。"
 
 # game/script morocco wolf.rpy:8573
 translate Chinese day16_morocco_wolf_not_a_date_ac3f968a:
 
     # w "That's {i}jben{/i}."
-    w ""
+    w "那是{i}杰本鲜酪{/i}。"
 
 # game/script morocco wolf.rpy:8575
 translate Chinese day16_morocco_wolf_not_a_date_474580f8:
 
     # p "Zh-been?"
-    p ""
+    p "杰本？"
 
 # game/script morocco wolf.rpy:8579
 translate Chinese day16_morocco_wolf_not_a_date_75f6c80c:
 
     # w "Kind of."
-    w ""
+    w "差不多吧。"
 
 # game/script morocco wolf.rpy:8583
 translate Chinese day16_morocco_wolf_not_a_date_347c74ed:
 
     # "It's cream-like. You spread it on the bread. The taste is fresh, incredibly so—a blessing in a country this hot."
-    ""
+    "质地像奶油一样，你把它抹在面包上。口感十分清新，鲜得不得了——在这么炎热的地方，实在是难得。"
 
 # game/script morocco wolf.rpy:8585
 translate Chinese day16_morocco_wolf_not_a_date_299cde46:
 
     # "You detect a hint of thyme and other herbs. It reminds you of the farm you grew up in."
-    ""
+    "你尝出一丝百里香和别的香草气息。一下子就让你想起了你长大期间待的那座农场。"
 
 # game/script morocco wolf.rpy:8587
 translate Chinese day16_morocco_wolf_not_a_date_a967bfd5:
 
     # "Wolf stares at his own breakfast."
-    ""
+    "Wolf看着他自己的早饭。"
 
 # game/script morocco wolf.rpy:8589
 translate Chinese day16_morocco_wolf_not_a_date_b3ba8df6:
 
     # "It's a simple, cheap porridge. It doesn't look particularly appealing, but Wolf is eating it with gusto nonetheless."
-    ""
+    "就是一碗简简单单、很便宜的粥，卖相一般，但Wolf吃得很香。"
 
 # game/script morocco wolf.rpy:8594
 translate Chinese day16_morocco_wolf_not_a_date_1618c8df:
 
     # "Butter on bread, a bowl of porridge. It's like you never left home."
-    ""
+    "面包抹黄油，一碗稀粥。好像你根本没有离开家乡。"
 
 # game/script morocco wolf.rpy:8598
 translate Chinese day16_morocco_wolf_not_a_date_cec79c29:
 
     # p "Look at us. Sharing a farmer's breakfast, half a world away from any farm I know."
-    p ""
+    p "你看咱俩。在离老家农场万里之外的地方，一起吃着农家人的早饭。"
 
 # game/script morocco wolf.rpy:8600
 translate Chinese day16_morocco_wolf_not_a_date_2e4eb298:
 
     # p "I guess you do carry a piece of home with you no matter where you go."
-    p ""
+    p "看来人不管去哪，总能随身揣着一点家的念想。"
 
 # game/script morocco wolf.rpy:8604
 translate Chinese day16_morocco_wolf_not_a_date_39ce699d:
 
     # "Wolf grunts. He mutters something under his breath that you can't make out."
-    ""
+    "Wolf哼了一声。低声嘟囔了几句，你听不清他说了什么。"
 
 # game/script morocco wolf.rpy:8608
 translate Chinese day16_morocco_wolf_not_a_date_1ad34371:
 
     # "You hope that he didn't get it only because of what you ordered."
-    ""
+    "你但愿他选这份早饭，不是单单顺着你点的才选的。"
 
 # game/script morocco wolf.rpy:8610
 translate Chinese day16_morocco_wolf_not_a_date_7478fa55:
 
     # p "You got that because you wanted it, not because of having to pay for mine, right?"
-    p ""
+    p "你选这个是自己想吃，不是因为要替我买单才将就的，对吧？"
 
 # game/script morocco wolf.rpy:8612
 translate Chinese day16_morocco_wolf_not_a_date_a033754d:
 
     # "He looks at you, then follows your eyes to his bowl of porridge."
-    ""
+    "他看向你，然后随着你的眼光看了看他碗里的粥。"
 
 # game/script morocco wolf.rpy:8614
 translate Chinese day16_morocco_wolf_not_a_date_8b27fcf5:
 
     # w "What's wrong with it?"
-    w ""
+    w "这粥有什么问题吗？"
 
 # game/script morocco wolf.rpy:8616
 translate Chinese day16_morocco_wolf_not_a_date_1d2988c3:
 
     # p "Nothing. I'd just feel guilty if all you could get for yourself was that after my own indulgence."
-    p ""
+    p "没什么。就是我怕我吃了想吃的好东西，委屈你只吃这个，心里会愧疚。"
 
 # game/script morocco wolf.rpy:8618
 translate Chinese day16_morocco_wolf_not_a_date_be58cfbb:
 
     # w "I got a bowl because I wanted one."
-    w ""
+    w "我喝粥，是我自己想喝。"
 
 # game/script morocco wolf.rpy:8620
 translate Chinese day16_morocco_wolf_not_a_date_bcac2789:
 
     # "It's all the response you get before he digs back in."
-    ""
+    "他只说了这句，便埋头继续吃了。"
 
 # game/script morocco wolf.rpy:8622
 translate Chinese day16_morocco_wolf_not_a_date_19e0c3c8:
 
     # "You join and tackle your food with gusto for a few minutes."
-    ""
+    "你也跟着开动，津津有味地吃了好一会儿。"
 
 # game/script morocco wolf.rpy:8624
 translate Chinese day16_morocco_wolf_not_a_date_3379fdf5:
 
     # "Nothing to write home about, but after weeks at sea, anything that didn't come from a ship's larder is like manna from Heaven."
-    ""
+    "味道平平，不值一提。可在海上熬了这么久，只要不是船上储藏室拿出来的吃食，都如同天赐佳肴。"
 
 # game/script morocco wolf.rpy:8626
 translate Chinese day16_morocco_wolf_not_a_date_866ff38d:
 
     # "You lick your fingers before continuing. Gotta make sure none of it goes to waste. Wouldn't want to make Wolf think you're wasting his money."
-    ""
+    "你舔干净手指接着吃。一点都不能浪费，可别让Wolf觉得你在糟蹋他的钱。"
 
 # game/script morocco wolf.rpy:8628
 translate Chinese day16_morocco_wolf_not_a_date_938fd2d3:
 
     # "You raise your eyes. He's looking right back at you."
-    ""
+    "你抬起头。他正好看着你。"
 
 # game/script morocco wolf.rpy:8630
 translate Chinese day16_morocco_wolf_not_a_date_8337703c:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:8632
 translate Chinese day16_morocco_wolf_not_a_date_875ce35a:
 
     # p ". . ."
-    p ""
+    p "..."
 
 # game/script morocco wolf.rpy:8634
 translate Chinese day16_morocco_wolf_not_a_date_20f27340:
 
     # p "... What?"
-    p ""
+    p "...怎么了？"
 
 # game/script morocco wolf.rpy:8638
 translate Chinese day16_morocco_wolf_not_a_date_3c55e4e0:
 
     # "He grunts and resumes eating."
-    ""
+    "他闷哼一声，继续吃了起来。"
 
 # game/script morocco wolf.rpy:8642
 translate Chinese day16_morocco_wolf_not_a_date_d1d4ee4b:
 
     # "The tavern starts to empty out around you. Too late for breakfast, too early for lunch, it's returning to its liminal unoccupied state."
-    ""
+    "酒馆里的客人渐渐走光了。早饭时段已过，午饭尚早，店里又恢复成这种不上不下、安安静静的状态。"
 
 # game/script morocco wolf.rpy:8646
 translate Chinese day16_morocco_wolf_not_a_date_264de826:
 
     # "The silence becomes more and more noticeable."
-    ""
+    "四周安静得越来越扎眼。"
 
 # game/script morocco wolf.rpy:8648
 translate Chinese day16_morocco_wolf_not_a_date_9d615ec6:
 
     # p "So..."
-    p ""
+    p "所以..."
 
 # game/script morocco wolf.rpy:8650
 translate Chinese day16_morocco_wolf_not_a_date_ff461d01:
 
     # p "Well, I'm glad it's all over."
-    p ""
+    p "好了，我很高兴一切结束了。"
 
 # game/script morocco wolf.rpy:8652
 translate Chinese day16_morocco_wolf_not_a_date_2e625085:
 
     # p "That French guy... ugh. I hope that's the last we see of him. It feels like that country is nothing but troubles."
-    p ""
+    p "那个法兰西人...啧。希望我们再也别碰到他了。感觉这国家净是麻烦事。"
 
 # game/script morocco wolf.rpy:8654
 translate Chinese day16_morocco_wolf_not_a_date_a77ee7a7:
