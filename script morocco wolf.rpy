@@ -17657,505 +17657,505 @@ translate Chinese day16_morocco_wolf_not_a_date_f367ef7b:
 translate Chinese day16_morocco_wolf_not_a_date_47ef57b4:
 
     # "Some romantic adventure it was.{w} You were lucky. No harm, but no real heroic act either."
-    ""
+    "这算哪门子浪漫奇遇。{w}你算是运气好，没受什么伤，可也称不上什么英雄壮举。"
 
 # game/script morocco wolf.rpy:8908
 translate Chinese day16_morocco_wolf_not_a_date_2a8b3cc5:
 
     # "You feel like you know more about your lupine... friend? Coworker. You don't even know."
-    ""
+    "你感觉自己好像更懂这头狼...是朋友？还只是同事？你自己都分不清。"
 
 # game/script morocco wolf.rpy:8910
 translate Chinese day16_morocco_wolf_not_a_date_080ffdb9:
 
     # "Was it worth it? Maybe. Things at least got solved, nobody had to suffer for it."
-    ""
+    "这一切都值得吗？也许吧。至少事情解决了，也没人为此承受苦难。"
 
 # game/script morocco wolf.rpy:8912
 translate Chinese day16_morocco_wolf_not_a_date_a9f7b630:
 
     # "Heh. Except for a snake having a bad day."
-    ""
+    "呵。也就那条蛇活该。"
 
 # game/script morocco wolf.rpy:8917
 translate Chinese day16_morocco_wolf_not_a_date_3ef4e97b:
 
     # "You're wallowing in a funk, you can tell. Thoughts swimming one after another in your brain. A feeling you don't particularly enjoy."
-    ""
+    "你清楚自己正陷在低落的情绪里。万千思绪在脑海里翻涌不休，这种滋味实在不好受。"
 
 # game/script morocco wolf.rpy:8919
 translate Chinese day16_morocco_wolf_not_a_date_02713fdf:
 
     # "But sometimes you do need to let things marinate for a while. To properly sit instead of stirring."
-    ""
+    "不过有些事，是得放一放、慢慢消化。就把它搁那儿，别总反复去想。"
 
 # game/script morocco wolf.rpy:8921
 translate Chinese day16_morocco_wolf_not_a_date_e8c6218e:
 
     # "Only once the waters are calm can you really move on to the next step."
-    ""
+    "只有心绪平复下来，你才能继续往前走。"
 
 # game/script morocco wolf.rpy:8923
 translate Chinese day16_morocco_wolf_not_a_date_3c3a9f43:
 
     # "You feel someone come closer. You draw a big breath."
-    ""
+    "你感觉有人靠近你了。然后深深地吸了一口气。"
 
 # game/script morocco wolf.rpy:8928
 translate Chinese day16_morocco_wolf_not_a_date_8c72cce4:
 
     # "The steps come to a halt right behind you."
-    ""
+    "脚步声在你身后不远处停了。"
 
 # game/script morocco wolf.rpy:8930
 translate Chinese day16_morocco_wolf_not_a_date_8edda520:
 
     # "You're not sure it's him. The sound of paws on sand betray his presence, but if it's really him, then his steps should be quieter than the wind."
-    ""
+    "你不确定是不是他。脚踩在沙子上的声音暴露了他的身份，但倘若真是他，脚步声应该比风声还轻才对。"
 
 # game/script morocco wolf.rpy:8932
 translate Chinese day16_morocco_wolf_not_a_date_57ffa117:
 
     # "Unless he wanted to be heard."
-    ""
+    "除非他想让你听见。"
 
 # game/script morocco wolf.rpy:8937
 translate Chinese day16_morocco_wolf_not_a_date_21fbb3ae:
 
     # "He hasn't said a single word yet."
-    ""
+    "他还啥也没说。"
 
 # game/script morocco wolf.rpy:8939
 translate Chinese day16_morocco_wolf_not_a_date_f104d0ad:
 
     # "It has to be him."
-    ""
+    "一定是他了。"
 
 # game/script morocco wolf.rpy:8941
 translate Chinese day16_morocco_wolf_not_a_date_90f64d8f:
 
     # "Should you say something?"
-    ""
+    "你应该说点什么吗？"
 
 # game/script morocco wolf.rpy:8943
 translate Chinese day16_morocco_wolf_not_a_date_7075ec8e:
 
     # "You look out across the horizon, wondering if perhaps the clouds will grant you the answer."
-    ""
+    "你望向天边，心里在想，能不能从云那里寻到答案。"
 
 # game/script morocco wolf.rpy:8945
 translate Chinese day16_morocco_wolf_not_a_date_7fd4e880:
 
     # w "I'm... sorry. I didn't mean to frustrate you."
-    w ""
+    w "我...很抱歉。我并不想让你失望。"
 
 # game/script morocco wolf.rpy:8947
 translate Chinese day16_morocco_wolf_not_a_date_5b2ba4a1:
 
     # w "Took me a while to find you. People had no idea where you went."
-    w ""
+    w "我找了好一会才找到你。他们都不知道你去哪了。"
 
 # game/script morocco wolf.rpy:8949
 translate Chinese day16_morocco_wolf_not_a_date_8a004f69:
 
     # p "I didn't come back to the {i}Conway{/i}. I decided to stretch my legs. See the sights."
-    p ""
+    p "我并没有回{i}Conway号{/i}。我想出来散散步，四处看看。"
 
 # game/script morocco wolf.rpy:8951
 translate Chinese day16_morocco_wolf_not_a_date_81fd92f8:
 
     # w "Ah."
-    w ""
+    w "哦。"
 
 # game/script morocco wolf.rpy:8953
 translate Chinese day16_morocco_wolf_not_a_date_cb61b2cf:
 
     # w "... Seen anything... interesting?"
-    w ""
+    w "...你有看到什么...好玩的吗？"
 
 # game/script morocco wolf.rpy:8955
 translate Chinese day16_morocco_wolf_not_a_date_d7b1ac9a:
 
     # p "Wolf..."
-    p ""
+    p "Wolf..."
 
 # game/script morocco wolf.rpy:8957
 translate Chinese day16_morocco_wolf_not_a_date_38dd06ab:
 
     # p "I... can see you're trying. I can tell. But you're keeping me at arm's length now, rather than far away."
-    p ""
+    p "我...看得出来你在尝试改变。我能感受到。只是现在你不再把我推得远远的，但还是和我保持着一段距离。"
 
 # game/script morocco wolf.rpy:8959
 translate Chinese day16_morocco_wolf_not_a_date_657df88f:
 
     # p "I don't know if that's better or if it just makes me feel worse."
-    p ""
+    p "我不知道那是在往好的方面发展还是反倒让我更难受。"
 
 # game/script morocco wolf.rpy:8961
 translate Chinese day16_morocco_wolf_not_a_date_c8d77936:
 
     # "Wolf sniffs. His arm moves a little."
-    ""
+    "Wolf抽了抽鼻子。他的手微微动了动。"
 
 # game/script morocco wolf.rpy:8963
 translate Chinese day16_morocco_wolf_not_a_date_6fe60da4:
 
     # "He looks for words, but finds none. You don't even know if he has words anywhere to find."
-    ""
+    "他试图找些话说，但是大脑宕机了。你甚至怀疑他能否找到合适的话。"
 
 # game/script morocco wolf.rpy:8969
 translate Chinese day16_morocco_wolf_not_a_date_927dd7b1:
 
     # "He shifts closer, you notice that much."
-    ""
+    "你注意到了，他靠的更近了。"
 
 # game/script morocco wolf.rpy:8971
 translate Chinese day16_morocco_wolf_not_a_date_456a3cda:
 
     # "Then halts again."
-    ""
+    "然后又寸止般地停了。"
 
 # game/script morocco wolf.rpy:8973
 translate Chinese day16_morocco_wolf_not_a_date_10747fef:
 
     # "The silence begins to feel awakward."
-    ""
+    "寂静逐渐让人尴尬起来。"
 
 # game/script morocco wolf.rpy:8975
 translate Chinese day16_morocco_wolf_not_a_date_5d020684:
 
     # p "Thanks for the breakfast. I appreciated it."
-    p ""
+    p "谢谢你请我吃早饭。我很喜欢。"
 
 # game/script morocco wolf.rpy:8977
 translate Chinese day16_morocco_wolf_not_a_date_e791ada3:
 
     # "You feel Wolf nod. But he says nothing."
-    ""
+    "你看见Wolf点了点头。但他啥也没说。"
 
 # game/script morocco wolf.rpy:8979
 translate Chinese day16_morocco_wolf_not_a_date_84b357aa:
 
     # "The sun gently caresses the waves, with the {i}Conway{/i} swaying gently in them."
-    ""
+    "落日柔抚海面，{i}Conway号{/i}随浪轻轻晃荡。"
 
 # game/script morocco wolf.rpy:8981
 translate Chinese day16_morocco_wolf_not_a_date_87d4f0ad:
 
     # "He tenses up a little. Then relaxes with a breath."
-    ""
+    "他身子绷紧了一点。然后呼了一口气，又软下来了。"
 
 # game/script morocco wolf.rpy:8983
 translate Chinese day16_morocco_wolf_not_a_date_c1cc3712:
 
     # "Then tenses again."
-    ""
+    "然后又绷紧了。"
 
 # game/script morocco wolf.rpy:8989
 translate Chinese day16_morocco_wolf_not_a_date_f85ba5cc:
 
     # "Just as you wanted to put a stop to this silliness you see the blurry shape of his arm reach across your shoulder and around your neck."
-    ""
+    "就在你打算结束这份尴尬的时候，恍惚间看见他伸出手臂，越过你的肩头，环上了你的脖颈。"
 
 # game/script morocco wolf.rpy:8991
 translate Chinese day16_morocco_wolf_not_a_date_54e356f6:
 
     # p "Wha—"
-    p ""
+    p "什——"
 
 # game/script morocco wolf.rpy:8993
 translate Chinese day16_morocco_wolf_not_a_date_a7ef31d6:
 
     # "For a moment you think he wants to strangle you."
-    ""
+    "一瞬间，你以为他要掐死你。"
 
 # game/script morocco wolf.rpy:8995
 translate Chinese day16_morocco_wolf_not_a_date_781f3124:
 
     # "You wouldn't put it past him."
-    ""
+    "你甚至觉得，他未必做不出来。"
 
 # game/script morocco wolf.rpy:8997
 translate Chinese day16_morocco_wolf_not_a_date_00555081:
 
     # "But there is no malice in his touch."
-    ""
+    "然而他的触碰，不带一丝凶意。"
 
 # game/script morocco wolf.rpy:8999
 translate Chinese day16_morocco_wolf_not_a_date_09f5eabc:
 
     # "His grip tightens. {i}Shut up{/i}, it seems to imply. {i}Just be quiet.{/i}"
-    ""
+    "他收紧了手臂，仿佛在说：{i}别说了{/i}，{i}安静就好。{/i}"
 
 # game/script morocco wolf.rpy:9001
 translate Chinese day16_morocco_wolf_not_a_date_44673933:
 
     # "{i}Just let me do things my way.{/i}"
-    ""
+    "{i}就让我按我的方式来撩你。{/i}"
 
 # game/script morocco wolf.rpy:9003
 translate Chinese day16_morocco_wolf_not_a_date_34ce17d2:
 
     # "It's awkward. The mechanical gesture of someone who might have heard of physical affection, once."
-    ""
+    "这拥抱生涩又别扭，仿佛这个人只听说过何为温存，却从未真正实施过。"
 
 # game/script morocco wolf.rpy:9005
 translate Chinese day16_morocco_wolf_not_a_date_90f0f873:
 
     # "But it's the most emotion you've seen him ever express."
-    ""
+    "可这已是你见过他流露情绪最多的一次。"
 
 # game/script morocco wolf.rpy:9007
 translate Chinese day16_morocco_wolf_not_a_date_c821483d:
 
     # "You sit there in silence for a while. It's... nice. Awkward. But nice."
-    ""
+    "你们就这么静静坐着，过了好一会儿。这种感觉...很微妙，别扭，却又很好。"
 
 # game/script morocco wolf.rpy:9009
 translate Chinese day16_morocco_wolf_not_a_date_8337703c_3:
 
     # w ". . ."
-    w ""
+    w "..."
 
 # game/script morocco wolf.rpy:9011
 translate Chinese day16_morocco_wolf_not_a_date_15a4efd9:
 
     # "He whispers in your ear."
-    ""
+    "他往你耳里低语。"
 
 # game/script morocco wolf.rpy:9013
 translate Chinese day16_morocco_wolf_not_a_date_f8ad0efb:
 
     # w "I'm... not used to letting people know my story. Even in bits and pieces, like I'm telling it to you."
-    w ""
+    w "我...不习惯让别人了解我的过去。哪怕只是像现在这样，零零碎碎讲给你听，也很难。"
 
 # game/script morocco wolf.rpy:9015
 translate Chinese day16_morocco_wolf_not_a_date_d86a779d:
 
     # "His voice is husky, low even for his usual quiet standards. He's pulling each word out with a pair of pliers."
-    ""
+    "他的嗓音沙哑，比平日里还要低沉。每一个字，都像是费了好大劲才挤出来的。"
 
 # game/script morocco wolf.rpy:9017
 translate Chinese day16_morocco_wolf_not_a_date_04ed584a:
 
     # w "I'll let you know the full version one day. With the details if you want. {w}But... It's going to take me a while."
-    w ""
+    w "总有一天，我会把完整的故事告诉你。如果你想，所有细节我都说。{w}只不过...我还需要一点时间。"
 
 # game/script morocco wolf.rpy:9019
 translate Chinese day16_morocco_wolf_not_a_date_26117a76:
 
     # w "I hope you understand."
-    w ""
+    w "我希望你能理解我的困楚。"
 
 # game/script morocco wolf.rpy:9021
 translate Chinese day16_morocco_wolf_not_a_date_966ec78f:
 
     # p "I'm not sure I do. At least not entirely."
-    p ""
+    p "我不确定我能不能理解。至少不完全懂。"
 
 # game/script morocco wolf.rpy:9023
 translate Chinese day16_morocco_wolf_not_a_date_6a799c4a:
 
     # p "But I assume you have your reason, and I don't want to make you."
-    p ""
+    p "但我想，你有你自己的苦衷，我也不想逼你。"
 
 # game/script morocco wolf.rpy:9025
 translate Chinese day16_morocco_wolf_not_a_date_bb2561da:
 
     # w "I do."
-    w ""
+    w "是的。"
 
 # game/script morocco wolf.rpy:9027
 translate Chinese day16_morocco_wolf_not_a_date_55eb3548:
 
     # w "Because of you."
-    w ""
+    w "因为你。"
 
 # game/script morocco wolf.rpy:9029
 translate Chinese day16_morocco_wolf_not_a_date_a6500bf2:
 
     # w "I don't want you to get hurt."
-    w ""
+    w "我不想让你受伤。"
 
 # game/script morocco wolf.rpy:9031
 translate Chinese day16_morocco_wolf_not_a_date_dd38501e:
 
     # p "Because of that fool, René?"
-    p ""
+    p "因为René那个混蛋？"
 
 # game/script morocco wolf.rpy:9033
 translate Chinese day16_morocco_wolf_not_a_date_5ed9d54a:
 
     # w "No... yes... it's..."
-    w ""
+    w "不是...也算是...这..."
 
 # game/script morocco wolf.rpy:9035
 translate Chinese day16_morocco_wolf_not_a_date_33954fd9:
 
     # w "[name]."
-    w ""
+    w "[name]。"
 
 # game/script morocco wolf.rpy:9037
 translate Chinese day16_morocco_wolf_not_a_date_a47a230f:
 
     # w "Being close to me isn't safe."
-    w ""
+    w "和我亲近，可不安全。"
 
 # game/script morocco wolf.rpy:9039
 translate Chinese day16_morocco_wolf_not_a_date_df59718c:
 
     # w "I realized that far too late for...{w} for so many."
-    w ""
+    w "我明白这一点的时候，已经太迟了...{w}连累了太多人。"
 
 # game/script morocco wolf.rpy:9041
 translate Chinese day16_morocco_wolf_not_a_date_5f815775:
 
     # p "What do you mean?"
-    p ""
+    p "你想说什么？"
 
 # game/script morocco wolf.rpy:9043
 translate Chinese day16_morocco_wolf_not_a_date_15922e37:
 
     # w "The truth is... I can't explain it."
-    w ""
+    w "事实是...我解释不清。"
 
 # game/script morocco wolf.rpy:9045
 translate Chinese day16_morocco_wolf_not_a_date_f4b40718:
 
     # w "Not because I don't want to. I just can't."
-    w ""
+    w "不是因为我不想。我真的解释不清。"
 
 # game/script morocco wolf.rpy:9047
 translate Chinese day16_morocco_wolf_not_a_date_e92e6deb:
 
     # w "It just happens."
-    w ""
+    w "它就那样发生了。"
 
 # game/script morocco wolf.rpy:9053
 translate Chinese day16_morocco_wolf_not_a_date_c175a753:
 
     # "He stays there, quiet. Holding on to you."
-    ""
+    "他就那样静静待着，抱着你。"
 
 # game/script morocco wolf.rpy:9055
 translate Chinese day16_morocco_wolf_not_a_date_53c441f8:
 
     # "You hold on to him."
-    ""
+    "你也抱着他。"
 
 # game/script morocco wolf.rpy:9057
 translate Chinese day16_morocco_wolf_not_a_date_58e136fa:
 
     # p "Don't be ridiculous."
-    p ""
+    p "别胡说了。"
 
 # game/script morocco wolf.rpy:9059
 translate Chinese day16_morocco_wolf_not_a_date_774fb3d2:
 
     # p "Do you really think you're some bewitched bad-luck charm?"
-    p ""
+    p "你真当自己是个被诅咒的灾星吗？"
 
 # game/script morocco wolf.rpy:9061
 translate Chinese day16_morocco_wolf_not_a_date_875be8a1:
 
     # w "I told you, I cannot explain it."
-    w ""
+    w "我跟你说过，我解释不清，"
 
 # game/script morocco wolf.rpy:9063
 translate Chinese day16_morocco_wolf_not_a_date_d99ad29f:
 
     # w "But..."
-    w ""
+    w "但..."
 
 # game/script morocco wolf.rpy:9065
 translate Chinese day16_morocco_wolf_not_a_date_05b82a46:
 
     # w "I shouldn't even be doing this..."
-    w ""
+    w "我本就不该这样..."
 
 # game/script morocco wolf.rpy:9067
 translate Chinese day16_morocco_wolf_not_a_date_044e8061:
 
     # p "Shut up."
-    p ""
+    p "他妈的闭嘴。"
 
 # game/script morocco wolf.rpy:9069
 translate Chinese day16_morocco_wolf_not_a_date_136a0697:
 
     # p "You're an idiot."
-    p ""
+    p "你真是个欠操的白痴。"
 
 # game/script morocco wolf.rpy:9071
 translate Chinese day16_morocco_wolf_not_a_date_64a6761d:
 
     # p "A hug isn't going to end the world."
-    p ""
+    p "一个拥抱而已，又不会毁掉一切。"
 
 # game/script morocco wolf.rpy:9073
 translate Chinese day16_morocco_wolf_not_a_date_0f9088ea:
 
     # "You can feel his hands shaking. You hold them tighter."
-    ""
+    "你能感受到他的手在颤抖。于是你把他抱更紧了。"
 
 # game/script morocco wolf.rpy:9075
 translate Chinese day16_morocco_wolf_not_a_date_b26157d7:
 
     # w "They almost forced you off the ship."
-    w ""
+    w "他们差点就把你赶下船。"
 
 # game/script morocco wolf.rpy:9077
 translate Chinese day16_morocco_wolf_not_a_date_b82f49f3:
 
     # w "Not Julian, not Torres. You."
-    w ""
+    w "不是Julian，不是Torres。是你。"
 
 # game/script morocco wolf.rpy:9081
 translate Chinese day16_morocco_wolf_not_a_date_7b5d073d:
 
     # p "So?"
-    p ""
+    p "那又如何？"
 
 # game/script morocco wolf.rpy:9083
 translate Chinese day16_morocco_wolf_not_a_date_fbec706e:
 
     # p "I was around when Samuel was injured. Does that make it my fault?"
-    p ""
+    p "Samuel受伤的时候我也在场。难道这就是我的错了吗？"
 
 # game/script morocco wolf.rpy:9085
 translate Chinese day16_morocco_wolf_not_a_date_cde92cc7:
 
     # p "No."
-    p ""
+    p "绝对不是。"
 
 # game/script morocco wolf.rpy:9087
 translate Chinese day16_morocco_wolf_not_a_date_4f8034ef:
 
     # "You firm your hold on his wrists, feeling the heartbeat rush through his veins."
-    ""
+    "你握紧他的手，感受着他血管里跳动的脉搏，急促有力。"
 
 # game/script morocco wolf.rpy:9089
 translate Chinese day16_morocco_wolf_not_a_date_8015fa17:
 
     # "You can't help but run your fingers over the back of his hands to try and ease his fear."
-    ""
+    "你情不自禁地用指尖摩挲他的手背，想抚平他心底的惶恐。"
 
 # game/script morocco wolf.rpy:9091
 translate Chinese day16_morocco_wolf_not_a_date_2a672988:
 
     # p "Nothing is going to happen, Wolf."
-    p ""
+    p "不会有事的，Wolf。"
 
 # game/script morocco wolf.rpy:9093
 translate Chinese day16_morocco_wolf_not_a_date_10212c6a:
 
     # p "You can disagree, but you're wrong. There may be dark things in your past, but that doesn't mean you cause horrors to appear."
-    p ""
+    p "你可以反对，但你错了。你的过往或许藏着晦暗往事，可这不代表灾祸会因你而生。"
 
 # game/script morocco wolf.rpy:9095
 translate Chinese day16_morocco_wolf_not_a_date_6484b57b:
 
     # p "You idiot."
-    p ""
+    p "你个白痴。"
 
 # game/script morocco wolf.rpy:9097
 translate Chinese day16_morocco_wolf_not_a_date_de5bcc05:
