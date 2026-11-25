@@ -18623,79 +18623,79 @@ translate Chinese day15_bedrene_3e721bb6:
 translate Chinese day15_bedrene_69c27f34:
 
     # "He cups your genitals with his hand, massaging slowly."
-    "他握着你的鸡巴，缓慢地撸动。"
+    "他爱抚着你的老二，温柔地爱抚着。"
 
 # game/script morocco wolf.rpy:9304
 translate Chinese day15_bedrene_4ca814a1:
 
     # "A chill runs up your spine. It's... pleasant. His touch is soft but confident. It's the touch of experience."
-    ""
+    "爽感直冲你的天灵盖。让你非常地...愉悦。他的抚摸温柔但坚定。是驾轻就熟的机长才有的手法。"
 
 # game/script morocco wolf.rpy:9308
 translate Chinese day15_bedrene_bc94f036:
 
     # "You try to resist the feeling, but he's deft. He knows exactly what he's doing. You can't help letting the tip poke out of the shaft."
-    ""
+    "你尝试抗拒这份快感，但他手法太娴熟了。他非常清楚如何让你欲仙欲死。你忍不住让龟头探出来享受乐趣。"
 
 # game/script morocco wolf.rpy:9310
 translate Chinese day15_bedrene_387519ed:
 
     # "From the glint in his eye, you know he felt a movement against his palm."
-    ""
+    "他眼中精光一闪，你便得知他掌下已觉出那阵悸动——像是有什么宝贝想与他共享欢乐。"
 
 # game/script morocco wolf.rpy:9312
 translate Chinese day15_bedrene_200db1a5:
 
     # rs "You sailors are not renowned for being gentle and caring lovers. But I trust you'll stand out amongst your crew."
-    rs ""
+    rs "你们水手向来不以温柔体贴的床伴而闻名。不过我相信，你在船员里会是不一样的那个。"
 
 # game/script morocco wolf.rpy:9314
 translate Chinese day15_bedrene_ba6675ae:
 
     # "His hand leaves your crotch and you remember you can breathe."
-    ""
+    "他的手不与你的老二玩耍，这时你才想起你会呼吸。"
 
 # game/script morocco wolf.rpy:9325
 translate Chinese day15_bedrene_9ae08ce4:
 
     # "He talks as he walks past you, taking off his frock coat."
-    ""
+    "他一边说着，一边从你身旁走过，脱下了长礼服。"
 
 # game/script morocco wolf.rpy:9327
 translate Chinese day15_bedrene_b483297e:
 
     # rs "Show me how you treat your lovers. I want the full Conway experience."
-    rs ""
+    rs "让我见识一番你待情人的模样。我要完完整整感受Conway号独有的风情。"
 
 # game/script morocco wolf.rpy:9329
 translate Chinese day15_bedrene_a1ea530b:
 
     # "His shirt falls on the floor. His body is sinuous, flexible. He slips out of his clothes like he's made of water."
-    ""
+    "他的衬衣被丢在地上。他身姿蜿蜒柔韧，褪去衣衫时，仿佛一身骨肉皆是融水所铸。"
 
 # game/script morocco wolf.rpy:9333
 translate Chinese day15_bedrene_e88b41a1:
 
     # rs "I've seen how you look at that lizard. No doubt you already have experience with reptiles."
-    rs ""
+    rs "我见过你看那只蜥蜴时的眼神。不用想，你已经和爬行类兽人共享过床笫之欢。"
 
 # game/script morocco wolf.rpy:9335
 translate Chinese day15_bedrene_7f0df248:
 
     # rs "I shall test you on that. You'll be graded accordingly... if he can even compare."
-    rs ""
+    rs "那我可要考考你。我会按你的表现打分...就看你能不能比得上他。"
 
 # game/script morocco wolf.rpy:9340
 translate Chinese day15_bedrene_bdf20de9:
 
     # "And that scholar..."
-    ""
+    "是那位学者..."
 
 # game/script morocco wolf.rpy:9343
 translate Chinese day15_bedrene_9edcfea7:
 
     # rs "That scholar aboard your ship... "
-    rs ""
+    rs "你船上的那位学者..."
 
 # game/script morocco wolf.rpy:9345
 translate Chinese day15_bedrene_d8af5094:
