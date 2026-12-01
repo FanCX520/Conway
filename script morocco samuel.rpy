@@ -940,7 +940,7 @@ translate Chinese day15_samuel_raj_bathhouse_intro_4b9e1896:
 translate Chinese day15_samuel_raj_bathhouse_intro_fc12f529:
 
     # r "{i}Asmuha{/i} [name], {i}wahi aydan bahaaratun{/i}.{w} Go with this one."
-    r "{i}Asmuha{/i} [name]，{i}wahi aydan bahaaratun{/i}。{w}跟她走吧。"
+    r "{i}Asmuha{/i} [name], {i}wahi aydan bahaaratun{/i}.（阿拉伯语：她叫[name]，也是名水手。）{w}跟她走吧。"
 
 # game/script morocco samuel.rpy:695
 translate Chinese day15_samuel_raj_bathhouse_intro_ba3b9c20:
@@ -1192,7 +1192,7 @@ translate Chinese day15_samuel_raj_bathhouse_intro_10408a57:
 translate Chinese day15_samuel_raj_bathhouse_intro_05235a7f:
 
     # p "You didn't know my fur was supposed to be white, huh?"
-    p "是啊，我都不知道我的毛原来是白色的。"
+    p "你该不会不知道我的毛本来就是白色的吧？"
 
 # game/script morocco samuel.rpy:851
 translate Chinese day15_samuel_raj_bathhouse_intro_59d00568:
@@ -1612,7 +1612,7 @@ translate Chinese day15_samuel_raj_bathhouse_intro_8838aae8:
 translate Chinese day15_samuel_raj_bathhouse_intro_13b1c8a3:
 
     # s "True enough..."
-    s "说的也是。"
+    s "说得也是……"
 
 # game/script morocco samuel.rpy:1097
 translate Chinese day15_samuel_raj_bathhouse_intro_1c4323b0:
@@ -1786,7 +1786,7 @@ translate Chinese day15_samuel_raj_bathhouse_intro_097caa9a:
 translate Chinese day15_samuel_raj_bathhouse_intro_822190ae:
 
     # r "{i}Tamrati{/i}, [name]. Dates. The {i}tamar al-majul{/i} was also perfected here, as the {i}hammam{/i} was."
-    r "{i}Tamrati{/i}，[name]。椰枣。{i}tamar al-majul{/i}也和{i}浴场{/i}一样，是在这里做到极致的。"
+    r "{i}Tamrati{/i}，[name]。椰枣。{i}麦乔尔椰枣{/i}也和{i}浴场{/i}一样，是在这里做到极致的。"
 
 # game/script morocco samuel.rpy:1227
 translate Chinese day15_samuel_raj_bathhouse_intro_5b72f8f8:
@@ -3652,7 +3652,7 @@ translate Chinese day15_sam_bathhouse_scene_8ee54d7f:
 translate Chinese day15_sam_bathhouse_scene_6bddf22c:
 
     # "Sam clicks her teeth together, grin playful but sharp enough to tell you what you should've already guessed—that the maned wolf is accustomed to being in charge."
-    "Sam咔哒地磕了磕牙，笑得顽皮却又带着锋芒，提醒了你本该早就猜到的事——鬃狼习惯了掌控局面。"
+    "Sam上下牙咔哒一磕，笑得顽皮却又带着锋芒，提醒了你本该早就猜到的事——鬃狼习惯了掌控局面。"
 
 # game/script morocco samuel.rpy:2292
 translate Chinese day15_sam_bathhouse_scene_add0090d:
@@ -4096,7 +4096,7 @@ translate Chinese day15_sam_bathhouse_scene_78596d65:
 translate Chinese day15_sam_bathhouse_scene_cd28964f:
 
     # "Sam beckons you with a paw, and when you slide yourself over to the maned wolf, she wraps her arms tightly behind your back. She is, after all, still {i}Sam{/i}, despite everything—still with that affable grin, and her tail wagging."
-    "Sam招手示意你过去，你滑到鬃狼身边时，她用双臂紧紧环住你的背。毕竟，不管怎样，她还是{i}Sam{/i}——还是那副和善的笑容，尾巴摇个不停。"
+    "Sam招手示意你过去，你滑到鬃狼身边时，她用双臂紧紧环住你的背。毕竟，不管怎样，她还是{i}Sam{/i}——还是挂着那副和善的笑容，尾巴摇个不停。"
 
 # game/script morocco samuel.rpy:2490
 translate Chinese day15_sam_bathhouse_scene_c56c2ef4:
@@ -4276,7 +4276,7 @@ translate Chinese day15_communal_bath_e4efd126:
 translate Chinese day15_communal_bath_a25ef8dd:
 
     # "She welcomes you—Or so you assume at least—whatever she said sounded a bit like 'harbor'."
-    "她在欢迎你——至少你是这么猜的——她说的话听着有点像“harbor”。"
+    "她在欢迎你——至少你是这么猜的——她说的话听着有点像“哈伯”，跟“港口”一个音。"
 
 # game/script morocco samuel.rpy:2631
 translate Chinese day15_communal_bath_88d7e084:
@@ -4480,7 +4480,7 @@ translate Chinese day15_communal_bath_872b79a9:
 translate Chinese day15_communal_bath_8534ca42:
 
     # ". . ."
-    ". . ."
+    "……"
 
 # game/script morocco samuel.rpy:2754
 translate Chinese day15_communal_bath_4ef71cba:
@@ -6082,13 +6082,13 @@ translate Chinese day15_sam_hotel_7ccec57a:
 translate Chinese day15_sam_hotel_61d419a2:
 
     # p "Bleu?..."
-    p "Bleu？……（法语：蓝色？）"
+    p "Bleu?...（法语：蓝色？……）"
 
 # game/script morocco samuel.rpy:3736
 translate Chinese day15_sam_hotel_508623ae:
 
     # p "Bleu, bleu, bleu..."
-    p "Bleu，bleu，bleu……（法语：蓝，蓝，蓝……）"
+    p "Bleu, bleu, bleu...（法语：蓝，蓝，蓝……）"
 
 # game/script morocco samuel.rpy:3738
 translate Chinese day15_sam_hotel_769e9e51:
@@ -6544,7 +6544,7 @@ translate Chinese day15_sam_hotel_d87eae33:
 translate Chinese day15_sam_hotel_27e71b3f:
 
     # s "Sultan O'Connor."
-    s "苏丹O'Connor。"
+    s "O'Connor苏丹。"
 
 # game/script morocco samuel.rpy:4008
 translate Chinese day15_sam_hotel_8ebb0435:
@@ -6640,7 +6640,7 @@ translate Chinese day15_sam_hotel_528d09c6:
 translate Chinese day15_sam_hotel_d29d82d0:
 
     # s "Raj said it was... {i}balka{/i}-something—she wrote it down for me to show them stall—keepers, but you know... fat lot of good that does us fools, what can't read it."
-    s "Raj说这叫……{i}balka{/i}什么的——她写下来让我拿给摊主看，可你也知道……对我们这些不识字的傻瓜来说，那可没多大用。"
+    s "Raj说这叫……{i}巴尔卡{/i}什么的——她写下来让我拿给摊主看，可你也知道……对我们这些不认得本地字的傻瓜来说，那可没多大用。"
 
 # game/script morocco samuel.rpy:4056
 translate Chinese day15_sam_hotel_1ac424e2:
@@ -6862,7 +6862,7 @@ translate Chinese day15_sam_hotel_0c3503d7:
 translate Chinese day15_sam_hotel_3656dbb5:
 
     # "Or nothing at all: sitting, the heat of the canid lanky body at your side, to watch the wheeling gulls."
-    "或者什么都不做，就这么坐着，感受着身边犬科那修长身体的温度，看着盘旋的海鸥。"
+    "或者什么都不做，就这么坐着，感受着身边鬃狼那修长身体的体温，看着盘旋的海鸥。"
 
 # game/script morocco samuel.rpy:4156
 translate Chinese day15_sam_hotel_3b88c420:
@@ -7420,7 +7420,7 @@ translate Chinese day15_sam_hotel_56067459:
 translate Chinese day15_sam_hotel_7f8b785b:
 
     # "Pinned under her, and feeling how close she is with every pulse that forces you to confront how achingly aroused you've grown, you think several things."
-    "被她压在身下，感受着她贴得那么近，每一下脉搏都逼着你直面自己硬得发疼的事实，你想到了几件事。"
+    "被她压在身下，感受着她贴得那么近，身下每一下搏动都逼着你直面自己硬得发疼的事实，你想到了几件事。"
 
 # game/script morocco samuel.rpy:4416
 translate Chinese day15_sam_hotel_f2a4318f:
@@ -7690,7 +7690,7 @@ translate Chinese day15_sam_hotel_a63f630b:
 translate Chinese day15_sam_hotel_3c7314b5:
 
     # s "Did you... er—y'don't got knots, I can't tell."
-    s "你……呃——你又没那个结，我摸不准你完事没有。"
+    s "你……呃——你又没那个结，我感觉不出来你完事没有。"
 
 # game/script morocco samuel.rpy:4521
 translate Chinese day15_sam_hotel_cde92cc7:
