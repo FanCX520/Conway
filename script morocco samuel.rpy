@@ -2236,7 +2236,7 @@ translate Chinese day15_samuel_raj_bathhouse_intro_c4a92ce6:
 translate Chinese day15_samuel_raj_bathhouse_intro_83cb24b3:
 
     # "Not that you don't miss the bathhouse, particularly not once you've been given your old clothes back."
-    "倒不是说你不怀念那家浴场，尤其是在换回自己的旧衣服之后。"
+    "倒不是说你不怀念那家澡堂，尤其是在换回自己的旧衣服之后。"
 
 # game/script morocco samuel.rpy:1484
 translate Chinese day15_samuel_raj_bathhouse_intro_2708b8fe:
@@ -5530,7 +5530,7 @@ translate Chinese day15_sam_hotel_intro_8a97c79c:
 translate Chinese day15_sam_hotel_intro_875ce35a:
 
     # p ". . ."
-    p ". . ."
+    p "……"
 
 # game/script morocco samuel.rpy:3387
 translate Chinese day15_sam_hotel_intro_fff163da:
@@ -5608,13 +5608,13 @@ translate Chinese day15_sam_hotel_intro_880c5a11:
 translate Chinese day15_sam_hotel_intro_93d230a1:
 
     # "{i}\"He is a banker in Filadelfiya, of State Bensalveniya.\"{/i}"
-    "{i}“他是Bensalveniya州Filadelfiya的银行家。”{/i}"
+    "{i}“他是本萨尔韦尼亚州菲拉德尔菲亚的银行家。”{/i}"
 
 # game/script morocco samuel.rpy:3426
 translate Chinese day15_sam_hotel_intro_600eac7d:
 
     # "{i}\"How far is the caravan to Filadelfiya?\"{/i}"
-    "{i}“去Filadelfiya的驼队有多远？”{/i}"
+    "{i}“去菲拉德尔菲亚的驼队有多远？”{/i}"
 
 # game/script morocco samuel.rpy:3428
 translate Chinese day15_sam_hotel_intro_f66879de:
@@ -5626,7 +5626,7 @@ translate Chinese day15_sam_hotel_intro_f66879de:
 translate Chinese day15_sam_hotel_intro_870c7854:
 
     # "{i}\"Does the caravan go to Anebolis?\"{/i}"
-    "{i}“驼队去Anebolis吗？”{/i}"
+    "{i}“驼队去阿内波利斯吗？”{/i}"
 
 # game/script morocco samuel.rpy:3432
 translate Chinese day15_sam_hotel_intro_f871baeb:
@@ -8746,7 +8746,7 @@ translate Chinese day15_mogador_bathhouse_talk_perce_8f3fd391:
 translate Chinese day15_mogador_bathhouse_talk_perce_c9613e44:
 
     # r "I said I didn't know. Was that about the captain, Hannah? That's why we didn't load any?"
-    r "我说我不知道。那是为了船长吗，Hannah？所以我们才一点都没装？"
+    r "我说我不知道。那是因为船长吗，Hannah？所以我们才一点都没装？"
 
 # game/script morocco samuel.rpy:4975
 translate Chinese day15_mogador_bathhouse_talk_perce_baa532c4:
@@ -9388,7 +9388,7 @@ translate Chinese day15_mogador_bathhouse_talk_perce_eed89b33:
 translate Chinese day15_mogador_bathhouse_talk_perce_53ecc0ac:
 
     # "You follow the cheetah's example in exposing your fur to the sirocco, turning your limbs carefully to let the hot stream work all the way down to your skin."
-    "你学着猎豹的样子，让毛发迎着这阵沙漠热风似的气流，小心地转动四肢，让热气一直吹透到皮肤。"
+    "你学着猎豹的样子，让毛发迎着这阵西罗科风似的热流，小心地转动四肢，让热气一直吹透到皮肤。"
 
 # game/script morocco samuel.rpy:5229
 translate Chinese day15_mogador_bathhouse_talk_perce_b5d37cd9:
@@ -9550,7 +9550,7 @@ translate Chinese day15_mogador_bathhouse_talk_perce_7d7118ad:
 translate Chinese day15_mogador_bathhouse_talk_perce_f818fa2e:
 
     # "It's almost difficult to imagine [him] as the same person soaking in the scented water of the bathhouse, subdued and graceful."
-    "你几乎难以想象，[him]就是刚才那个泡在澡堂香水里、安静又优雅的人。"
+    "你几乎难以想象，[him]就是刚才那个泡在澡堂带着香气的池水里、安静又优雅的人。"
 
 # game/script morocco samuel.rpy:5322
 translate Chinese day15_mogador_bathhouse_talk_perce_1499ea33:
@@ -9862,7 +9862,7 @@ translate Chinese day15_sam_bathhouse_post_b8f08b52:
 translate Chinese day15_sam_bathhouse_post_833813ae:
 
     # s "Not as I'd trust my fortune to, there isn't. I suppose maybe Arthur wouldn't put me off on a boat, like, but... I bet he'd want to."
-    s "可没有能让我放心押上前途的地方。我想Arthur也许不至于把我扔上小艇打发走，嗯，但是……我敢说他心里是想的。"
+    s "可没有能让我放心押上前途的地方。我想Arthur也许不至于把我扔上小艇放逐，嗯，但是……我敢说他心里是想的。"
 
 # game/script morocco samuel.rpy:5419
 translate Chinese day15_sam_bathhouse_post_77ad5070:
@@ -10036,7 +10036,7 @@ translate Chinese day15_sam_bathhouse_post_f4a7d513:
 translate Chinese day15_sam_bathhouse_post_c5848055:
 
     # "You shove [him] playfully, and [he] rolls onto [his] side to give your nose a lick. It's a good opportunity to give the lanky canine a hug."
-    "你笑着推了[him]一把，[he]顺势侧过身来，舔了舔你的鼻子。正好趁机抱一抱这只瘦高的犬科。"
+    "你笑着推了[him]一把，[he]顺势侧过身来，舔了舔你的鼻子。正好趁机抱一抱这只瘦高的鬃狼。"
 
 # game/script morocco samuel.rpy:5471
 translate Chinese day15_sam_bathhouse_post_528b1d77:
@@ -10456,7 +10456,7 @@ translate Chinese day16_sam_hotel_post_2ce337d4:
 translate Chinese day16_sam_hotel_post_32424606:
 
     # "The accusation is as tongue-in-cheek as your protest; fortunately, you both seem to understand that."
-    "她的指责和你的反驳一样都是半开玩笑；好在你们俩似乎都心知肚明。"
+    "这句指责和你的反驳一样都是半开玩笑；好在你们俩似乎都心知肚明。"
 
 # game/script morocco samuel.rpy:5653
 translate Chinese day16_sam_hotel_post_bce889f1:
@@ -10498,7 +10498,7 @@ translate Chinese day16_sam_hotel_post_b47d803a:
 translate Chinese day16_sam_hotel_post_11ed2450:
 
     # "Reluctantly, you pull your clothes on as well; your trousers are a little the worse for wear, and you spill some of the scented water on it."
-    "你也不情不愿地穿上衣服；你的裤子有点破旧了，你还把一些香水洒在了上面。"
+    "你也不情不愿地穿上衣服；你的裤子经过昨晚已经有点不堪入目，你往上面倒了些玫瑰水。"
 
 # game/script morocco samuel.rpy:5668
 translate Chinese day16_sam_hotel_post_d4b295c1:
@@ -12166,7 +12166,7 @@ translate Chinese day16_sam_watch_other_options_7bfe9524:
 translate Chinese day16_sam_watch_other_options_9d64a522:
 
     # s "Quit the ship, like? Because it's gotten too dangerous? You think after what happened, we might settle down together? I'm not meant to be {i}kept{/i}."
-    s "离开这船，嗯？就因为这里变得太危险了？你以为出了那档子事以后，咱俩就能一起安顿下来？我生来就不是让人{i}养着{/i}的。"
+    s "离开这船，嗯？就因为这里变得太危险了？你以为发生了那些事以后，咱俩就能一起安顿下来？我生来就不是让人{i}养着{/i}的。"
 
 # game/script morocco samuel.rpy:6371
 translate Chinese day16_sam_watch_other_options_c632c19f:
