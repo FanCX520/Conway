@@ -19205,223 +19205,223 @@ translate Chinese day15_bedrene_838681fa:
 translate Chinese day15_bedrene_623cd8d7:
 
     # "He's nowhere near as good of an actor as he believes himself to be. You can tell that, while far from rejecting you, he's not fully satisfied by your choice. Too bad."
-    ""
+    "他自以为演技高明，实则差远了。你看得出来，他虽没有推开你，却并不完全满意你这般做法。可惜咯。"
 
 # game/script morocco wolf.rpy:9610
 translate Chinese day15_bedrene_6cbbdcea:
 
     # "His cock pokes between your cheeks. {w}You let out a little yelp. It's cold."
-    ""
+    "他的硬挺肉棒挤进你两瓣臀肉之间。{w}你忍不住轻轻喘了一声。好凉。"
 
 # game/script morocco wolf.rpy:9612
 translate Chinese day15_bedrene_91722af8:
 
     # "But there's no point in being coy here. You push down a little, letting him inside your own body. It's on."
-    ""
+    "但此时此刻也没必要再装矜持了。你稍稍往下压，让他一点点挤进你的身体里。正式开操了。"
 
 # game/script morocco wolf.rpy:9614
 translate Chinese day15_bedrene_a4c9a0e2:
 
     # "It's on, and it's... good. The shape slips in more easily than you thought. It feels good."
-    ""
+    "开操咯，而且...好舒服。那根蛇屌比你想象中更容易滑进去。感觉真的很棒。"
 
 # game/script morocco wolf.rpy:9616
 translate Chinese day15_bedrene_667b79fe:
 
     # "You feel its tip tickling your insides, places that start to get the embers of a fire inside your loins going. René moves his hips, easing it in with a complete absence of pain."
-    ""
+    "你感觉到它的龟头在你体内轻轻搔弄，那些隐秘的地方开始燃起热意，下腹渐渐烧了起来。René扭动着腰，一点点把它送得更深，完全没有一丝疼痛。"
 
 # game/script morocco wolf.rpy:9618
 translate Chinese day15_bedrene_421b7464:
 
     # rs "Well... There's value in getting straight to the point. {w}I suppose."
-    rs ""
+    rs "嗯...直奔主题也挺好的。{w}大概吧。"
 
 # game/script morocco wolf.rpy:9620
 translate Chinese day15_bedrene_b9e68d0f:
 
     # "He doesn't sound persuaded by his own argument. He was hoping for something more."
-    ""
+    "听起来他也没被自己的话说服。他原本期待更多花样。"
 
 # game/script morocco wolf.rpy:9622
 translate Chinese day15_bedrene_b8126d39:
 
     # "But his body can't lie—not now that you can feel it inside your own. He's enjoying you quite a bit."
-    ""
+    "但他的身体骗不了你——尤其是现在你能清楚感觉到它在你体内跳动的样子。他其实相当享受着你。"
 
 # game/script morocco wolf.rpy:9624
 translate Chinese day15_bedrene_3b873324:
 
     # "He pushes deeper. You bite your lip. The shape is... more pleasurable than you thought."
-    ""
+    "他往更深处顶去。你忍不住咬住嘴唇。那根蛇屌的形状...比你想象中还要舒服。"
 
 # game/script morocco wolf.rpy:9626
 translate Chinese day15_bedrene_754e3423:
 
     # "He settles into a rhythm, a series of slow pushes and pulls. In, out, slowly and softly. Not enough to go all the way, though. {w}He wants you to do your part."
-    ""
+    "他有节奏地抽插，缓慢地一进一出。进去，抽出来，又慢又轻。却始终没有整根没入。{w}他在等你自己动起来。"
 
 # game/script morocco wolf.rpy:9628
 translate Chinese day15_bedrene_d8fe02ee:
 
     # "You oblige, accompanying his movement. It's something you realize you never truly experienced before."
-    ""
+    "你顺从地配合着他的动作。你突然意识到，这种感觉是自己从未真正体验过的。"
 
 # game/script morocco wolf.rpy:9630
 translate Chinese day15_bedrene_0c2687b5:
 
     # "This is someone with experience. A ton more experience than you're used to."
-    ""
+    "这人床上功夫技艺高超。高超到比你以往习惯的更加熟练。"
 
 # game/script morocco wolf.rpy:9632
 translate Chinese day15_bedrene_2d892881:
 
     # "The snake knows exactly what he wants. He knows how he wants his pleasure, he knows how to angle and rub against you to extract as much from you as possible."
-    ""
+    "这条蛇清楚地知道自己想要什么。他知道自己该如何取乐，知道该如何调整角度、摩擦你的身体，好从你身上榨取尽可能多的快感。"
 
 # game/script morocco wolf.rpy:9634
 translate Chinese day15_bedrene_9803ae63:
 
     # "And he knows how to do the same for you."
-    ""
+    "而且他也知道该如何同样让你舒服。"
 
 # game/script morocco wolf.rpy:9636
 translate Chinese day15_bedrene_196a6fcc:
 
     # "You feel his tip searching inside you. Pushing against walls, looking for the spots where he can push your body to the highest pleasure. And finding them."
-    ""
+    "你感觉到他的龟头在你体内四处探寻。顶着肠壁，仔细寻找能把你的身体推向最高潮的那些敏感点。并且找到了它们。"
 
 # game/script morocco wolf.rpy:9638
 translate Chinese day15_bedrene_1ee765d3:
 
     # "You can't suppress a moan. He knows how to push your buttons."
-    ""
+    "你忍不住发出一声呻吟。他太知道该怎么挑起你的反应了。"
 
 # game/script morocco wolf.rpy:9640
 translate Chinese day15_bedrene_91d77af2:
 
     # "You feel a faint breeze on your own body as the tip of your cock gets further and further out of its sheath."
-    ""
+    "你感觉到自己的身体上掠过一丝微风，因为你的龟头正一点点从鞘里探出来，渴望寻求更多快感。"
 
 # game/script morocco wolf.rpy:9642
 translate Chinese day15_bedrene_d642fae6:
 
     # "It's nigh impossible to resist. Bad as he might be as a person and as a bounty hunter, he is definitely a skilled lover."
-    ""
+    "几乎不可能抗拒。尽管他作为人和赏金猎人可能不怎么样，但作为情人绝对很有一手。"
 
 # game/script morocco wolf.rpy:9644
 translate Chinese day15_bedrene_ef5fdf15:
 
     # "And... a gentle one too. You can barely feel anything other than pleasure, down there. He slips in so easily, it's hard to tell if it's skill or the perks of reptilian anatomy."
-    ""
+    "而且...还很温柔。你在下面几乎感觉不到除了快感之外的任何东西。他滑进来得如此轻松，让人分不清是技巧，还是爬行动物身体结构带来的便利。"
 
 # game/script morocco wolf.rpy:9646
 translate Chinese day15_bedrene_cbe40f68:
 
     # "Your hips start to follow along with his rhythm. You push against his crotch as he swings upwards, getting him deeper. Pushing his cock against a spot that..."
-    ""
+    "你的腰开始跟着他的节奏动起来。当他向上顶时，你也往他的胯部压去，让他进得更深。让他的肉棒顶到一个让人..."
 
 # game/script morocco wolf.rpy:9648
 translate Chinese day15_bedrene_7e18eb8e:
 
     # "No! Focus. Don't get lost in the pleasure. It's what he wants."
-    ""
+    "不！集中精神。别沉溺在快感里。这正是他想要的。"
 
 # game/script morocco wolf.rpy:9650
 translate Chinese day15_bedrene_e05af3a2:
 
     # "But... isn't your goal here to give him exactly what he wants? To trick him into thinking he won? To let him just have his way..."
-    ""
+    "但...你在这里的目标不就是给他正好想要的东西吗？骗他以为自己赢了？就让他随心所欲..."
 
 # game/script morocco wolf.rpy:9652
 translate Chinese day15_bedrene_bbcedb01:
 
     # "You let out a soft \"mrow...\" before catching your tongue."
-    ""
+    "你发出一声轻柔的“喵...”才及时收住舌头。"
 
 # game/script morocco wolf.rpy:9654
 translate Chinese day15_bedrene_6298f8e1:
 
     # rs "That's the spirit, my friend. Let us make love, rather than fuck."
-    rs ""
+    rs "这就对了，我的朋友。让我们好好享受做爱，而不是单纯地干。"
 
 # game/script morocco wolf.rpy:9656
 translate Chinese day15_bedrene_f7dff55d:
 
     # rs "Let us make the most out of a... mutually beneficial arrangement."
-    rs ""
+    rs "让我们好好利用这段...互惠互利的安排。"
 
 # game/script morocco wolf.rpy:9658
 translate Chinese day15_bedrene_ec8e3adf:
 
     # "You're... confused. Does he want you to have fun? Genuinely?"
-    ""
+    "你...有些困惑。他是真的希望你也享受吗？真心的？"
 
 # game/script morocco wolf.rpy:9660
 translate Chinese day15_bedrene_c5e43191:
 
     # "No, that's the trap. It's his power game. You take your pleasure, you play right into his hand."
-    ""
+    "不，那是个陷阱。这是他的权力游戏。你一旦沉浸在快感里，就正好落入了他的圈套。"
 
 # game/script morocco wolf.rpy:9662
 translate Chinese day15_bedrene_ea0f6cdf:
 
     # "But... That's why you're here, isn't it? {w}You moan. You think that's why. Maybe."
-    ""
+    "但是...你来这里不就是为了这个吗？{w}你发出一声呻吟。你觉得是这样。也许吧。"
 
 # game/script morocco wolf.rpy:9664
 translate Chinese day15_bedrene_19d2d1c7:
 
     # "To make him believe he won. Which means... pleasure him. Or maybe letting him pleasure you."
-    ""
+    "得让他相信他赢了。那就意味着...得取悦他。或者让他取悦你。"
 
 # game/script morocco wolf.rpy:9666
 translate Chinese day15_bedrene_b1cce8c3:
 
     # "Or both. Business and pleasure. And the pleasure is undeniable."
-    ""
+    "又或者，两者兼得。公事与欢愉并存，而那份欢愉是无法否认的。"
 
 # game/script morocco wolf.rpy:9674
 translate Chinese day15_bedrene_1e632594:
 
     # "Saddle up, knight. It's time to bring this horse to the stable."
-    ""
+    "骑上来吧，骑士。该让这匹野马入库了。"
 
 # game/script morocco wolf.rpy:9676
 translate Chinese day15_bedrene_37eb12cd:
 
     # "You accelerate. Rather than letting René set the rhythm, you start dictating the rules of engagement."
-    ""
+    "你加快了节奏。不再任由René掌控基调，而是开始主导这场博弈的规则。"
 
 # game/script morocco wolf.rpy:9678
 translate Chinese day15_bedrene_34dd5296:
 
     # "The snake's breath catches in his throat. You managed to surprise him. Maybe defeat him, you think."
-    ""
+    "蛇的呼吸骤然一滞。你竟真的让他措手不及。或者甚至征服了他，你心想。"
 
 # game/script morocco wolf.rpy:9680
 translate Chinese day15_bedrene_8aa03e87:
 
     # "You tighten up and push down. Again, and again, and again."
-    ""
+    "你夹紧他的肉棒，向下坐去。一次，又一次，持续不断。"
 
 # game/script morocco wolf.rpy:9682
 translate Chinese day15_bedrene_9137373a:
 
     # rs "Hmmff... You..."
-    rs ""
+    rs "唔嗯...你..."
 
 # game/script morocco wolf.rpy:9684
 translate Chinese day15_bedrene_523c3472:
 
     # "There is a certain newness to it. Sex as... conquest? No, not exactly. Sex as a {i}game{/i}."
-    ""
+    "这种感觉很新奇。把性当作...征服？不，不全是。把性当作一场{i}较量{/i}。"
 
 # game/script morocco wolf.rpy:9686
 translate Chinese day15_bedrene_9eec211d:
 
     # "Two anti-lovers, locked in a game of pleasure. Each thinking they got one over the other. Only one of them acting the part."
-    ""
+    "两个算不上情人的家伙，深陷于一场欢愉的较量。两人都以为自己占了上风，却只有一人能赢下这局较量。"
 
 # game/script morocco wolf.rpy:9688
 translate Chinese day15_bedrene_2017e423:
