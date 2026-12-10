@@ -8032,7 +8032,7 @@ translate Chinese day15_wolf_morocco_torres_ac8d8345:
 translate Chinese day15_wolf_morocco_torres_4e3a3518:
 
     # w "Sun's almost at the point when people wake up."
-    w "太阳快到把人照醒的时辰了。"
+    w "太阳快到把人照醒的时候了。"
 
 # game/script morocco wolf.rpy:3823
 translate Chinese day15_wolf_morocco_torres_356125e6:
@@ -8056,7 +8056,7 @@ translate Chinese day15_wolf_morocco_torres_1f5cc41a:
 translate Chinese day15_wolf_morocco_torres_5a3ad98a:
 
     # "You watch him return to the world of tight chaos, rowdy people, and shouted orders that is daily life on the Conway."
-    "你看着他回到Conway上那充斥着紧凑混乱、喧闹人群和吆喝命令的日常生活。"
+    "你看着他回到Conway号上那充斥着紧凑混乱、喧闹人群和吆喝命令的日常生活。"
 
 # game/script morocco wolf.rpy:3833
 translate Chinese day15_wolf_morocco_torres_6d862d44:
@@ -8134,7 +8134,7 @@ translate Chinese day15_wolf_morocco_torres_299e9ff0:
 translate Chinese day15_wolf_morocco_torres_d39ad212:
 
     # "You hear more from the folks who've been spending time exploring Mogador. Apparently the local drinks are pretty nice, and so are the local bathhouses."
-    "你听到更多关于探索莫加多尔镇的见闻。据说当地的酒很不错，澡堂也是。"
+    "你听到更多关于探索Mogador的见闻。据说当地的酒很不错，澡堂也是。"
 
 # game/script morocco wolf.rpy:3891
 translate Chinese day15_wolf_morocco_torres_5168e944:
@@ -8392,7 +8392,7 @@ translate Chinese day15_wolf_morocco_torres_b4fd0cad:
 translate Chinese day15_wolf_morocco_torres_e4199000:
 
     # p "I've had some experience handling stubborn animals, though. You end up picking up a few things."
-    p "不过我有些对付倔动物的经验。总会学到点东西。"
+    p "不过我有些对付倔人的经验。总会学到点东西。"
 
 # game/script morocco wolf.rpy:4053
 translate Chinese day15_wolf_morocco_torres_bdb819db:
@@ -8554,7 +8554,7 @@ translate Chinese day15_wolf_morocco_torres_875ce35a_12:
 translate Chinese day15_wolf_morocco_torres_5cd05285:
 
     # p "So... {w}What do you do to pass the time?"
-    p "那么……{w}你都做些什么来打发时间？"
+    p "那么...{w}你都做些什么来打发时间？"
 
 # game/script morocco wolf.rpy:4128
 translate Chinese day15_wolf_morocco_torres_ae25a0e6:
@@ -8602,7 +8602,7 @@ translate Chinese day15_wolf_morocco_torres_bf2ccc0d:
 translate Chinese day15_wolf_morocco_torres_6232ada2:
 
     # p "Just... Stare at the wall all day?"
-    p "就……整天盯着墙看？"
+    p "就...整天盯着墙看？"
 
 # game/script morocco wolf.rpy:4146
 translate Chinese day15_wolf_morocco_torres_484bf6e4:
@@ -8686,7 +8686,7 @@ translate Chinese day15_wolf_morocco_torres_c2de58f7:
 translate Chinese day15_wolf_morocco_torres_5301bdbf:
 
     # w "All right, all right! Ugh... {w}It's mostly this."
-    w "好啦，好啦！呃……{w}主要是这个。"
+    w "好啦，好啦！呃...{w}主要是这个。"
 
 # game/script morocco wolf.rpy:4186
 translate Chinese day15_wolf_morocco_torres_1fffdf3f:
@@ -8704,7 +8704,7 @@ translate Chinese day15_wolf_morocco_torres_476c6e02:
 translate Chinese day15_wolf_morocco_torres_d25e57ab:
 
     # "No, wait. It's..."
-    "不，等等。这是……"
+    "不，等等。这是..."
 
 # game/script morocco wolf.rpy:4194
 translate Chinese day15_wolf_morocco_torres_a28544e3:
@@ -8728,7 +8728,7 @@ translate Chinese day15_wolf_morocco_torres_15b8b284:
 translate Chinese day15_wolf_morocco_torres_ade9de61:
 
     # p "Didn't expect you to give up. But I have to say, I can't remember seeing you pulling it out since... well, the last time I saw it."
-    p "我从没觉得你会放弃，不过不得不说……自打上回见过之后，我好像再没见你吹过了。"
+    p "我从没觉得你会放弃，不过不得不说...自打上回见过之后，我好像再没见你吹过了。"
 
 # game/script morocco wolf.rpy:4204
 translate Chinese day15_wolf_morocco_torres_232fcb57:
@@ -8758,7 +8758,7 @@ translate Chinese day15_wolf_morocco_torres_08ec9ff5:
 translate Chinese day15_wolf_morocco_torres_49c72295:
 
     # p "Yes, but..."
-    p "是的，但是……"
+    p "是的，但是..."
 
 # game/script morocco wolf.rpy:4218
 translate Chinese day15_wolf_morocco_torres_0f6ae0df:
@@ -8782,7 +8782,7 @@ translate Chinese day15_wolf_morocco_torres_78cb017a:
 translate Chinese day15_wolf_morocco_torres_25898628:
 
     # "Then, without saying anything, he puts the fife to his lips."
-    "接着，他什么也没说，把竖笛凑到唇边。"
+    "接着，他什么也没说，把横笛凑到唇边。"
 
 # game/script morocco wolf.rpy:4230
 translate Chinese day15_wolf_morocco_torres_dc2550f3:
@@ -8806,7 +8806,7 @@ translate Chinese day15_wolf_morocco_torres_3b06d4ea:
 translate Chinese day15_wolf_morocco_torres_90b93b6a:
 
     # "It's..."
-    "这……"
+    "这..."
 
 # game/script morocco wolf.rpy:4241
 translate Chinese day15_wolf_morocco_torres_de95bb14:
@@ -8890,7 +8890,7 @@ translate Chinese day15_wolf_morocco_torres_e7799ee8:
 translate Chinese day15_wolf_morocco_torres_46a51e2b:
 
     # w "It's so frustrating. I've been playing this bloody thing every day for the past couple of weeks and... Nothing."
-    w "太让人沮丧了。过去几周我每天都在摆弄这该死的东西，结果……毫无长进。"
+    w "太让人沮丧了。过去几周我每天都在摆弄这该死的东西，结果...毫无长进。"
 
 # game/script morocco wolf.rpy:4287
 translate Chinese day15_wolf_morocco_torres_3d0f99a2:
@@ -8914,7 +8914,7 @@ translate Chinese day15_wolf_morocco_torres_d5249308:
 translate Chinese day15_wolf_morocco_torres_6c83f458:
 
     # w "And then... It's like I can't recall any of it. Goes right out the window when I try."
-    w "然后……就好像我全忘了。一试就全抛到九霄云外。"
+    w "然后...就好像我全忘了。一试就全抛到九霄云外。"
 
 # game/script morocco wolf.rpy:4300
 translate Chinese day15_wolf_morocco_torres_4af166e6:
@@ -8932,7 +8932,7 @@ translate Chinese day15_wolf_morocco_torres_ee643dc6:
 translate Chinese day15_wolf_morocco_torres_cca7152d:
 
     # p "Maybe... the fife just isn't your instrument."
-    p "也许……横笛根本不适合你。"
+    p "也许...横笛根本不适合你。"
 
 # game/script morocco wolf.rpy:4311
 translate Chinese day15_wolf_morocco_torres_7b7a3c8c:
@@ -8992,7 +8992,7 @@ translate Chinese day15_wolf_morocco_torres_8337703c_15:
 translate Chinese day15_wolf_morocco_torres_d68da6a5:
 
     # p "I... can imagine the frustration."
-    p "我……能想象那种挫败感。"
+    p "我...能想象那种挫败感。"
 
 # game/script morocco wolf.rpy:4336
 translate Chinese day15_wolf_morocco_torres_8337703c_16:
@@ -9016,7 +9016,7 @@ translate Chinese day15_wolf_morocco_torres_54af37e0:
 translate Chinese day15_wolf_morocco_torres_ace7a378:
 
     # w "Look... {w}Let's just stop this conversation where we're at, shall we?"
-    w "听着……{w}我们就到此为止，别谈这个了，好吗？"
+    w "听着...{w}我们就到此为止，别谈这个了，好吗？"
 
 # game/script morocco wolf.rpy:4346
 translate Chinese day15_wolf_morocco_torres_875ce35a_14:
@@ -9058,7 +9058,7 @@ translate Chinese day15_wolf_morocco_torres_d8e3f8a5:
 translate Chinese day15_wolf_morocco_torres_6494338c:
 
     # w "Heh... {w}It's funny."
-    w "呵……{w}真好笑。"
+    w "呵...{w}真好笑。"
 
 # game/script morocco wolf.rpy:4369
 translate Chinese day15_wolf_morocco_torres_21172b5e:
@@ -9124,13 +9124,13 @@ translate Chinese day15_wolf_morocco_torres_cb64e404:
 translate Chinese day15_wolf_morocco_torres_e81efaa7:
 
     # "Wait..."
-    "等等……"
+    "等等..."
 
 # game/script morocco wolf.rpy:4404
 translate Chinese day15_wolf_morocco_torres_ffc72987:
 
     # p "Is that... Torres?"
-    p "那是……Torres吗？"
+    p "那是...Torres吗？"
 
 # game/script morocco wolf.rpy:4406
 translate Chinese day15_wolf_morocco_torres_2d9d3545:
@@ -9196,7 +9196,7 @@ translate Chinese day15_wolf_morocco_torres_179bcbb1:
 translate Chinese day15_wolf_morocco_torres_2909929d:
 
     # w "Come on, you overgrown pigeon. Up you go..."
-    w "拜托，你这只傻大个儿鸽子。快起来啊……"
+    w "拜托，你这只傻大鸽。快起来啊..."
 
 # game/script morocco wolf.rpy:4453
 translate Chinese day15_wolf_morocco_torres_6cca9995:
@@ -9220,19 +9220,19 @@ translate Chinese day15_wolf_morocco_torres_e911f008:
 translate Chinese day15_wolf_morocco_torres_1080a979:
 
     # t "Tha... thank you, lads. Whew... Wild night."
-    t "谢……谢谢了，伙计们。呼……昨晚可真够疯的。"
+    t "谢...谢谢了，伙计们。呼...昨晚可真够疯的。"
 
 # game/script morocco wolf.rpy:4467
 translate Chinese day15_wolf_morocco_torres_8c52a548:
 
     # t "I, hah... May have had one drink too many... But if that's not the sign of a—ow, my head..."
-    t "我，哈……可能多喝了一杯……但要不是——哎哟，我的头……"
+    t "我，哈...可能多喝了一杯...但要不是——哎哟，我的头..."
 
 # game/script morocco wolf.rpy:4471
 translate Chinese day15_wolf_morocco_torres_ca8f66d0:
 
     # p "Easy there, Torres. Find your balance."
-    p "慢点，Torres。找到你的平衡点。"
+    p "慢点，Torres。站稳点。"
 
 # game/script morocco wolf.rpy:4473
 translate Chinese day15_wolf_morocco_torres_48281472:
@@ -9244,7 +9244,7 @@ translate Chinese day15_wolf_morocco_torres_48281472:
 translate Chinese day15_wolf_morocco_torres_9a40b62b:
 
     # t "What do you know about balance, you... {i}como se llama...{/i} you absolute... {w}Whoa..."
-    t "你懂什么平衡，你这个……{i}como se llama...{/i}（西班牙语：你叫什么来着）你这彻头彻尾的……{w}哇啊……"
+    t "你懂什么稳重，你这个...{i}你叫什么来着{/i}你这彻头彻尾的...{w}哇啊..."
 
 # game/script morocco wolf.rpy:4486
 translate Chinese day15_wolf_morocco_torres_b7bd10d9:
@@ -9256,7 +9256,7 @@ translate Chinese day15_wolf_morocco_torres_b7bd10d9:
 translate Chinese day15_wolf_morocco_torres_32ff8877:
 
     # "Talk about three sheets to the wind. The sheets have fully come off and must be well on their way to Galicia."
-    "真是醉得不轻。这何止是帆被吹跑，简直是连桅杆都一起吹到加利西亚去了。"
+    "真是醉得不轻。这何止是帆被吹跑，简直是连桅杆都一起吹到Galicia去了。"
 
 # game/script morocco wolf.rpy:4494
 translate Chinese day15_wolf_morocco_torres_f6b0d77f:
@@ -9268,7 +9268,7 @@ translate Chinese day15_wolf_morocco_torres_f6b0d77f:
 translate Chinese day15_wolf_morocco_torres_143888e7:
 
     # t "Hurk...!"
-    t "呃呕……！"
+    t "呃呕...！"
 
 # game/script morocco wolf.rpy:4500
 translate Chinese day15_wolf_morocco_torres_098fce65:
@@ -9292,7 +9292,7 @@ translate Chinese day15_wolf_morocco_torres_8223a3f9:
 translate Chinese day15_wolf_morocco_torres_7db0fe55:
 
     # "Then he reaches the edge of the shore and, well..."
-    "然后他跑到岸边，接着，嗯……"
+    "然后他跑到岸边，接着，嗯..."
 
 # game/script morocco wolf.rpy:4516
 translate Chinese day15_wolf_morocco_torres_34afa7a8:
@@ -9316,7 +9316,7 @@ translate Chinese day15_wolf_morocco_torres_45c5f9e2:
 translate Chinese day15_wolf_morocco_torres_54767662:
 
     # w "Sigh..."
-    w "唉……"
+    w "唉..."
 
 # game/script morocco wolf.rpy:4531
 translate Chinese day15_wolf_morocco_torres_4e0395da:
@@ -9352,7 +9352,7 @@ translate Chinese day15_wolf_morocco_torres_046127fe:
 translate Chinese day15_wolf_morocco_torres_5c95a9f8:
 
     # w "Okay... okay."
-    w "好了……好了。"
+    w "好了...好了。"
 
 # game/script morocco wolf.rpy:4545
 translate Chinese day15_wolf_morocco_torres_473c9321:
@@ -9424,13 +9424,13 @@ translate Chinese day15_wolf_morocco_torres_76c036b7:
 translate Chinese day15_wolf_morocco_torres_0ac1e0fb:
 
     # "The bird tries to peck Wolf on the face. Wait, maybe it's a kiss on the cheek? He is Spanish, after all. That's something they do, right?"
-    "那只鸟试图啄Wolf的脸。等等，也许是想亲脸颊？他毕竟是西班牙人。他们就是会那样做的，对吧？"
+    "那只游隼试图啄Wolf的脸。等等，也许是想亲脸颊？他毕竟是西班牙人。他们就是会那样做的，对吧？"
 
 # game/script morocco wolf.rpy:4583
 translate Chinese day15_wolf_morocco_torres_d6f354e7:
 
     # "Hard to tell from this distance. Wolf nevertheless evades it with trained precision, grabbing his beak with a paw. Torres emits a muffled whistle that slowly turns into a whine."
-    "离这么远很难分辨。但Wolf还是以训练有素的精准躲开了，用爪子抓住了他的喙。托雷斯发出一声闷闷的哨音，慢慢变成了呜咽。"
+    "离这么远很难分辨。但Wolf还是以训练有素的精准躲开了，用爪子抓住了他的喙。Torres发出一声闷闷的哨音，慢慢变成了呜咽。"
 
 # game/script morocco wolf.rpy:4585
 translate Chinese day15_wolf_morocco_torres_e3bd22b0:
@@ -9484,7 +9484,7 @@ translate Chinese day15_wolf_morocco_torres_e3887ba1:
 translate Chinese day15_wolf_morocco_torres_ed600a8c:
 
     # "The unbuttoned shirt, also, suggests a level of comfort and confidence that the painted dog mostly lacks. {w}And... a very toned and well-maintained body underneath."
-    "敞开的衬衫也透出一种从容与自信——这通常是那只彩绘犬所欠缺的。{w}而且……底下是副锻炼得当、保养精良的身躯。"
+    "敞开的衬衫也透出一种从容与自信——这通常是那只彩绘犬所欠缺的。{w}而且...底下是副锻炼得当、保养精良的身躯。"
 
 # game/script morocco wolf.rpy:4615
 translate Chinese day15_wolf_morocco_torres_d7ff63c0:
@@ -9502,7 +9502,7 @@ translate Chinese day15_wolf_morocco_torres_fd88a372:
 translate Chinese day15_wolf_morocco_torres_0a7dcfee:
 
     # p "Uh... I'm sorry, I..."
-    p "呃……抱歉，我……"
+    p "呃...抱歉，我..."
 
 # game/script morocco wolf.rpy:4621
 translate Chinese day15_wolf_morocco_torres_44bc6168:
@@ -9538,7 +9538,7 @@ translate Chinese day15_wolf_morocco_torres_1b07f4a0:
 translate Chinese day15_wolf_morocco_torres_d285893e:
 
     # q "Please forgive my accent, I don't often get a chance to practice. Those r's are so difficult... Such a fascinating language. Like a juvenile version of German."
-    q "请原谅我的口音，我不常有机会练习。那些“r”音太难了……真是迷人的语言。像德语的少年版。"
+    q "请原谅我的口音，我不常有机会练习。那些“r”音太难了...真是迷人的语言。像德语的少年版。"
 
 # game/script morocco wolf.rpy:4637
 translate Chinese day15_wolf_morocco_torres_88938202:
@@ -9550,7 +9550,7 @@ translate Chinese day15_wolf_morocco_torres_88938202:
 translate Chinese day15_wolf_morocco_torres_2d57e853:
 
     # rs "Please, call me René. René Serrault, scholar.{w} Hopefully the long trip across the sea hasn't {i}completely{/i} wasted my brain."
-    rs "请叫我René， René Serrault，学者。{w}希望这趟漫长的越洋之旅没有{i}完全{/i}折腾废我的脑子。"
+    rs "请叫我René.René Serrault学者。{w}希望这趟漫长的越洋之旅没有{i}完全{/i}折腾废我的脑子。"
 
 # game/script morocco wolf.rpy:4646
 translate Chinese day15_wolf_morocco_torres_3827fbee:
@@ -9568,7 +9568,7 @@ translate Chinese day15_wolf_morocco_torres_7efde5a1:
 translate Chinese day15_wolf_morocco_torres_2cd683f5:
 
     # p "[name], [name] [family_name]. I'm, uh... a sailor."
-    p "[name], [name] [family_name]. 我，呃……是个水手。"
+    p "[name], [name] [family_name]. 我，呃...是个水手。"
 
 # game/script morocco wolf.rpy:4654
 translate Chinese day15_wolf_morocco_torres_aea7c741:
@@ -9580,13 +9580,13 @@ translate Chinese day15_wolf_morocco_torres_aea7c741:
 translate Chinese day15_wolf_morocco_torres_076baff6:
 
     # rs "Speaking of, is your friend all right? He seems to be having a, uh... rough morning."
-    rs "说到这个，你的朋友还好吗？他看起来，呃……早上过得有点艰难。"
+    rs "说到这个，你的朋友还好吗？他看起来，呃...早上过得有点艰难。"
 
 # game/script morocco wolf.rpy:4667
 translate Chinese day15_wolf_morocco_torres_7c2b9093:
 
     # "You look at Torres and Wolf. The bird, still lying on the sand, seems to be recounting some kind of story, tears swelling in his eyes. Wolf looks like he's about ready to strangle him."
-    "你看向Torres与Wolf。那只鸟还躺在沙地上，似乎在讲述某种故事，眼里噙着泪水。Wolf看起来已经做好掐死他的准备了。"
+    "你看向Torres与Wolf。那只游隼还躺在沙地上，似乎在讲述某种故事，眼里噙着泪水。Wolf看起来已经做好掐死他的准备了。"
 
 # game/script morocco wolf.rpy:4678
 translate Chinese day15_wolf_morocco_torres_1414f5fd:
@@ -9604,7 +9604,7 @@ translate Chinese day15_wolf_morocco_torres_f609f900:
 translate Chinese day15_wolf_morocco_torres_cd46ebbc:
 
     # rs "I myself try to stop early. I know I can't hold my alcohol as well as you sailors can. {w}And, well... A scholar's stipend rarely pays enough for a significant tab."
-    rs "我自己会尽量早点停。我知道我不像你们水手那么能喝。{w}而且，嗯……学者的津贴很少够付一大笔酒账。"
+    rs "我自己会尽量早点停。我知道我不像你们水手那么能喝。{w}而且，嗯...学者的津贴很少够付一大笔酒账。"
 
 # game/script morocco wolf.rpy:4686
 translate Chinese day15_wolf_morocco_torres_b30d0abf:
@@ -9640,7 +9640,7 @@ translate Chinese day15_wolf_morocco_torres_f8088854:
 translate Chinese day15_wolf_morocco_torres_246c96fc:
 
     # p "Ah, we're from the Conway. We only made land yesterday, you might not have even seen it yet."
-    p "啊，我们来自Conway。我们昨天才靠岸，你可能还没看到它。"
+    p "啊，我们来自Conway号。我们昨天才靠岸，你可能还没看到它。"
 
 # game/script morocco wolf.rpy:4702
 translate Chinese day15_wolf_morocco_torres_32d3bf6b:
@@ -9652,13 +9652,13 @@ translate Chinese day15_wolf_morocco_torres_32d3bf6b:
 translate Chinese day15_wolf_morocco_torres_e258bc2a:
 
     # rs "The Conway! But of course, of course. What a beautiful name. Really rolls off the tongue."
-    rs "“Conway”！当然了，当然了。多美的名字。读起来真顺口。"
+    rs "Conway号！当然了，当然了。多美的名字。读起来真顺口。"
 
 # game/script morocco wolf.rpy:4706
 translate Chinese day15_wolf_morocco_torres_a6f48788:
 
     # rs "Conway.{w} Cooohn-way.{w} Con-wah-ee."
-    rs "康威。{w}康——昂——威——。{w}康——威——诶。"
+    rs "Conway号{w}康——昂——威——。{w}康——威——诶。"
 
 # game/script morocco wolf.rpy:4708
 translate Chinese day15_wolf_morocco_torres_466f65d7:
@@ -9760,7 +9760,7 @@ translate Chinese day15_wolf_morocco_torres_e75766d4:
 translate Chinese day15_wolf_morocco_torres_d31cb806:
 
     # "You chuckle. All it took was a short chat and you're right back to feeling like when you first set foot aboard the Conway."
-    "你轻声笑了。仅仅一次简短的交谈，你就感觉自己仿佛又回到了初次踏上Conway甲板时的样子。"
+    "你轻声笑了。仅仅一次简短的交谈，你就感觉自己仿佛又回到了初次踏上Conway号甲板时的样子。"
 
 # game/script morocco wolf.rpy:4766
 translate Chinese day15_wolf_morocco_torres_d88a3c5f:
@@ -9826,7 +9826,7 @@ translate Chinese day15_wolf_morocco_torres_ef0ce657:
 translate Chinese day15_wolf_morocco_torres_1db1f8f7:
 
     # w "We're taking him back to the Conway, now."
-    w "我们现在带他回Conway。"
+    w "我们现在带他回Conway号。"
 
 # game/script morocco wolf.rpy:4796
 translate Chinese day15_wolf_morocco_torres_cb9f52d1:
@@ -9856,7 +9856,7 @@ translate Chinese day15_wolf_morocco_torres_97ccbdf0:
 translate Chinese day15_wolf_morocco_torres_ad7ad443:
 
     # p "All right, Torres. Hop on then..."
-    p "好吧，Torres。那就上来吧……"
+    p "好吧，Torres。那就上来吧..."
 
 # game/script morocco wolf.rpy:4813
 translate Chinese day15_wolf_morocco_torres_cf141e64:
@@ -9874,7 +9874,7 @@ translate Chinese day15_wolf_morocco_torres_c6531872:
 translate Chinese day15_wolf_morocco_torres_d1d8e19a:
 
     # "He's lighter than expected. You suppose it makes sense, for a bird."
-    "他比预想的要轻。你觉得这倒也合理，毕竟他是只鸟。"
+    "他比预想的要轻。你觉得这倒也合理，毕竟他是一种鸟。"
 
 # game/script morocco wolf.rpy:4825
 translate Chinese day15_wolf_morocco_torres_7e33fc6d:
@@ -9922,7 +9922,7 @@ translate Chinese day15_wolf_morocco_torres_e60be1bf:
 translate Chinese day15_wolf_morocco_torres_aedce946:
 
     # t "I'm so sorry, lad..."
-    t "真的很抱歉，伙计……"
+    t "真的很抱歉，伙计..."
 
 # game/script morocco wolf.rpy:4852
 translate Chinese day15_wolf_morocco_torres_04c729a2:
@@ -9934,7 +9934,7 @@ translate Chinese day15_wolf_morocco_torres_04c729a2:
 translate Chinese day15_wolf_morocco_torres_7e4af375:
 
     # t "I... I just..."
-    t "我……我只是……"
+    t "我...我只是..."
 
 # game/script morocco wolf.rpy:4856
 translate Chinese day15_wolf_morocco_torres_b56fb5a7:
@@ -9958,13 +9958,13 @@ translate Chinese day15_wolf_morocco_torres_10442575:
 translate Chinese day15_wolf_morocco_torres_a7e6d3c5:
 
     # "The falcon sniffs."
-    "这只猎鹰吸了吸鼻子。"
+    "这只游隼吸了吸鼻子。"
 
 # game/script morocco wolf.rpy:4864
 translate Chinese day15_wolf_morocco_torres_fe26ec82:
 
     # t "You're a good sailor, you are. You are..."
-    t "你是个好水手，你是。你真是……"
+    t "你是个好水手，你是。你真是..."
 
 # game/script morocco wolf.rpy:4866
 translate Chinese day15_wolf_morocco_torres_5de19efb:
@@ -9976,7 +9976,7 @@ translate Chinese day15_wolf_morocco_torres_5de19efb:
 translate Chinese day15_wolf_morocco_torres_cb72f373:
 
     # t "I know I am!" with vpunch
-    t "我知道我是" with vpunch
+    t "我知道我也是!" with vpunch
 
 # game/script morocco wolf.rpy:4870
 translate Chinese day15_wolf_morocco_torres_62403bd2:
@@ -9988,43 +9988,43 @@ translate Chinese day15_wolf_morocco_torres_62403bd2:
 translate Chinese day15_wolf_morocco_torres_5905b05f:
 
     # t "This... ugh. This isn't about the ship. It's that..."
-    t "这个……唉。不是关于船的事。是关于……"
+    t "这个...唉。不是关于船的事。是关于..."
 
 # game/script morocco wolf.rpy:4877
 translate Chinese day15_wolf_morocco_torres_43bf86ea:
 
     # t "It's... a little embarrassing..."
-    t "是……有点尴尬……"
+    t "是...有点尴尬..."
 
 # game/script morocco wolf.rpy:4879
 translate Chinese day15_wolf_morocco_torres_9d5f66ad:
 
     # t "I am, hah... not as popular with the ladies as people think."
-    t "我，哈……并不像大家以为的那样受女士们欢迎。"
+    t "我，哈...并不像大家以为的那样受女士们欢迎。"
 
 # game/script morocco wolf.rpy:4881
 translate Chinese day15_wolf_morocco_torres_04edadf2:
 
     # "You resist the temptation of rolling your eyes into the back of your skull. Not that he'd be able to see."
-    "你忍住了把眼珠翻到后脑勺的冲动。反正他也看不见。"
+    "你忍住了把眼珠翻到后脑勺的冲动。其实他也看不见。"
 
 # game/script morocco wolf.rpy:4883
 translate Chinese day15_wolf_morocco_torres_37d9a4c0:
 
     # t "And I... I don't understand why. I bathe, I preen, I dress {i}impeccably{/i}..."
-    t "而且我……我不明白为什么。我洗澡，我梳理羽毛，我的穿得也{i}无可挑剔{/i}……"
+    t "而且我...我不明白为什么。我洗澡，我梳理羽毛，我的穿得也{i}无可挑剔{/i}..."
 
 # game/script morocco wolf.rpy:4885
 translate Chinese day15_wolf_morocco_torres_1993c6b9:
 
     # t "Don't get me wrong, I'm no {i}Don Juan{/i}. I don't prey on women. Fun for both of us or none of us, that's my motto."
-    t "别误会，我可不是什么{i}唐璜{/i}（注：西班牙民间传说中的风流人物）。我不捕猎女性。要乐就得一起乐，不然就免谈——这是我的座右铭。"
+    t "别误会，我可不是什么{i}Don Juan{/i}（注：西班牙民间传说中的风流人物）。我不猎艳女性。要乐就得一起乐，不然就免谈——这是我的座右铭。"
 
 # game/script morocco wolf.rpy:4887
 translate Chinese day15_wolf_morocco_torres_cf1d3c04:
 
     # t "Ugh, maybe that's why... I rarely end up ... But I refuse to compromise on that."
-    t "唉，也许这就是原因……我很少能……但我拒绝在这方面妥协。"
+    t "唉，也许这就是原因...我很少能...但我拒绝在这方面妥协。"
 
 # game/script morocco wolf.rpy:4889
 translate Chinese day15_wolf_morocco_torres_5d8342b5:
@@ -10036,19 +10036,19 @@ translate Chinese day15_wolf_morocco_torres_5d8342b5:
 translate Chinese day15_wolf_morocco_torres_76d14030:
 
     # t "Thanks, lad. It's just..."
-    t "谢了，伙计。只是……"
+    t "谢了，伙计。只是..."
 
 # game/script morocco wolf.rpy:4893
 translate Chinese day15_wolf_morocco_torres_f50d508e:
 
     # t "It's not that it doesn't work. It's just... Well..."
-    t "不是说不奏效。只是……嗯……"
+    t "不是说不奏效。只是...嗯..."
 
 # game/script morocco wolf.rpy:4898
 translate Chinese day15_wolf_morocco_torres_5522e951:
 
     # t "It seems to only draw in other lads."
-    t "这似乎只吸引来其他小伙子。”"
+    t "这似乎只吸引来其他小伙子。"
 
 # game/script morocco wolf.rpy:4900
 translate Chinese day15_wolf_morocco_torres_875ce35a_16:
@@ -10060,7 +10060,7 @@ translate Chinese day15_wolf_morocco_torres_875ce35a_16:
 translate Chinese day15_wolf_morocco_torres_4dceb520:
 
     # p "... And?"
-    p "……然后呢？"
+    p "...然后呢？"
 
 # game/script morocco wolf.rpy:4906
 translate Chinese day15_wolf_morocco_torres_cc77677f:
@@ -10084,7 +10084,7 @@ translate Chinese day15_wolf_morocco_torres_ff4cf09f:
 translate Chinese day15_wolf_morocco_torres_0f5798d2:
 
     # "Torres instantly relaxes. You hear him let out a soft, half-whistled 'Owww...,' his sudden movement not having helped with the pounding headache."
-    "Torres立刻放松下来。你听到他发出一声轻柔的、半带哨音的“嗷……”，他刚才哪些突然的动作显然没帮上他那抽痛的脑袋。"
+    "Torres立刻放松下来。你听到他发出一声轻柔的、半带哨音的“嗷...”，他刚才哪些突然的动作显然没帮上他那抽痛的脑袋。"
 
 # game/script morocco wolf.rpy:4914
 translate Chinese day15_wolf_morocco_torres_d0251972:
@@ -10102,13 +10102,13 @@ translate Chinese day15_wolf_morocco_torres_4be0156e:
 translate Chinese day15_wolf_morocco_torres_86c5f3c4:
 
     # t "It wasn't anything of the sort. I just..."
-    t "完全不是那种事。我只是……"
+    t "完全不是那种事。我只是..."
 
 # game/script morocco wolf.rpy:4923
 translate Chinese day15_wolf_morocco_torres_db4ba576:
 
     # t "I just... I met this man."
-    t "我只是……我遇到了一个男人。"
+    t "我只是...我遇到了一个男人。"
 
 # game/script morocco wolf.rpy:4925
 translate Chinese day15_wolf_morocco_torres_38790c3a:
@@ -10120,19 +10120,19 @@ translate Chinese day15_wolf_morocco_torres_38790c3a:
 translate Chinese day15_wolf_morocco_torres_cfe5a30f:
 
     # t "He started asking me about, hah... about how exciting life at sea was. About the Conway and what happened on our trip..."
-    t "他开始问我，哈……问海上生活有多刺激。问Conway和我们旅途中发生的事……"
+    t "他开始问我，哈...问海上生活有多刺激。问Conway号和我们旅途中发生的事..."
 
 # game/script morocco wolf.rpy:4929
 translate Chinese day15_wolf_morocco_torres_02e59ca0:
 
     # t "Asked me about the other sailors and... Was curious about Wolf. There's a mysterious guy. But I couldn't tell him much about him."
-    t "问我其他水手的事……还对Wolf很好奇。那家伙很神秘。但我对他了解不多，说不了什么。"
+    t "问我其他水手的事...还对Wolf很好奇。那家伙很神秘。但我对他了解不多，说不了什么。"
 
 # game/script morocco wolf.rpy:4931
 translate Chinese day15_wolf_morocco_torres_3e7bd5c2:
 
     # t "He was just... I could have talked to him for hours. His questions were so thought-provoking! About loneliness, pride, just... an infinite number of things."
-    t "他只是……我可以跟他聊上好几个小时。他的问题都发人深省！关于孤独、骄傲，只是……无数的事情。"
+    t "他只是...我可以跟他聊上好几个小时。他的问题都发人深省！关于孤独、骄傲，只是...无数的事情。"
 
 # game/script morocco wolf.rpy:4933
 translate Chinese day15_wolf_morocco_torres_29770433:
@@ -10144,7 +10144,7 @@ translate Chinese day15_wolf_morocco_torres_29770433:
 translate Chinese day15_wolf_morocco_torres_1470e348:
 
     # t "And then he, uh...{w} Invited me to his room."
-    t "然后他，呃……{w}邀请我去了他的房间。"
+    t "然后他，呃...{w}邀请我去了他的房间。"
 
 # game/script morocco wolf.rpy:4937
 translate Chinese day15_wolf_morocco_torres_875ce35a_17:
@@ -10156,7 +10156,7 @@ translate Chinese day15_wolf_morocco_torres_875ce35a_17:
 translate Chinese day15_wolf_morocco_torres_49cfeb79:
 
     # p "... For more chatting?"
-    p "……为了继续聊天？"
+    p "...为了继续聊天？"
 
 # game/script morocco wolf.rpy:4941
 translate Chinese day15_wolf_morocco_torres_110113e6:
@@ -10168,7 +10168,7 @@ translate Chinese day15_wolf_morocco_torres_110113e6:
 translate Chinese day15_wolf_morocco_torres_46c64ad6:
 
     # p "Well, uh... {w}Did you enjoy it?"
-    p "好吧，呃……{w}你很享受吗？"
+    p "好吧，呃...{w}你很享受吗？"
 
 # game/script morocco wolf.rpy:4948
 translate Chinese day15_wolf_morocco_torres_3ae5f7b6:
@@ -10192,19 +10192,19 @@ translate Chinese day15_wolf_morocco_torres_c54e9606:
 translate Chinese day15_wolf_morocco_torres_5341ac40:
 
     # t "Maybe? I..."
-    t "也许吧？我……"
+    t "也许吧？我..."
 
 # game/script morocco wolf.rpy:4956
 translate Chinese day15_wolf_morocco_torres_ef8cb7c4:
 
     # t "I'm not sure..."
-    t "我不确定……"
+    t "我不确定..."
 
 # game/script morocco wolf.rpy:4958
 translate Chinese day15_wolf_morocco_torres_97b31eeb:
 
     # t "I definitely didn't want him to stop, and he didn't..."
-    t "我肯定不想让他停下，而他也没有……"
+    t "我肯定不想让他停下，而他也没有..."
 
 # game/script morocco wolf.rpy:4960
 translate Chinese day15_wolf_morocco_torres_68c8fb52_1:
@@ -10228,13 +10228,13 @@ translate Chinese day15_wolf_morocco_torres_fc65c61f:
 translate Chinese day15_wolf_morocco_torres_38803ca5:
 
     # "A lighter one than most, but still. And, well... you have to reply something, by now."
-    "虽然是比大多数人都轻的一个，但终究是个负担。而且，嗯……现在你总得说点什么。"
+    "虽然他是比大多数人都轻的一个，但终究是个负担。而且，嗯...现在你总得说点什么。"
 
 # game/script morocco wolf.rpy:4971
 translate Chinese day15_wolf_morocco_torres_10b728bc:
 
     # p "{i}Huff{/i}—I try. But, really..."
-    p "{i}呼——{/i}我尽力吧。但是，说真的……"
+    p "{i}呼——{/i}我尽力吧。但是，说真的..."
 
 # game/script morocco wolf.rpy:4973
 translate Chinese day15_wolf_morocco_torres_5418ca33:
@@ -10246,13 +10246,13 @@ translate Chinese day15_wolf_morocco_torres_5418ca33:
 translate Chinese day15_wolf_morocco_torres_60c01f32:
 
     # p "If it doesn't work, then stop. If it does, just... keep going, I suppose?"
-    p "如果感觉不对，那就停下。如果感觉对了，那就……继续下去？"
+    p "如果感觉不对，那就停下。如果感觉对了，那就...继续下去？"
 
 # game/script morocco wolf.rpy:4977
 translate Chinese day15_wolf_morocco_torres_c0d521ab:
 
     # p "Only... You should feel confident. Try things because you want to, not because someone else does."
-    p "只是……你应该自信点。试着做些你自己想做，而不是别人想做的事。"
+    p "只是...你应该自信点。试着做些你自己想做，而不是别人想做的事。"
 
 # game/script morocco wolf.rpy:4979
 translate Chinese day15_wolf_morocco_torres_6bbb16e8:
@@ -10282,7 +10282,7 @@ translate Chinese day15_wolf_morocco_torres_08587e44:
 translate Chinese day15_wolf_morocco_torres_04956b2c:
 
     # "The bird snores on your cheek in response."
-    "回应你的是这只鸟在你脸颊边响起的鼾声。"
+    "回应你的是这只游隼在你脸颊边响起的鼾声。"
 
 # game/script morocco wolf.rpy:4992
 translate Chinese day15_wolf_morocco_torres_c15856a6:
@@ -10300,7 +10300,7 @@ translate Chinese day15_wolf_morocco_torres_b07b188c:
 translate Chinese day15_wolf_morocco_torres_82ef81e8:
 
     # k "Ach. Poor lad..."
-    k "唉。可怜的伙计……"
+    k "唉。可怜的伙计..."
 
 # game/script morocco wolf.rpy:5031
 translate Chinese day15_wolf_morocco_torres_4cd15bb3:
@@ -10312,7 +10312,7 @@ translate Chinese day15_wolf_morocco_torres_4cd15bb3:
 translate Chinese day15_wolf_morocco_torres_7c900a1f:
 
     # "Konrad pats the bird on the shoulder, an understanding look in his eyes. He's seen many a sailor at their best and worst moments."
-    "Konrad拍了拍鸟儿的肩膀，眼中流露出理解的神情。他见过太多水手在巅峰和低谷时的样子了。"
+    "Konrad拍了拍游隼的肩膀，眼中流露出理解的神情。他见过太多水手在巅峰和低谷时的样子了。"
 
 # game/script morocco wolf.rpy:5037
 translate Chinese day15_wolf_morocco_torres_1588f124:
@@ -10330,7 +10330,7 @@ translate Chinese day15_wolf_morocco_torres_96a7998f:
 translate Chinese day15_wolf_morocco_torres_e41f2906:
 
     # k "But I oughta give him an earful. Better I do it than Sam. Or Arthur."
-    k "“但我得好好说说他。总比让Sam或者Arthur来说强。”"
+    k "但我得好好说说他。总比让Sam或者Arthur来说强。"
 
 # game/script morocco wolf.rpy:5045
 translate Chinese day15_wolf_morocco_torres_439cc6a7:
@@ -10354,7 +10354,7 @@ translate Chinese day15_wolf_morocco_torres_9d42b60d:
 translate Chinese day15_wolf_morocco_torres_8bab3664:
 
     # t "Ugh... Yeah, I think so. Yeah."
-    t "呃……嗯，我想可以。可以的。"
+    t "呃...嗯，我想可以。可以的。"
 
 # game/script morocco wolf.rpy:5057
 translate Chinese day15_wolf_morocco_torres_700b8222:
@@ -10384,7 +10384,7 @@ translate Chinese day15_wolf_morocco_torres_60d3cacb:
 translate Chinese day15_wolf_morocco_torres_00372a69:
 
     # "You and Wolf watch them disappear into the bowels of the Conway."
-    "你和Wolf看着他们消失在Conway的船舱深处。"
+    "你和Wolf看着他们消失在Conway号的船舱深处。"
 
 # game/script morocco wolf.rpy:5077
 translate Chinese day15_wolf_morocco_torres_7b00e7f6:
@@ -10402,7 +10402,7 @@ translate Chinese day15_wolf_morocco_torres_0d60d2de:
 translate Chinese day15_wolf_morocco_torres_d0fd52b9:
 
     # "He's nice. Perhaps a bit too pompous. But you realize you only think that because of his clothing—you haven't seen enough of him to judge."
-    "他人不错，或许就是有点太过自负。但你意识到，你会这么想，仅仅是因为他的穿着 —— 你对他了解尚浅，根本不足以评判他。"
+    "他人不错，或许就是有点太过自负。但你意识到，你会这么想，仅仅是因为他的穿着——你对他了解尚浅，根本不足以评判他。"
 
 # game/script morocco wolf.rpy:5083
 translate Chinese day15_wolf_morocco_torres_d42b1d8d:
@@ -10432,13 +10432,13 @@ translate Chinese day15_wolf_morocco_torres_d06591be:
 translate Chinese day15_wolf_morocco_torres_a6ef40ed:
 
     # "Right below the Conway, a familiar figure is waving your way."
-    "就在Conway下方，一个熟悉的身影正朝你挥手。"
+    "就在Conway号下方，一个熟悉的身影正朝你挥手。"
 
 # game/script morocco wolf.rpy:5109
 translate Chinese day15_wolf_morocco_torres_53fb5923:
 
     # "It's René. You wave back, smiling."
-    "是勒内。你也微笑着挥手回应。"
+    "是René。你也微笑着挥手回应。"
 
 # game/script morocco wolf.rpy:5113
 translate Chinese day15_wolf_morocco_torres_31cbf508:
@@ -10462,7 +10462,7 @@ translate Chinese day15_wolf_morocco_torres_3a2214ea:
 translate Chinese day15_wolf_morocco_torres_da69f28f:
 
     # rs "{i}Désolé{/i}, friends. I am afraid I cannot set foot inside your beautiful vessel."
-    rs "{i}Désolé{/i}（法语：抱歉），朋友们。恐怕我不能踏上你们这艘美丽的船。"
+    rs "{i}抱歉{/i}，朋友们。恐怕我不能踏上你们这艘美丽的船。"
 
 # game/script morocco wolf.rpy:5123
 translate Chinese day15_wolf_morocco_torres_620a1cd8:
@@ -10522,13 +10522,13 @@ translate Chinese day15_wolf_morocco_torres_993bef03:
 translate Chinese day15_wolf_morocco_torres_f744289d:
 
     # "Wolf's face is complete stone. Nobody would be able to read any emotion in it."
-    "Wolf'的脸完全像石头一样。没人能从上面读出任何情绪。"
+    "Wolf的脸完全像石头一样。没人能从上面读出任何情绪。"
 
 # game/script morocco wolf.rpy:5153
 translate Chinese day15_wolf_morocco_torres_22d3d0c2:
 
     # "But... you can see something in his eyes now. It took time, it took danger, but you're starting to read him."
-    "但是……你现在能从他的眼睛里看到一些东西了。这需要时间，需要经历危险，但你开始能读懂他了。"
+    "但是...你现在能从他的眼睛里看到一些东西了。这需要时间，需要经历危险，但你开始能读懂他了。"
 
 # game/script morocco wolf.rpy:5155
 translate Chinese day15_wolf_morocco_torres_f5149b5d:
@@ -10552,13 +10552,13 @@ translate Chinese day15_wolf_morocco_torres_4a33e718:
 translate Chinese day15_wolf_morocco_torres_9b7520d6:
 
     # p "Uh, well..."
-    p "呃，这个……"
+    p "呃，这个..."
 
 # game/script morocco wolf.rpy:5166
 translate Chinese day15_wolf_morocco_torres_ec9e2915:
 
     # p "I'm sorry, René. I have to say... I'm not familiar with that term. I've never heard of it before."
-    p "抱歉，René。我得说……我不熟悉那个词。我以前从没听说过。"
+    p "抱歉，René。我得说...我不熟悉那个词。我以前从没听说过。"
 
 # game/script morocco wolf.rpy:5170
 translate Chinese day15_wolf_morocco_torres_0fde4a5c:
@@ -10582,7 +10582,7 @@ translate Chinese day15_wolf_morocco_torres_d131a909:
 translate Chinese day15_wolf_morocco_torres_9ef92593:
 
     # "He stares daggers at René, but doesn't stop until he's walked over the gangway and solidly on board the Conway, gazing at the snake from above."
-    "他用锐利的目光瞪着René，但没有停下脚步，直到他走过跳板，稳稳地登上Conway，从高处俯视着这只蛇。"
+    "他用锐利的目光瞪着René，但没有停下脚步，直到他走过跳板，稳稳地登上Conway号，从高处俯视着这只蛇。"
 
 # game/script morocco wolf.rpy:5185
 translate Chinese day15_wolf_morocco_torres_16ec59f9:
@@ -10606,7 +10606,7 @@ translate Chinese day15_wolf_morocco_torres_25cd3536:
 translate Chinese day15_wolf_morocco_torres_e8afa30e:
 
     # rs "A calling, that term I shall accept. Certainly not a sport. And most certainly not a game."
-    rs "天职，我更能接受这个称呼。这当然不是消遣。更绝对不是游戏。"
+    rs "天职，我更能接受这个称呼。这当然不是消遣。更绝对不是狩猎。"
 
 # game/script morocco wolf.rpy:5195
 translate Chinese day15_wolf_morocco_torres_719baa88:
@@ -10690,13 +10690,13 @@ translate Chinese day15_wolf_morocco_torres_7bdb00e5:
 translate Chinese day15_wolf_morocco_torres_a6a738b5:
 
     # a "Preuves dont, selon ces documents, et malgré toutes les pressions diplomatiques auxquelles vous pourriez faire appel..."
-    a "而根据这些文件，尽管您可能动用一切外交施压手段……（法语）"
+    a "而根据这些文件，尽管您可能动用一切外交施压手段...（法语）"
 
 # game/script morocco wolf.rpy:5229
 translate Chinese day15_wolf_morocco_torres_0df70b63:
 
     # a "... vous ne disposez toujours pas."
-    a "……您手中依然没有这样的证据。（法语）"
+    a "...您手中依然没有这样的证据。（法语）"
 
 # game/script morocco wolf.rpy:5233
 translate Chinese day15_wolf_morocco_torres_3c8017e3:
@@ -10714,7 +10714,7 @@ translate Chinese day15_wolf_morocco_torres_c52761e7:
 translate Chinese day15_wolf_morocco_torres_1bac691e:
 
     # rs "Lady Luck does indeed favor the daring..."
-    rs "幸运女神确实眷顾勇者……"
+    rs "幸运女神确实眷顾勇者..."
 
 # game/script morocco wolf.rpy:5241
 translate Chinese day15_wolf_morocco_torres_835311df:
@@ -10744,13 +10744,13 @@ translate Chinese day15_wolf_morocco_torres_791b91a6:
 translate Chinese day15_wolf_morocco_torres_d25f94b9:
 
     # rs "The seas may be calm in this slice of the world, but Europe is abuzz with {i}frénésie{/i}. And nowhere is that more evident than in my beloved motherland."
-    rs "世界的这一隅或许风平浪静，但欧洲却充满了 {i}frénésie{/i}（法语：狂热）。而这一点，在我深爱的祖国体现得最为明显。"
+    rs "世界的这一隅或许风平浪静，但欧洲却充满了 {i}狂热{/i}。而这一点，在我深爱的祖国体现得最为明显。"
 
 # game/script morocco wolf.rpy:5253
 translate Chinese day15_wolf_morocco_torres_2f6b2672:
 
     # rs "I will return tomorrow morning with proper, ah... Support for my petition. And a helping hand or two."
-    rs "明天早上我会回来，带着合适的，呃……支持我请求的材料。以及一两个帮手。"
+    rs "明天早上我会回来，带着合适的，呃...支持我请求的材料。以及一两个帮手。"
 
 # game/script morocco wolf.rpy:5257
 translate Chinese day15_wolf_morocco_torres_0d1caa32:
@@ -10780,7 +10780,7 @@ translate Chinese day15_wolf_morocco_torres_e4fc56e1:
 translate Chinese day15_wolf_morocco_torres_3ccacfd9:
 
     # rs "Ah... One last thing."
-    rs "啊……还有最后一件事。"
+    rs "啊...还有最后一件事。"
 
 # game/script morocco wolf.rpy:5269
 translate Chinese day15_wolf_morocco_torres_26637921:
@@ -10792,31 +10792,31 @@ translate Chinese day15_wolf_morocco_torres_26637921:
 translate Chinese day15_wolf_morocco_torres_9c470b8d:
 
     # "Your hackles raise. Your pupils narrow. {i}What is he...{/i}"
-    "你寒毛直竖。瞳孔收缩。{i}他想干什么……{/i}"
+    "你寒毛直竖。瞳孔收缩。{i}他想干什么...{/i}"
 
 # game/script morocco wolf.rpy:5275
 translate Chinese day15_wolf_morocco_torres_f864870a:
 
     # rs "[name]... {w}Thank you."
-    rs "[name]…… {w}谢谢你。"
+    rs "[name]...{w}谢谢你。"
 
 # game/script morocco wolf.rpy:5277
 translate Chinese day15_wolf_morocco_torres_f0156955:
 
     # "{i}No...{/i}"
-    "{i}不……{/i}"
+    "{i}不...{/i}"
 
 # game/script morocco wolf.rpy:5279
 translate Chinese day15_wolf_morocco_torres_b7a1770e:
 
     # rs "The French government is grateful for your help in identifying the {i}terroriste{/i}. However this may end."
-    rs "法国政府感谢你帮助指认了那个 {i}terroriste{/i}（法语：恐怖分子）。无论此事结局如何。"
+    rs "法兰西政府感谢你帮助指认了那个 {i}恐怖分子{/i}。无论此事结局如何。"
 
 # game/script morocco wolf.rpy:5283
 translate Chinese day15_wolf_morocco_torres_72c973e9:
 
     # rs "It was an incredibly brave thing, secretly joining the crew. No matter what happens, I want you to know... {w}I'm proud of you."
-    rs "秘密加入船员队伍，是件极其勇敢的事。无论发生什么，我希望你知道……{w}我为你感到骄傲。"
+    rs "秘密加入船员队伍，是件极其勇敢的事。无论发生什么，我希望你知道...{w}我为你感到骄傲。"
 
 # game/script morocco wolf.rpy:5285
 translate Chinese day15_wolf_morocco_torres_f0156955_1:
@@ -10834,7 +10834,7 @@ translate Chinese day15_wolf_morocco_torres_59d52cbf:
 translate Chinese day15_wolf_morocco_torres_26a91699:
 
     # "Before you can even think of anything to say, he turns his back on the Conway."
-    "你还没来得及想好说什么，他就转身背对着Conway。"
+    "你还没来得及想好说什么，他就转身背对着Conway号。"
 
 # game/script morocco wolf.rpy:5291
 translate Chinese day15_wolf_morocco_torres_557b59ff:
@@ -10942,7 +10942,7 @@ translate Chinese morocco_wolf_ending_f86b79c3:
 translate Chinese morocco_wolf_ending_fd3eb58b:
 
     # "He quietly follows Arthur into the bowels of the Conway. You stand there, frozen, trying to think of what to say. {w}Nothing comes to mind."
-    "他默默地跟着Arthur走进了Conway的船舱深处。你站在那里，僵住了，试图思考该说什么。{w}但大脑一片空白。"
+    "他默默地跟着Arthur走进了Conway号的船舱深处。你站在那里，僵住了，试图思考该说什么。{w}但大脑一片空白。"
 
 # game/script morocco wolf.rpy:5362
 translate Chinese morocco_wolf_ending_6b52ca7d:
@@ -11074,7 +11074,7 @@ translate Chinese morocco_wolf_ending_ddaddeaa:
 translate Chinese morocco_wolf_ending_e219ca3f:
 
     # a "... You. Wait outside."
-    a "……你。到外面等着。"
+    a "...你。到外面等着。"
 
 # game/script morocco wolf.rpy:5435
 translate Chinese morocco_wolf_ending_318f02d7:
@@ -11110,7 +11110,7 @@ translate Chinese morocco_wolf_ending_8534ca42:
 translate Chinese morocco_wolf_ending_a5cb5de7:
 
     # "Except..."
-    "除非……"
+    "除非..."
 
 # game/script morocco wolf.rpy:5453
 translate Chinese morocco_wolf_ending_c37b41f7:
@@ -11122,13 +11122,13 @@ translate Chinese morocco_wolf_ending_c37b41f7:
 translate Chinese morocco_wolf_ending_c40bd7ab:
 
     # "It's impossible to tell what they're saying—you can barely tell what emotions are being conveyed. It's worse than fragmentary, it's crumbs of meaning."
-    "根本听不清他们在说什么——你甚至几乎无法辨别其中传达的情绪。这比支离破碎更糟，简直是意义的碎屑。"
+    "根本听不清他们在说什么——你甚至几乎无法辨别其中传达的情绪。这比支离破碎更糟，只是零星细碎的语意碎片。"
 
 # game/script morocco wolf.rpy:5457
 translate Chinese morocco_wolf_ending_1c5ac311:
 
     # "But... Maybe putting your ear to the door would allow you to get an idea."
-    "可是……或许把耳朵贴到门上能听出点眉目。"
+    "可是...或许把耳朵贴到门上能听出点眉目。"
 
 # game/script morocco wolf.rpy:5459
 translate Chinese morocco_wolf_ending_843ad5b1:
@@ -11152,13 +11152,13 @@ translate Chinese morocco_wolf_ending_9298f78f:
 translate Chinese morocco_wolf_ending_3cf5b881:
 
     # a "{alpha=0.4}... which has been entrusted to me.{/alpha}"
-    a "{alpha=0.4}……已托付于我。{/alpha}"
+    a "{alpha=0.4}...已托付于我。{/alpha}"
 
 # game/script morocco wolf.rpy:5471
 translate Chinese morocco_wolf_ending_b22d8b44:
 
     # a "{alpha=0.4}Now... Dedicating your life to the Sea, in search of meaning or redemption, is amongst the noblest pursuits a man can embark on.{/alpha}"
-    a "{alpha=0.4}现在……将生命奉献给大海，追寻意义或救赎，是一个人所能从事的最高尚的追求之一。{/alpha}"
+    a "{alpha=0.4}现在...将生命奉献给大海，追寻意义或救赎，是一个人所能从事的最高尚的追求之一。{/alpha}"
 
 # game/script morocco wolf.rpy:5473
 translate Chinese morocco_wolf_ending_8786626a:
@@ -11182,19 +11182,19 @@ translate Chinese morocco_wolf_ending_de96bf80:
 translate Chinese morocco_wolf_ending_1c7e8355:
 
     # a "{alpha=0.4}So far, Mr. Hvidt, nothing in your tenure has suggested even the semblance of impropriety. In fact, your overzealousness has been noted—and previously addressed.{/alpha}"
-    a "Hvidt先生，迄今为止，您的履职记录中甚至未见任何不当迹象。事实上，您的过度勤勉已被留意——并曾被予以告诫。"
+    a "{alpha=0.4}Hvidt先生，迄今为止，您的履职记录中甚至未见任何不当迹象。事实上，您的过度勤勉已被留意——并曾被予以告诫。{/alpha}"
 
 # game/script morocco wolf.rpy:5481
 translate Chinese morocco_wolf_ending_9498999f:
 
     # a "{alpha=0.4}Unlike some other wanna-be sailors.{/alpha}"
-    a "“不像某些自诩水手的人。”"
+    a "{alpha=0.4}不像某些自诩水手的人。{/alpha}"
 
 # game/script morocco wolf.rpy:5483
 translate Chinese morocco_wolf_ending_0a88623e:
 
     # w "{alpha=0.4}. . .{/alpha}"
-    w "{alpha=0.4}……{/alpha}"
+    w "{alpha=0.4}...{/alpha}"
 
 # game/script morocco wolf.rpy:5485
 translate Chinese morocco_wolf_ending_71c8b60e:
@@ -11206,7 +11206,7 @@ translate Chinese morocco_wolf_ending_71c8b60e:
 translate Chinese morocco_wolf_ending_0a55f6d2:
 
     # a "{alpha=0.4}I see before me a man who fears no hardship nor hard work. I see a long, bright future ahead of you in sailing, be it on the Conway or wherever the seafaring life might take you.{/alpha}"
-    a "{alpha=0.4}在我面前，我看到的是一个不畏艰辛、不惧劳苦的人。我看到你面前有一条漫长而光明的航海未来，无论是在Conway上，还是航海生活可能带你去的任何地方。{/alpha}"
+    a "{alpha=0.4}在我面前，我看到的是一个不畏艰辛、不惧劳苦的人。我看到你面前有一条漫长而光明的航海未来，无论是在Conway号上，还是航海生活可能带你去的任何地方。{/alpha}"
 
 # game/script morocco wolf.rpy:5489
 translate Chinese morocco_wolf_ending_d8c25db0:
@@ -11248,7 +11248,7 @@ translate Chinese morocco_wolf_ending_b095a1c4:
 translate Chinese morocco_wolf_ending_c65934ef:
 
     # "And... there's something unnerving about it."
-    "而且……这回答有种令人不安的东西。"
+    "而且...这回答有种令人不安的东西。"
 
 # game/script morocco wolf.rpy:5503
 translate Chinese morocco_wolf_ending_98d24af0:
@@ -11290,7 +11290,7 @@ translate Chinese morocco_wolf_ending_2f6724de:
 translate Chinese morocco_wolf_ending_bc1ec264:
 
     # a "{alpha=0.4}I will not deny that I expected this answer, Mr. Hvidt. I did, however, still need to hear it from your own lips.{/alpha}"
-    a "{alpha=0.4}赫维特先生，我不否认我预料到了这个回答。然而，我确实仍需要听你亲口说出来。{/alpha}"
+    a "{alpha=0.4}Hvidt先生，我不否认我预料到了这个回答。然而，我确实仍需要听你亲口说出来。{/alpha}"
 
 # game/script morocco wolf.rpy:5517
 translate Chinese morocco_wolf_ending_f788bc5f:
@@ -11302,7 +11302,7 @@ translate Chinese morocco_wolf_ending_f788bc5f:
 translate Chinese morocco_wolf_ending_ecf97942:
 
     # a "{alpha=0.4}But if you are lying, you would still be denying all allegations as you're dragged off this ship by force. Which means...{/alpha}"
-    a "{alpha=0.4}但如果你在撒谎，即使被强行拖下这艘船，你依然会否认所有指控。这意味着……{/alpha}"
+    a "{alpha=0.4}但如果你在撒谎，即使被强行拖下这艘船，你依然会否认所有指控。这意味着...{/alpha}"
 
 # game/script morocco wolf.rpy:5521
 translate Chinese morocco_wolf_ending_f9916b7e:
@@ -11344,7 +11344,7 @@ translate Chinese morocco_wolf_ending_500c4776:
 translate Chinese morocco_wolf_ending_f1194b75:
 
     # a "...Runt."
-    a "……小不点。"
+    a "...小不点。"
 
 # game/script morocco wolf.rpy:5552
 translate Chinese morocco_wolf_ending_09f8a45d:
@@ -11362,7 +11362,7 @@ translate Chinese morocco_wolf_ending_06dde493:
 translate Chinese morocco_wolf_ending_9a58adc6:
 
     # a "No."
-    a "没有。"
+    a "没让你说话就闭嘴。"
 
 # game/script morocco wolf.rpy:5558
 translate Chinese morocco_wolf_ending_726d044c:
@@ -11428,7 +11428,7 @@ translate Chinese morocco_wolf_ending_31232e44:
 translate Chinese morocco_wolf_ending_c7c85ecf:
 
     # s "Is he under... punitive measures?"
-    s "他这是……在受罚吗？"
+    s "他这是...在受罚吗？"
 
 # game/script morocco wolf.rpy:5594
 translate Chinese morocco_wolf_ending_9a58adc6_1:
@@ -11500,7 +11500,7 @@ translate Chinese morocco_wolf_ending_8a76a3c3:
 translate Chinese morocco_wolf_ending_1b85320f:
 
     # a "I am choosing to extend part of mine to you. In turn, I trust you will not attempt to leave the Conway until matters are settled."
-    a "我选择将我的一部分信任给予你。相应地，我相信你在事情解决之前，不会试图离开Conway。"
+    a "我选择将我的一部分信任给予你。相应地，我相信你在事情解决之前，不会试图离开Conway号。"
 
 # game/script morocco wolf.rpy:5635
 translate Chinese morocco_wolf_ending_8337703c:
@@ -11512,7 +11512,7 @@ translate Chinese morocco_wolf_ending_8337703c:
 translate Chinese morocco_wolf_ending_326f6d8d:
 
     # w "I... {w}Thank you, sir."
-    w "我……{w}谢谢您，长官。"
+    w "我...{w}谢谢您，长官。"
 
 # game/script morocco wolf.rpy:5639
 translate Chinese morocco_wolf_ending_736d9016:
@@ -11548,7 +11548,7 @@ translate Chinese morocco_wolf_ending_5f40f95c:
 translate Chinese morocco_wolf_ending_86135985:
 
     # "He looks...{w} tired."
-    "他看起来……{w}很疲惫。"
+    "他看起来...{w}很疲惫。"
 
 # game/script morocco wolf.rpy:5661
 translate Chinese morocco_wolf_ending_b7bc366c:
@@ -11584,13 +11584,13 @@ translate Chinese morocco_wolf_ending_3d42db83:
 translate Chinese morocco_wolf_ending_825b495a:
 
     # a "To the point that you two have grown rather... close, lately. Certainly closer than most members of the crew have to him."
-    a "以至于你们俩最近变得相当……亲密。你与他的关系肯定比大多数船员与他的关系都要近。"
+    a "以至于你们俩最近变得相当...亲密。你与他的关系肯定比大多数船员与他的关系都要近。"
 
 # game/script morocco wolf.rpy:5682
 translate Chinese morocco_wolf_ending_6d8aadfe:
 
     # a "I am fully aware that the two of you have grown rather... close, lately. {w}Or better, closer than most members of the crew who frequent Mr. Hvidt."
-    a "我完全清楚你们俩最近变得相当……亲密。{w}或者说，比大多数常与Hvidt先生来往的船员都要近。"
+    a "我完全清楚你们俩最近变得相当...亲密。{w}或者说，比大多数常与Hvidt先生来往的船员都要近。"
 
 # game/script morocco wolf.rpy:5684
 translate Chinese morocco_wolf_ending_10ad1349:
@@ -11632,13 +11632,13 @@ translate Chinese morocco_wolf_ending_9edf445d:
 translate Chinese morocco_wolf_ending_58493a36:
 
     # a "Both what I've heard from our sugeon and—difficult as it may be to get the image from my mind—the frivolous behavior between you and our passenger."
-    a "从我这边听到的外科医生的说法，还有 —— 尽管那画面在我脑海里挥之不去 —— 你和我们这位乘客之间那轻佻的举动。"
+    a "从我这边听到的外科医生的说法，还有——尽管那画面在我脑海里挥之不去——你和我们这位乘客之间那轻佻的举动。"
 
 # game/script morocco wolf.rpy:5706
 translate Chinese morocco_wolf_ending_4db259c4:
 
     # a "Both for your actions as part of the crew, and I will even forget—difficult as it may be—the frivolous behavior between you and our passenger."
-    a "就你身为船员的所作所为，我可以既往不咎；甚至那件事 —— 尽管很难释怀 —— 你和我们乘客之间轻佻的举动，我也可以不再追究。"
+    a "就你身为船员的所作所为，我可以既往不咎；甚至那件事——尽管很难释怀——你和我们乘客之间轻佻的举动，我也可以不再追究。"
 
 # game/script morocco wolf.rpy:5710
 translate Chinese morocco_wolf_ending_79da8c43:
@@ -11668,7 +11668,7 @@ translate Chinese morocco_wolf_ending_3e494c13:
 translate Chinese morocco_wolf_ending_beabb7e6:
 
     # a "Are you aware of anything that ties Mr. Hvidt to France?"
-    a "你是否知道任何将Hvidt先生与法国联系起来的事情？"
+    a "你是否知道任何将Hvidt先生与法兰西联系起来的事情？"
 
 # game/script morocco wolf.rpy:5724
 translate Chinese morocco_wolf_ending_a1d0be65:
@@ -11716,7 +11716,7 @@ translate Chinese morocco_wolf_ending_73734102:
 translate Chinese morocco_wolf_ending_5a8951f2:
 
     # "What you're pondering isn't whether he has ties to France. He does. With evidence."
-    "你琢磨的不是他是否与法国有联系。他有。而且有证据。"
+    "你琢磨的不是他是否与法兰西有联系。他有。而且有证据。"
 
 # game/script morocco wolf.rpy:5744
 translate Chinese morocco_wolf_ending_c19d3821:
@@ -11728,7 +11728,7 @@ translate Chinese morocco_wolf_ending_c19d3821:
 translate Chinese morocco_wolf_ending_9ad674fb:
 
     # "Whether you're willing to break the law for him. {w}Or whatever thing's closest to the law aboard the Conway."
-    "你是否愿意为他违法。{w}或者说，在Conway上最接近法律的东西。"
+    "你是否愿意为他违法。{w}或者说，在Conway号上最接近法律的东西。"
 
 # game/script morocco wolf.rpy:5748
 translate Chinese morocco_wolf_ending_bcf19719:
@@ -11752,7 +11752,7 @@ translate Chinese morocco_wolf_ending_d1c93ddc:
 translate Chinese morocco_wolf_ending_a9409330:
 
     # p "He... carries a French coin, sir."
-    p "他……持有一枚法国硬币，长官。"
+    p "他...持有一枚法兰西硬币，长官。"
 
 # game/script morocco wolf.rpy:5773
 translate Chinese morocco_wolf_ending_255c256e:
@@ -11776,7 +11776,7 @@ translate Chinese morocco_wolf_ending_711b4505:
 translate Chinese morocco_wolf_ending_f19e0f65:
 
     # a "Are you sure? How do you know it's a French coin specifically?"
-    a "你确定？你怎么知道它就是法国硬币？"
+    a "你确定？你怎么知道它就是法兰西硬币？"
 
 # game/script morocco wolf.rpy:5787
 translate Chinese morocco_wolf_ending_64a5a7d4:
@@ -11788,13 +11788,13 @@ translate Chinese morocco_wolf_ending_64a5a7d4:
 translate Chinese morocco_wolf_ending_d72b82c1:
 
     # p "But besides, it's hard to miss, sir. It has those French flowers on it."
-    p "但除此之外，它也很难被忽略，长官。上面有那些法国花朵图案。"
+    p "但除此之外，它也很难被忽略，长官。上面有那些法兰西花朵图案。"
 
 # game/script morocco wolf.rpy:5793
 translate Chinese morocco_wolf_ending_13871d95:
 
     # p "It's hard to miss, sir. It has those French flowers on it."
-    p "它很难被忽略，长官。上面有那些法国花朵图案。"
+    p "它很难被忽略，长官。上面有那些法兰西花朵图案。"
 
 # game/script morocco wolf.rpy:5797
 translate Chinese morocco_wolf_ending_e168fa2a:
@@ -11806,7 +11806,7 @@ translate Chinese morocco_wolf_ending_e168fa2a:
 translate Chinese morocco_wolf_ending_4d3bd088:
 
     # a "I have to say... This is a disappointment."
-    a "我不得不说……这真令人失望。"
+    a "我不得不说...这真令人失望。"
 
 # game/script morocco wolf.rpy:5803
 translate Chinese morocco_wolf_ending_c150b9d6:
@@ -11854,7 +11854,7 @@ translate Chinese morocco_wolf_ending_b8352f0c:
 translate Chinese morocco_wolf_ending_c44c0655:
 
     # p "Sir... {w}What happens now, then?"
-    p "长官……{w}那么，现在会发生什么？"
+    p "长官...{w}那么，现在会发生什么？"
 
 # game/script morocco wolf.rpy:5825
 translate Chinese morocco_wolf_ending_38840e36:
@@ -11944,7 +11944,7 @@ translate Chinese morocco_wolf_ending_466986a4:
 translate Chinese morocco_wolf_ending_f7001a72:
 
     # a "Because if someone were to... find anything of the sort, then Mr. Hvidt's position will become untenable."
-    a "因为如果有人……发现任何此类东西，那么Hvidt先生的处境将变得无法维持。"
+    a "因为如果有人...发现任何此类东西，那么Hvidt先生的处境将变得无法维持。"
 
 # game/script morocco wolf.rpy:5880
 translate Chinese morocco_wolf_ending_d52d18e8:
@@ -11962,19 +11962,19 @@ translate Chinese morocco_wolf_ending_0c444b40:
 translate Chinese morocco_wolf_ending_cbd576c7:
 
     # a "However, if there truly is no proof of Mr. Hvidt ever being in France..."
-    a "然而，如果确实没有证据表明Hvidt先生曾到过法国……"
+    a "然而，如果确实没有证据表明Hvidt先生曾到过法兰西..."
 
 # game/script morocco wolf.rpy:5888
 translate Chinese morocco_wolf_ending_29ea3341:
 
     # a "If nobody is able to find a shred of evidence connecting him to that God-forsaken country..."
-    a "如果没有人能找到一丝一毫将他与那个被上帝遗弃的国家联系起来的证据……"
+    a "如果没有人能找到一丝一毫将他与那个被上帝遗弃的国家联系起来的证据..."
 
 # game/script morocco wolf.rpy:5890
 translate Chinese morocco_wolf_ending_ab5439d2:
 
     # a "...Then we have nothing to worry about."
-    a "……那么我们就没什么好担心的了。"
+    a "...那么我们就没什么好担心的了。"
 
 # game/script morocco wolf.rpy:5894
 translate Chinese morocco_wolf_ending_ec076ea9:
@@ -11998,7 +11998,7 @@ translate Chinese morocco_wolf_ending_1e684d43:
 translate Chinese morocco_wolf_ending_8e6f2ac8:
 
     # p "I...{w} think so, sir."
-    p "我……{w}我想是的，长官。"
+    p "我...{w}我想是的，长官。"
 
 # game/script morocco wolf.rpy:5907
 translate Chinese morocco_wolf_ending_9b9af47f:
@@ -12064,7 +12064,7 @@ translate Chinese morocco_wolf_ending_fc97ad31:
 translate Chinese morocco_wolf_ending_b62403b4:
 
     # "You have... a lot to think about. Most of it unpleasant. Some of it... maybe..."
-    "你有……很多事情要考虑。大部分都不愉快。有些……也许……"
+    "你有...很多事情要考虑。大部分都不愉快。有些...也许..."
 
 # game/script morocco wolf.rpy:5946
 translate Chinese morocco_wolf_ending_ae00caaa:
@@ -12106,13 +12106,13 @@ translate Chinese morocco_wolf_ending_3666bce4:
 translate Chinese morocco_wolf_ending_51a6e07a:
 
     # p "...So."
-    p "……所以。"
+    p "...所以。"
 
 # game/script morocco wolf.rpy:5964
 translate Chinese morocco_wolf_ending_2fd5774f:
 
     # s "Arthur did not share what this is all about with me. Which I hafta say... Not a fan."
-    s "Arthur没有告诉我这到底是怎么回事。我不得不说……我不喜欢这样。"
+    s "Arthur没有告诉我这到底是怎么回事。我不得不说...我不喜欢这样。"
 
 # game/script morocco wolf.rpy:5966
 translate Chinese morocco_wolf_ending_f08154a2:
@@ -12154,7 +12154,7 @@ translate Chinese morocco_wolf_ending_7b54c21b:
 translate Chinese morocco_wolf_ending_8b423de5:
 
     # p "There's been some... issues with Wolf. Mainly bureaucratical. But it's all going to get solved."
-    p "Wolf遇到了一些……问题。主要是官僚程序上的。但一切都会解决的。"
+    p "Wolf遇到了一些...问题。主要是官僚程序上的。但一切都会解决的。"
 
 # game/script morocco wolf.rpy:5982
 translate Chinese morocco_wolf_ending_b03f519f:
@@ -12184,13 +12184,13 @@ translate Chinese morocco_wolf_ending_e9431651:
 translate Chinese morocco_wolf_ending_c5250ec4:
 
     # p "Yes..."
-    p "是啊……"
+    p "是啊..."
 
 # game/script morocco wolf.rpy:5998
 translate Chinese morocco_wolf_ending_9d05cf3c:
 
     # p "Don't we all..."
-    p "我们不都有吗……"
+    p "我们不都有吗..."
 
 # game/script morocco wolf.rpy:6000
 translate Chinese morocco_wolf_ending_8534ca42_1:
@@ -12226,7 +12226,7 @@ translate Chinese morocco_wolf_ending_7cf5d332:
 translate Chinese morocco_wolf_ending_de3bb3ce:
 
     # s "But sometimes the world's not like that, and we have to live with the cards we are dealt."
-    s "但有时世界并非如此，我们必须接受我们拿到手的牌。"
+    s "但有时世界并非如此，我们必须接受我们所得到的。"
 
 # game/script morocco wolf.rpy:6018
 translate Chinese morocco_wolf_ending_112e1c81:
@@ -12250,7 +12250,7 @@ translate Chinese morocco_wolf_ending_2d5e14be:
 translate Chinese morocco_wolf_ending_353c8f9d:
 
     # p "No, no. It's nothing..."
-    p "不，不。没什么……"
+    p "不，不。没什么..."
 
 # game/script morocco wolf.rpy:6034
 translate Chinese morocco_wolf_ending_65c5f9bf:
@@ -12292,7 +12292,7 @@ translate Chinese morocco_wolf_ending_a75c5abf:
 translate Chinese morocco_wolf_ending_7aa4cbb2:
 
     # p "...As I said, it's nothing. Don't worry..."
-    p "……就像我说的，没什么。别担心……"
+    p "...就像我说的，没什么。别担心..."
 
 # game/script morocco wolf.rpy:6068
 translate Chinese morocco_wolf_ending_4af54537:
@@ -12328,7 +12328,7 @@ translate Chinese morocco_wolf_ending_98bdb239:
 translate Chinese morocco_wolf_ending_1a3c1fa8:
 
     # t "Hey..."
-    t "嘿……"
+    t "嘿..."
 
 # game/script morocco wolf.rpy:6088
 translate Chinese morocco_wolf_ending_38ac1d02:
@@ -12346,7 +12346,7 @@ translate Chinese morocco_wolf_ending_2139aa33:
 translate Chinese morocco_wolf_ending_53dcd79f:
 
     # t "Things are, uh... fine, I suppose. Cannot complain."
-    t "事情嘛，呃……我想还好吧。没什么可抱怨的。"
+    t "事情嘛，呃...我想还好吧。没什么可抱怨的。"
 
 # game/script morocco wolf.rpy:6094
 translate Chinese morocco_wolf_ending_a4d4685e:
@@ -12358,7 +12358,7 @@ translate Chinese morocco_wolf_ending_a4d4685e:
 translate Chinese morocco_wolf_ending_0355778e:
 
     # p "Uh, this... morning?"
-    p "呃，今天……早上？"
+    p "呃，今天...早上？"
 
 # game/script morocco wolf.rpy:6098
 translate Chinese morocco_wolf_ending_4c139e6e:
@@ -12370,7 +12370,7 @@ translate Chinese morocco_wolf_ending_4c139e6e:
 translate Chinese morocco_wolf_ending_6845ce79:
 
     # "The... fun night he had with an unidentified male stranger. Right."
-    "他……和那个身份不明的男性陌生人度过的那个有趣的夜晚。对。"
+    "他...和那个身份不明的男性陌生人度过的那个有趣的夜晚。对。"
 
 # game/script morocco wolf.rpy:6102
 translate Chinese morocco_wolf_ending_fb2601e3:
@@ -12382,13 +12382,13 @@ translate Chinese morocco_wolf_ending_fb2601e3:
 translate Chinese morocco_wolf_ending_0e0d2740:
 
     # t "I wanted to apologise to you as well. That was, uh... {w}Undignified."
-    t "我也想向你道歉。那实在是，呃……{w}有失体面。"
+    t "我也想向你道歉。那实在是，呃...{w}有失体面。"
 
 # game/script morocco wolf.rpy:6108
 translate Chinese morocco_wolf_ending_a65366ca:
 
     # p "Wait... {w}You said you met Wolf?"
-    p "等等……{w}你说你见到Wolf了？"
+    p "等等...{w}你说你见到Wolf了？"
 
 # game/script morocco wolf.rpy:6112
 translate Chinese morocco_wolf_ending_2fcdbd2f:
@@ -12406,7 +12406,7 @@ translate Chinese morocco_wolf_ending_3fc7bf9f:
 translate Chinese morocco_wolf_ending_f72fff26:
 
     # p "I... Did he look like there was anything wrong?"
-    p "我……他看起来有什么不对劲吗？"
+    p "我...他看起来有什么不对劲吗？"
 
 # game/script morocco wolf.rpy:6120
 translate Chinese morocco_wolf_ending_03642b61:
@@ -12460,13 +12460,13 @@ translate Chinese morocco_wolf_ending_24ddeb75:
 translate Chinese morocco_wolf_ending_65ae66f8:
 
     # "That means... {w}the coin is unattended."
-    "这意味着……{w}那枚硬币现在无人看管。"
+    "这意味着...{w}那枚硬币现在无人看管。"
 
 # game/script morocco wolf.rpy:6140
 translate Chinese morocco_wolf_ending_e99a06e4:
 
     # t "And... uh..."
-    t "而且……呃……"
+    t "而且...呃..."
 
 # game/script morocco wolf.rpy:6142
 translate Chinese morocco_wolf_ending_95dc7ac8:
@@ -12478,19 +12478,19 @@ translate Chinese morocco_wolf_ending_95dc7ac8:
 translate Chinese morocco_wolf_ending_a33c3bd8:
 
     # t "The... things I might have confided you..."
-    t "我……可能向你倾诉过的那些事……"
+    t "我...可能向你倾诉过的那些事..."
 
 # game/script morocco wolf.rpy:6146
 translate Chinese morocco_wolf_ending_7c1802fd:
 
     # t "You know, about... Last night and, my thoughts..."
-    t "你知道，关于……昨晚，还有我的想法……"
+    t "你知道，关于...昨晚，还有我的想法..."
 
 # game/script morocco wolf.rpy:6148
 translate Chinese morocco_wolf_ending_5470baf0:
 
     # t "Did you, uh, happen to mention..."
-    t "你，呃，有没有碰巧提到……"
+    t "你，呃，有没有碰巧提到..."
 
 # game/script morocco wolf.rpy:6150
 translate Chinese morocco_wolf_ending_bd6a7c5c:
@@ -12502,7 +12502,7 @@ translate Chinese morocco_wolf_ending_bd6a7c5c:
 translate Chinese morocco_wolf_ending_7a8d78b6:
 
     # p "Ah... Don't worry, Torres. I haven't told a soul. {w}It's private matters. I'm keeping it between us."
-    p "啊……别担心，Torres。我没告诉任何人。{w}这是私事。我会保密，你知我知。"
+    p "啊...别担心，Torres。我没告诉任何人。{w}这是私事。我会保密，就我俩知道。"
 
 # game/script morocco wolf.rpy:6156
 translate Chinese morocco_wolf_ending_08363793:
@@ -12514,13 +12514,13 @@ translate Chinese morocco_wolf_ending_08363793:
 translate Chinese morocco_wolf_ending_6d2cb675:
 
     # t "Thank you, friend. Yes, it's... very private."
-    t "谢谢你，朋友。是的，这……非常私密。"
+    t "谢谢你，朋友。是的，这...非常私密。"
 
 # game/script morocco wolf.rpy:6162
 translate Chinese morocco_wolf_ending_14e7e06c:
 
     # t "I'd rather nobody else on board hears about it. I'd... very much like not having to worry about it at all."
-    t "我不想让船上其他任何人听到这件事。我……非常希望能完全不用为此担心。"
+    t "我不想让船上其他任何人听到这件事。我...非常希望能完全不用为此担心。"
 
 # game/script morocco wolf.rpy:6164
 translate Chinese morocco_wolf_ending_20a31033:
@@ -12580,19 +12580,19 @@ translate Chinese morocco_wolf_ending_3f718668:
 translate Chinese morocco_wolf_ending_8c12d7a8:
 
     # t "He wanted to see me again tonight, but... {w}Uh..."
-    t "他今晚想再见我，但是……{w}呃……"
+    t "他今晚想再见我，但是...{w}呃..."
 
 # game/script morocco wolf.rpy:6188
 translate Chinese morocco_wolf_ending_f547c588:
 
     # t "Let's..."
-    t "我们……"
+    t "我们..."
 
 # game/script morocco wolf.rpy:6190
 translate Chinese morocco_wolf_ending_1f82e110:
 
     # t "Let's just... never talk about it again, yes? That sounds like a plan. Me and you don't even know each other much."
-    t "我们就……再也别提这事了，好吗？这听起来是个好主意。我和你甚至都不太熟。"
+    t "我们就...再也别提这事了，好吗？这听起来是个好主意。我和你甚至都不太熟。"
 
 # game/script morocco wolf.rpy:6196
 translate Chinese morocco_wolf_ending_74f11bb2:
@@ -12616,7 +12616,7 @@ translate Chinese morocco_wolf_ending_6924bda3:
 translate Chinese morocco_wolf_ending_2eed8b85:
 
     # "This instinct to say something, to push him to do something... You can't pretend it's not there."
-    "这种想说点什么、想推动他做点什么的冲动……你无法假装它不存在。"
+    "这种想说点什么、想推动他做点什么的冲动...你无法假装它不存在。"
 
 # game/script morocco wolf.rpy:6204
 translate Chinese morocco_wolf_ending_5724416e:
@@ -12628,7 +12628,7 @@ translate Chinese morocco_wolf_ending_5724416e:
 translate Chinese morocco_wolf_ending_2ec726fc:
 
     # "But... he might need time. Maybe he needs to be more comfortable with those feelings before exploring them."
-    "但是……他可能需要时间。也许他需要在探索这些感情之前，先对它们感到更自在一些。"
+    "但是...他可能需要时间。也许他需要在探索这些感情之前，先对它们感到更自在一些。"
 
 # game/script morocco wolf.rpy:6208
 translate Chinese morocco_wolf_ending_339f006e:
@@ -12676,19 +12676,19 @@ translate Chinese morocco_wolf_ending_0125ecea:
 translate Chinese morocco_wolf_ending_55aecead:
 
     # t "...Yes, lad?"
-    t "……什么事，伙计？"
+    t "...什么事，伙计？"
 
 # game/script morocco wolf.rpy:6240
 translate Chinese morocco_wolf_ending_d11ec6af:
 
     # p "One guy to another... You're going to have to face it eventually."
-    p "男人对男人……你最终总得面对它的。"
+    p "男人对男人...你最终总得面对它的。"
 
 # game/script morocco wolf.rpy:6244
 translate Chinese morocco_wolf_ending_76783c18:
 
     # t "I'm... not sure I follow."
-    t "我……不太明白你的意思。"
+    t "我...不太明白你的意思。"
 
 # game/script morocco wolf.rpy:6246
 translate Chinese morocco_wolf_ending_ba390f65:
@@ -12706,7 +12706,7 @@ translate Chinese morocco_wolf_ending_65e57537:
 translate Chinese morocco_wolf_ending_4619ffb4:
 
     # p "I mean... You accepted this man's invitation. You felt good in the moment. You clearly enjoyed it a lot."
-    p "我是说……你接受了那个男人的邀请。那一刻你感觉很好。你显然非常享受。"
+    p "我是说...你接受了那个男人的邀请。那一刻你感觉很好。你显然非常享受。"
 
 # game/script morocco wolf.rpy:6254
 translate Chinese morocco_wolf_ending_9d9ece56:
@@ -12742,13 +12742,13 @@ translate Chinese morocco_wolf_ending_2026171f:
 translate Chinese morocco_wolf_ending_d7d2a1f6:
 
     # p "But, if you ever want to talk about it, well..."
-    p "但是，如果你什么时候想谈谈，嗯……"
+    p "但是，如果你什么时候想谈谈，嗯..."
 
 # game/script morocco wolf.rpy:6268
 translate Chinese morocco_wolf_ending_c919a481:
 
     # p "Let's just say... it's one of a few fields I have some experience in."
-    p "这么说吧……这是我略有经验的少数几个领域之一。"
+    p "这么说吧...这是我略有经验的少数几个领域之一。"
 
 # game/script morocco wolf.rpy:6270
 translate Chinese morocco_wolf_ending_9a655563:
@@ -12790,7 +12790,7 @@ translate Chinese morocco_wolf_ending_68c8fb52:
 translate Chinese morocco_wolf_ending_458fdcc8:
 
     # p "Hey... I've been where you are. I know how confusing it can feel."
-    p "嘿……我曾处在你的位置。我知道那感觉有多令人困惑。"
+    p "嘿...我曾处在你的位置。我知道那感觉有多令人困惑。"
 
 # game/script morocco wolf.rpy:6288
 translate Chinese morocco_wolf_ending_664bdac8:
@@ -12826,7 +12826,7 @@ translate Chinese morocco_wolf_ending_a6362013:
 translate Chinese morocco_wolf_ending_d2d88d93:
 
     # t "I don't..."
-    t "我不……"
+    t "我不..."
 
 # game/script morocco wolf.rpy:6300
 translate Chinese morocco_wolf_ending_3e5ca1ce:
@@ -12844,7 +12844,7 @@ translate Chinese morocco_wolf_ending_24509461:
 translate Chinese morocco_wolf_ending_185f9f7c:
 
     # t "I'll... think about it. {w}Yeah. I'll think about it."
-    t "我会……考虑一下的。{w}嗯。我会考虑的。"
+    t "我会...考虑一下的。{w}嗯。我会考虑的。"
 
 # game/script morocco wolf.rpy:6308
 translate Chinese morocco_wolf_ending_70fcbca1:
@@ -12868,7 +12868,7 @@ translate Chinese morocco_wolf_ending_c028c026:
 translate Chinese morocco_wolf_ending_93610c29:
 
     # "No need to add another person's plight to your own. That, and... it wouldn't be right."
-    "没必要再把别人的困境加到自己身上。而且……那样也不对。"
+    "没必要再把别人的困境加到自己身上。而且...那样也不对。"
 
 # game/script morocco wolf.rpy:6324
 translate Chinese morocco_wolf_ending_3080b344:
@@ -12892,7 +12892,7 @@ translate Chinese morocco_wolf_ending_fc1c5d5d:
 translate Chinese morocco_wolf_ending_62eacde3:
 
     # "Meanwhile, Torres is still there, still not on the steps taking him toward the hot Moroccan sun."
-    "而此刻，Torres仍站在原地，仍未踏上引他向摩洛哥灼热烈阳的台阶。"
+    "而此刻，Torres仍站在原地，仍未踏上引他向Morocco灼热烈阳的台阶。"
 
 # game/script morocco wolf.rpy:6332
 translate Chinese morocco_wolf_ending_0e070665:
@@ -12916,7 +12916,7 @@ translate Chinese morocco_wolf_ending_68c8fb52_2:
 translate Chinese morocco_wolf_ending_b7d7dd8c:
 
     # p "... Yeah?"
-    p "……嗯？"
+    p "...嗯？"
 
 # game/script morocco wolf.rpy:6343
 translate Chinese morocco_wolf_ending_68c8fb52_3:
@@ -12928,7 +12928,7 @@ translate Chinese morocco_wolf_ending_68c8fb52_3:
 translate Chinese morocco_wolf_ending_0b30f8ab:
 
     # t ". . . It's nothing."
-    t "……没什么。"
+    t "...没什么。"
 
 # game/script morocco wolf.rpy:6354
 translate Chinese morocco_wolf_ending_1a9cc341:
@@ -12946,13 +12946,13 @@ translate Chinese morocco_wolf_ending_6f94bdec:
 translate Chinese morocco_wolf_ending_750f0b4f:
 
     # "That feeling of confusion... you'd rather not even think about it. Not that there's much to think there—if there's something you're confident on, is the kind of people you enjoy spending your alone time with."
-    "那种困惑感……你甚至不愿多想。倒也没什么可想的——若说有什么让你确信的，那就是你乐意与何种人共度独处时光。"
+    "那种困惑...你甚至不愿多想。倒也没什么可想的——若说有什么让你确信的，那就是你乐意与何种人共度独处时光。"
 
 # game/script morocco wolf.rpy:6362
 translate Chinese morocco_wolf_ending_ff2f5d15:
 
     # "He might be a more experienced sailor than you are, but you have more... let's charitably call it 'people experience'.{w} Life isn't one single straight road, you think."
-    "他航海经验或许比你丰富，但你的……姑且善意地称之为“人情世故”更老到些。{w}你想，人生从来不是一条笔直的单行道。"
+    "他航海经验或许比你丰富，但你的...姑且善意地称之为“人情世故”更老到些。{w}你想，人生从来不是一条笔直的单行道。"
 
 # game/script morocco wolf.rpy:6365
 translate Chinese morocco_wolf_ending_d555d01d:
@@ -13102,7 +13102,7 @@ translate Chinese morocco_wolf_ending_41ff63c2:
 translate Chinese morocco_wolf_ending_2f12373f:
 
     # "But... still here. Still stopped by your presence. That's worth something."
-    "但他……仍然在这里。仍然因为你的出现而停下了脚步。这值得肯定。"
+    "但他...仍然在这里。仍然因为你的出现而停下了脚步。这值得肯定。"
 
 # game/script morocco wolf.rpy:6456
 translate Chinese morocco_wolf_ending_8337703c_3:
@@ -13120,7 +13120,7 @@ translate Chinese morocco_wolf_ending_b5a47bd4:
 translate Chinese morocco_wolf_ending_6fbf2f79:
 
     # w "Not... saying I don't believe you. But..."
-    w "不是……说我不相信你。但是……"
+    w "不是...说我不相信你。但是..."
 
 # game/script morocco wolf.rpy:6464
 translate Chinese morocco_wolf_ending_8effceb0:
@@ -13144,7 +13144,7 @@ translate Chinese morocco_wolf_ending_63b4257e:
 translate Chinese morocco_wolf_ending_d1ed6067:
 
     # w "I... cannot run the risk. {w}That's all."
-    w "我……不能冒这个险。{w}仅此而已。"
+    w "我...不能冒这个险。{w}仅此而已。"
 
 # game/script morocco wolf.rpy:6474
 translate Chinese morocco_wolf_ending_f6bba783:
@@ -13186,7 +13186,7 @@ translate Chinese morocco_wolf_ending_5b2de1aa:
 translate Chinese morocco_wolf_ending_32f0daa9:
 
     # "You have to go full Wolf."
-    "你必须摆出十足的“Wolf”架势。"
+    "你必须摆出十足的Wolf架势。"
 
 # game/script morocco wolf.rpy:6490
 translate Chinese morocco_wolf_ending_4c14b563:
@@ -13198,7 +13198,7 @@ translate Chinese morocco_wolf_ending_4c14b563:
 translate Chinese morocco_wolf_ending_e179a946:
 
     # p "Where's this going to take you next? Morocco? The rest of Africa? Asia? What's your plan once you're out there on land?"
-    p "接下来你要去哪里？摩洛哥？非洲其他地方？亚洲？一旦你上了岸，你有什么计划？"
+    p "接下来你要去哪里？Morocco？非洲其他地方？亚洲？一旦你上了岸，你有什么计划？"
 
 # game/script morocco wolf.rpy:6494
 translate Chinese morocco_wolf_ending_0f9d4e3a:
@@ -13222,7 +13222,7 @@ translate Chinese morocco_wolf_ending_5785a924:
 translate Chinese morocco_wolf_ending_abd3ce9f:
 
     # p "Come on! You know better than I do that life isn't a cheap novel. You have the officers of the Conway backing you up here, and you want to toss that away?! Are you out of your mind?!"
-    p "得了吧！你比我更清楚生活不是三六小说。在这里你有Conway的长官们支持你，你却想抛弃这些？！你疯了吗？！"
+    p "得了吧！你比我更清楚生活不是三流小说。在这里你有Conway号的长官们支持你，你却想抛弃这些？！你疯了吗？！"
 
 # game/script morocco wolf.rpy:6506
 translate Chinese morocco_wolf_ending_90afd617:
@@ -13306,7 +13306,7 @@ translate Chinese morocco_wolf_ending_8433ab22:
 translate Chinese morocco_wolf_ending_9c93dc8c:
 
     # "Wolf snarls once, but the sound slowly dies in his throat."
-    "Wolf 又低吼了一声，但声音慢慢在他喉咙里消失了。"
+    "Wolf又低吼了一声，但声音慢慢在他喉咙里消失了。"
 
 # game/script morocco wolf.rpy:6545
 translate Chinese morocco_wolf_ending_60fde96d:
@@ -13330,7 +13330,7 @@ translate Chinese morocco_wolf_ending_8337703c_4:
 translate Chinese morocco_wolf_ending_35b3bcb8:
 
     # w "You..."
-    w "你……"
+    w "你..."
 
 # game/script morocco wolf.rpy:6555
 translate Chinese morocco_wolf_ending_61cd794b:
@@ -13390,13 +13390,13 @@ translate Chinese morocco_wolf_ending_9b73dcce:
 translate Chinese morocco_wolf_ending_7c5b81ec:
 
     # p "You leave the {i}Conway{/i} and it's over. Nobody will be able to protect you. And they know exactly who they're looking for this time."
-    p "你离开{i}Conway{/i}号，一切都结束了。到那时没人能护着你。而且这一回，他们清清楚楚知道要找的人是谁。"
+    p "你离开{i}Conway号{/i}，一切都结束了。到那时没人能护着你。而且这一回，他们清清楚楚知道要找的人是谁。"
 
 # game/script morocco wolf.rpy:6575
 translate Chinese morocco_wolf_ending_d2411a4b:
 
     # p "Come on. We can do this.{w} I believe in you. Hell, {i}Arthur{/i} believes in you! Do you think that's happened by chance?"
-    p "来吧。我们能行的。{w}我相信你。靠，{i}Arthur{/i}都相信你！你觉得这是偶然吗？"
+    p "来吧。我们能行的。{w}我相信你。操，{i}Arthur{/i}都相信你！你觉得这是偶然吗？"
 
 # game/script morocco wolf.rpy:6577
 translate Chinese morocco_wolf_ending_8337703c_5:
@@ -13420,7 +13420,7 @@ translate Chinese morocco_wolf_ending_875ce35a_2:
 translate Chinese morocco_wolf_ending_c6c9c05d:
 
     # w "... All right."
-    w "……好吧。"
+    w "...好吧。"
 
 # game/script morocco wolf.rpy:6591
 translate Chinese morocco_wolf_ending_4feaa437:
@@ -13438,7 +13438,7 @@ translate Chinese morocco_wolf_ending_47d23814:
 translate Chinese morocco_wolf_ending_2629865f:
 
     # w "I...{w} trust you. And him. I'll stay on the {i}Conway{/i} until things're settled."
-    w "我……{w}相信你。也相信他。在事情解决之前，我会留在{i}Conway{/i}上。"
+    w "我...{w}相信你。也相信他。在事情解决之前，我会留在{i}Conway号{/i}上。"
 
 # game/script morocco wolf.rpy:6599
 translate Chinese morocco_wolf_ending_2a79d53e:
@@ -13468,7 +13468,7 @@ translate Chinese morocco_wolf_ending_bee18402:
 translate Chinese morocco_wolf_ending_d0d79e7a:
 
     # "You nod. That's one issue taken care of. By far not the biggest, but... You take your victories where you get them."
-    "你点点头。一桩麻烦算是解决了。远非最大的那桩，但……有胜绩就该抓住。"
+    "你点点头。一桩麻烦算是解决了。远非最大的那桩，但...有胜绩就该抓住。"
 
 # game/script morocco wolf.rpy:6613
 translate Chinese morocco_wolf_ending_726d93bd:
@@ -13480,7 +13480,7 @@ translate Chinese morocco_wolf_ending_726d93bd:
 translate Chinese morocco_wolf_ending_33ed7dfa:
 
     # "Wolf replies with a shrug."
-    "Wolf 耸耸肩作为回答。"
+    "Wolf耸耸肩作为回答。"
 
 # game/script morocco wolf.rpy:6621
 translate Chinese morocco_wolf_ending_b3e2831b:
@@ -13510,7 +13510,7 @@ translate Chinese morocco_wolf_ending_888f37dc:
 translate Chinese morocco_wolf_ending_fbd1829d:
 
     # w "However things may go... it all ends tomorrow. Might as well cut it shorter than intended."
-    w "不管事情如何发展……明天一切都会结束。不如让它比预期的更早结束。"
+    w "不管事情如何发展...明天一切都会结束。不如让它比预期的更早结束。"
 
 # game/script morocco wolf.rpy:6633
 translate Chinese morocco_wolf_ending_cd2cacf5:
@@ -13576,7 +13576,7 @@ translate Chinese day15_james_plan_1ae52daa:
 translate Chinese day15_james_plan_5f50623f:
 
     # "It's the only thing you can think of, at least. The last piece of evidence tying Wolf to France and... whatever he was doing there before coming aboard the Conway."
-    "至少，这是你唯一能想到的线索。这是将Wolf与法国联系起来、并牵扯到他登上Conway之前所做之事的最后一件证据。"
+    "至少，这是你唯一能想到的线索。这是将Wolf与法兰西联系起来、并牵扯到他登上Conway号之前所做之事的最后一件证据。"
 
 # game/script morocco wolf.rpy:6680
 translate Chinese day15_james_plan_204aae54:
@@ -13588,13 +13588,13 @@ translate Chinese day15_james_plan_204aae54:
 translate Chinese day15_james_plan_34aa9a98:
 
     # "Hmm. It's odd, though. {w}The way he's been moving about this situation. You don't have much experience in bounty hunting, but..."
-    "嗯，不过有点奇怪。{w}他处理这件事的方式……你虽然没什么赏金猎人的经验，但是……"
+    "嗯，不过有点奇怪。{w}他处理这件事的方式...你虽然没什么赏金猎人的经验，但是..."
 
 # game/script morocco wolf.rpy:6692
 translate Chinese day15_james_plan_dcc23a18:
 
     # j "Hey, by the way... Who's the snake?"
-    j "对了，顺便问一句……那条蛇是谁？"
+    j "对了，顺便问一句...那条蛇是谁？"
 
 # game/script morocco wolf.rpy:6694
 translate Chinese day15_james_plan_e44aee63:
@@ -13606,7 +13606,7 @@ translate Chinese day15_james_plan_e44aee63:
 translate Chinese day15_james_plan_004a653a:
 
     # p "...What?"
-    p "……什么？"
+    p "...什么？"
 
 # game/script morocco wolf.rpy:6700
 translate Chinese day15_james_plan_dfda3cb2:
@@ -13618,7 +13618,7 @@ translate Chinese day15_james_plan_dfda3cb2:
 translate Chinese day15_james_plan_2e7ee248:
 
     # p "How... {w}How do you know him?"
-    p "你怎么……{w}你怎么认识他的？"
+    p "你怎么...{w}你怎么认识他的？"
 
 # game/script morocco wolf.rpy:6704
 translate Chinese day15_james_plan_09f4c0d3:
@@ -13648,13 +13648,13 @@ translate Chinese day15_james_plan_a9dbee0b:
 translate Chinese day15_james_plan_5961ae0b:
 
     # "{i}Wait...{/i}"
-    "{i}等等……{/i}"
+    "{i}等等...{/i}"
 
 # game/script morocco wolf.rpy:6718
 translate Chinese day15_james_plan_b797e8a6:
 
     # p "Wait, he and Torres..."
-    p "等等，他和 Torres……"
+    p "等等，他和Torres"
 
 # game/script morocco wolf.rpy:6722
 translate Chinese day15_james_plan_9cf5f668:
@@ -13666,7 +13666,7 @@ translate Chinese day15_james_plan_9cf5f668:
 translate Chinese day15_james_plan_643c0b93:
 
     # j "I have to say, Torres always was so adamant about being into ladies to me, but maybe snake boy is just that good."
-    j "我得说，托雷斯以前总跟我强调他只对女人感兴趣，但也许那蛇就是有那么大魅力。"
+    j "我得说，Torres以前总跟我强调他只对女人感兴趣，但也许那蛇就是有那么大魅力。"
 
 # game/script morocco wolf.rpy:6726
 translate Chinese day15_james_plan_b6449fa7:
@@ -13720,19 +13720,19 @@ translate Chinese day15_james_plan_300701d2:
 translate Chinese day15_james_plan_f3a3a158:
 
     # "Thoughts race. What to do with this information? How? Does this mean he has an advantage on you or..."
-    "思绪飞转。这消息该怎么用？如何用？这是否意味着他比你更有优势，还是……"
+    "思绪飞转。这消息该怎么用？如何用？这是否意味着他比你更有优势，还是..."
 
 # game/script morocco wolf.rpy:6752
 translate Chinese day15_james_plan_27c77a38:
 
     # "He was already inside the {i}Conway's{/i} crew circle, much deeper than you even thought. You should have seen this coming."
-    "他早就打入了Conway船员的圈子，比你想象的还要深。你早该料到这一点的。"
+    "他早就打入了Conway号船员的圈子，比你想象的还要深。你早该料到这一点的。"
 
 # game/script morocco wolf.rpy:6754
 translate Chinese day15_james_plan_06754b51:
 
     # "But you were too focused on Wolf to think about that. Still...{w} He didn't manage to."
-    "但你当时太专注于Wolf了，没往这方面想。不过……{w}他也没能得逞。"
+    "但你当时太专注于Wolf了，没往这方面想。不过...{w}他也没能得逞。"
 
 # game/script morocco wolf.rpy:6756
 translate Chinese day15_james_plan_2b630b1d:
@@ -13744,7 +13744,7 @@ translate Chinese day15_james_plan_2b630b1d:
 translate Chinese day15_james_plan_df6085f5:
 
     # "And now... the news could spread. Of René's real purpose."
-    "而现在……这个消息可能会传开——René'的真实目的。"
+    "而现在...这个消息可能会传开——René的真实目的。"
 
 # game/script morocco wolf.rpy:6760
 translate Chinese day15_james_plan_80bbd3ce:
@@ -13774,7 +13774,7 @@ translate Chinese day15_james_plan_a3894932:
 translate Chinese day15_james_plan_ac671c7f:
 
     # p "The snake person thing. Can... Can you keep it a secret? From everyone else?"
-    p "关于那个蛇男的事。你……你能保密吗？不告诉任何人？"
+    p "关于那个蛇男的事。你...你能保密吗？不告诉任何人？"
 
 # game/script morocco wolf.rpy:6772
 translate Chinese day15_james_plan_b42a7c71:
@@ -13804,7 +13804,7 @@ translate Chinese day15_james_plan_59a7774f:
 translate Chinese day15_james_plan_fa18aa63:
 
     # p "Julian. {i}Please...{/i}"
-    p "Julian。{i}求求你……{/i}"
+    p "Julian。{i}求求你...{/i}"
 
 # game/script morocco wolf.rpy:6787
 translate Chinese day15_james_plan_2f6f7c6e:
@@ -13858,7 +13858,7 @@ translate Chinese day15_james_plan_b3398212:
 translate Chinese day15_james_plan_fe483a37:
 
     # p "... it's just that Torres isn't handling it well."
-    p "……只是Torres应付得不太好。"
+    p "...只是Torres应付得不太好。"
 
 # game/script morocco wolf.rpy:6808
 translate Chinese day15_james_plan_2021b445:
@@ -13876,19 +13876,19 @@ translate Chinese day15_james_plan_51ef4e4c:
 translate Chinese day15_james_plan_94e1a506:
 
     # p "Crying, incoherent... just horrible. Apparently he expected more than just a one-night fling. That snake guy let him down badly."
-    p "哭哭啼啼，语无伦次……简直糟透了。显然他期待的不仅仅是一夜情。那个蛇男让他伤透了心。"
+    p "哭哭啼啼，语无伦次...简直糟透了。显然他期待的不仅仅是一夜情。那个蛇男让他伤透了心。"
 
 # game/script morocco wolf.rpy:6816
 translate Chinese day15_james_plan_2eb1dd8f:
 
     # p "He... asked me not to tell anyone. He's really hurt."
-    p "他……求我不要告诉任何人。他真的受伤很深。"
+    p "他...求我不要告诉任何人。他真的受伤很深。"
 
 # game/script morocco wolf.rpy:6820
 translate Chinese day15_james_plan_28772581:
 
     # j "Oh... okay, I see."
-    j "哦……好吧，我明白了。"
+    j "哦...好吧，我明白了。"
 
 # game/script morocco wolf.rpy:6822
 translate Chinese day15_james_plan_00655eb5:
@@ -13900,7 +13900,7 @@ translate Chinese day15_james_plan_00655eb5:
 translate Chinese day15_james_plan_ccba5b40:
 
     # p "He's... faking it. I think. But he's keeping it together a lot better than when we found him."
-    p "他……在强装没事吧，我想。但比我们找到他时好多了。"
+    p "他...在强装没事吧，我想。但比我们找到他时好多了。"
 
 # game/script morocco wolf.rpy:6826
 translate Chinese day15_james_plan_1d675256:
@@ -13996,7 +13996,7 @@ translate Chinese day15_james_plan_61abf34b:
 translate Chinese day15_james_plan_454ba560:
 
     # "But those thoughts will have to wait. Right now..."
-    "但这些想法只能暂且搁置。眼下……"
+    "但这些想法只能暂且搁置。眼下..."
 
 # game/script morocco wolf.rpy:6876
 translate Chinese day15_james_plan_e952cbbd:
@@ -14008,7 +14008,7 @@ translate Chinese day15_james_plan_e952cbbd:
 translate Chinese day15_james_plan_be5b3240:
 
     # "René tried to force Arthur's hand. He tried to scare Wolf into leaving. He tried to use Torres to enter the Conway, but didn't even manage to find the ship. He failed on all counts."
-    "René试图逼Arthur就范，试图吓退Wolf，试图利用Torres混上Conway——却连船都没找着。他一败涂地。"
+    "René试图逼Arthur就范，试图吓退Wolf，试图利用Torres混上Conway号——却连船都没找着。他一败涂地。"
 
 # game/script morocco wolf.rpy:6880
 translate Chinese day15_james_plan_7b66b565:
@@ -14020,7 +14020,7 @@ translate Chinese day15_james_plan_7b66b565:
 translate Chinese day15_james_plan_b22c1fa1:
 
     # "He's bluffing. And that last lie he launched your way about sharing the bounty... That wasn't just aimed at forcing Wolf to commit a mistake."
-    "他只是在虚张声势。而他最后对你撒的那个谎，说什么平分赏金……那不仅仅是为了逼Wolf犯错。"
+    "他只是在虚张声势。而他最后对你撒的那个谎，说什么平分赏金...那不仅仅是为了逼Wolf犯错。"
 
 # game/script morocco wolf.rpy:6884
 translate Chinese day15_james_plan_4eaed8b7:
@@ -14056,7 +14056,7 @@ translate Chinese day15_james_plan_33b839be:
 translate Chinese day15_james_plan_74ee806f:
 
     # "{i}He's great at manipulating people... {w}but he's really bad at everything else.{/i}"
-    "{i}他擅长操纵人心……{w}但除此之外，他一塌糊涂。{/i}"
+    "{i}他擅长操纵人心...{w}但除此之外，他一塌糊涂。{/i}"
 
 # game/script morocco wolf.rpy:6901
 translate Chinese day15_james_plan_82bc69ef:
@@ -14164,7 +14164,7 @@ translate Chinese day15_james_plan_7f80328b:
 translate Chinese day15_james_plan_6e66c31f:
 
     # "You run into Sam, whom you exchange vague chitchat with. [He] tells you something about the baths. It goes in one ear and out the other."
-    "你撞见了Sam，和他随便寒暄了几句。[He]跟你说了些关于浴场的事，你左耳进右耳出，根本没往心里去。"
+    "你撞见了Sam，和他随便寒暄了几句。[他]跟你说了些关于浴场的事，你左耳进右耳出，根本没往心里去。"
 
 # game/script morocco wolf.rpy:6991
 translate Chinese day15_james_plan_2a20e280:
@@ -14218,7 +14218,7 @@ translate Chinese day15_james_plan_d1bdb251:
 translate Chinese day15_james_plan_8939d3c4:
 
     # sailmussel "There's only one thing I want to try every port and they better be good at takin' it in!"
-    sailmussel "我每个港口只想尝试一件事，而且他们最好擅长“接纳”！"
+    sailmussel "我每个港口只想尝试一件事，而且他们最好擅长接纳！"
 
 # game/script morocco wolf.rpy:7016
 translate Chinese day15_james_plan_428c34eb:
@@ -14452,7 +14452,7 @@ translate Chinese day15_james_plan_a96f962d:
 translate Chinese day15_james_plan_9e5c8cb5:
 
     # "The coin is shiny, unmistakably French—that hairstyle and those stylized flowers are hard to misplace, even for someone who spent most of his youth working the fields."
-    "硬币闪烁着光泽，无疑是法国样式——那种发髻与风格化的花卉纹样，纵使大半生都在田间劳作的人也不会错认。"
+    "硬币闪烁着光泽，无疑是法兰西样式——那种发髻与风格化的花卉纹样，纵使大半生都在田间劳作的人也不会错认。"
 
 # game/script morocco wolf.rpy:7132
 translate Chinese day15_james_plan_43d02efa:
@@ -14470,19 +14470,19 @@ translate Chinese day15_james_plan_07626192:
 translate Chinese day15_james_plan_bc3f0842:
 
     # "Then again... A medallion sporting a few {i}Fleurs de Lis{/i}? Meaning what? {w}That's a somewhat common symbol, so much so even you recognise it. Not exactly secret society material."
-    "可话说回来……一枚饰有几朵{i}鸢尾花{/i}的徽章？这意味着什么？{w}这图案相当常见，连你都认得，实在不像秘密组织的凭证。"
+    "可话说回来...一枚饰有几朵{i}鸢尾花{/i}的徽章？这意味着什么？{w}这图案相当常见，连你都认得，实在不像秘密组织的凭证。"
 
 # game/script morocco wolf.rpy:7138
 translate Chinese day15_james_plan_cef7b46c:
 
     # "Maybe you're overthinking it. Unless... {w}You flip the coin around. Unless the symbolic part is the lone head of a king?"
-    "或许你想多了。除非……{w}你将硬币翻转过来。除非关键在那孤零零的国王头像上？"
+    "或许你想多了。除非...{w}你将硬币翻转过来。除非关键在那孤零零的国王头像上？"
 
 # game/script morocco wolf.rpy:7140
 translate Chinese day15_james_plan_b33f5e85:
 
     # "{i}Wolf... What were you doing in France?{/i}"
-    "{i}Wolf...你在法国干了什么？{/i}"
+    "{i}Wolf...你在法兰西干了什么？{/i}"
 
 # game/script morocco wolf.rpy:7142
 translate Chinese day15_james_plan_a965a845:
@@ -14650,7 +14650,7 @@ translate Chinese day15_james_plan_b2540efa:
 translate Chinese day15_james_plan_c5b70c46:
 
     # "Sneaking off the Conway isn't as hard as you feared."
-    "溜下Conway没有你担心的那么难。"
+    "溜下Conway号没有你担心的那么难。"
 
 # game/script morocco wolf.rpy:7232
 translate Chinese day15_james_plan_e05bf123:
@@ -14680,7 +14680,7 @@ translate Chinese day15_james_plan_e15abbc0:
 translate Chinese day15_james_plan_5c75e2a2:
 
     # "It takes a few more minutes of questions and gesticulating at the person behind the counter before he points you towards a door that, according to what few words you could somewhat figure out, belongs to a snake person from France."
-    "又花了几分钟询问和向柜台后的人比划，他才指向一扇门——根据你勉强听懂的只言片语，那属于一条来自法国的蛇。"
+    "又花了几分钟询问和向柜台后的人比划，他才指向一扇门——根据你勉强听懂的只言片语，那属于一条来自法兰西的蛇。"
 
 # game/script morocco wolf.rpy:7250
 translate Chinese day15_james_plan_74b47a32:
@@ -14692,7 +14692,7 @@ translate Chinese day15_james_plan_74b47a32:
 translate Chinese day15_james_plan_209cfbf3:
 
     # rs "{i}Oui?{/i}"
-    rs "{i}Oui?{/i}（法语：谁？）"
+    rs "{i}谁？{/i}"
 
 # game/script morocco wolf.rpy:7254
 translate Chinese day15_james_plan_1a40c67e:
@@ -14704,7 +14704,7 @@ translate Chinese day15_james_plan_1a40c67e:
 translate Chinese day15_james_plan_ec3836be:
 
     # p "It's... It's me. The sailor from the {i}Conway{/i}."
-    p "是...是我。{i}Conway{/i}上的那个水手。"
+    p "是...是我。{i}Conway号{/i}上的那个水手。"
 
 # game/script morocco wolf.rpy:7258
 translate Chinese day15_james_plan_6f69ee7a:
@@ -14740,7 +14740,7 @@ translate Chinese day15_james_plan_5fcf216e:
 translate Chinese day15_james_plan_ddd16cc2:
 
     # "René gestures to one of the chairs. You sit down, eyes trained on the snake as he sits opposite of you."
-    "勒内示意其中一把椅子。你坐下，目光紧盯着在你对面坐下的毒蛇。"
+    "René示意其中一把椅子。你坐下，目光紧盯着在你对面坐下的毒蛇。"
 
 # game/script morocco wolf.rpy:7283
 translate Chinese day15_james_plan_d0f0983f:
@@ -14764,7 +14764,7 @@ translate Chinese day15_james_plan_96489040:
 translate Chinese day15_james_plan_41083cc9:
 
     # rs "That poor wolf... Tsk, tsk. Betraying him like that. {w}Then again, in the eyes of justice and morality, it's his fault for trying to escape the law. Really, I do believe you're doing him a favour."
-    rs "那只可怜的狼……啧啧。那样背叛他。{w}不过话说回来，在正义与道德的眼中，试图逃避法律是他的错。真的，我确实相信你是在帮他一个忙。"
+    rs "那只可怜的狼...啧啧。那样背叛他。{w}不过话说回来，在正义与道德的眼中，试图逃避法律是他的错。真的，我确实相信你是在帮他一个忙。"
 
 # game/script morocco wolf.rpy:7293
 translate Chinese day15_james_plan_46ea28aa:
@@ -14800,7 +14800,7 @@ translate Chinese day15_james_plan_b7a2d788:
 translate Chinese day15_james_plan_567ee15c:
 
     # p "I don't... want to think about this any longer than I need to."
-    p "我……不想再为这件事多费心思了。"
+    p "我...不想再为这件事多费心思了。"
 
 # game/script morocco wolf.rpy:7309
 translate Chinese day15_james_plan_ae775fbc:
@@ -14812,7 +14812,7 @@ translate Chinese day15_james_plan_ae775fbc:
 translate Chinese day15_james_plan_4921b234:
 
     # p "Yeah... {w}So... what's the sum?"
-    p "是啊……{w}那么……金额是多少？"
+    p "是啊...{w}那么...金额是多少？"
 
 # game/script morocco wolf.rpy:7313
 translate Chinese day15_james_plan_d67aecd6:
@@ -14830,7 +14830,7 @@ translate Chinese day15_james_plan_adf97653:
 translate Chinese day15_james_plan_df6e8cf8:
 
     # rs "All I need you to do is confirm he's from, or has lived in, France. That and his description will allow me to do the rest. Your reward will come after."
-    rs "我需要你做的，只是确认他来自法国，或在法国生活过。再加上他的外貌描述，剩下的就交给我。你的报酬之后会给你。"
+    rs "我需要你做的，只是确认他来自法兰西，或在法兰西生活过。再加上他的外貌描述，剩下的就交给我。你的报酬之后会给你。"
 
 # game/script morocco wolf.rpy:7321
 translate Chinese day15_james_plan_1b70a54f:
@@ -14860,7 +14860,7 @@ translate Chinese day15_james_plan_a6e81800:
 translate Chinese day15_james_plan_f4befc13:
 
     # rs "I am, however, in the habit of... taking advantage of opportunities when they come by and present themself."
-    rs "然而，我确实有……抓住机会的习惯，当机会来临时。"
+    rs "然而，我确实有...抓住机会的习惯，当机会来临时。"
 
 # game/script morocco wolf.rpy:7333
 translate Chinese day15_james_plan_6991d28d:
@@ -14944,7 +14944,7 @@ translate Chinese day15_james_plan_199c9766:
 translate Chinese day15_james_plan_d5e524bc:
 
     # "He shifts provocatively in his chair, crossing his legs. Something about Wolf that... even he doesn't know?"
-    "他在椅子上挑衅地动了动，翘起腿。关于Wolf的某些事……连他自己都不知道？"
+    "他在椅子上挑衅地动了动，翘起腿。关于Wolf的某些事...连他自己都不知道？"
 
 # game/script morocco wolf.rpy:7367
 translate Chinese day15_james_plan_e2ec6c72:
@@ -14956,7 +14956,7 @@ translate Chinese day15_james_plan_e2ec6c72:
 translate Chinese day15_james_plan_22bf3b78:
 
     # "But at the same time, maybe Wolf would want to know about... whatever it is. It doesn't feel like he's lying. He does know something Wolf doesn't."
-    "但同时，也许Wolf会想知道……不管那是什么事。感觉他不像在撒谎。他确实知道一些Wolf不知道的事。"
+    "但同时，也许Wolf会想知道...不管那是什么事。感觉他不像在撒谎。他确实知道一些Wolf不知道的事。"
 
 # game/script morocco wolf.rpy:7371
 translate Chinese day15_james_plan_11bc9157:
@@ -14974,7 +14974,7 @@ translate Chinese day15_james_plan_cde92cc7:
 translate Chinese day15_james_plan_11cdd7f6:
 
     # rs "Hmm... {w}Would some wine help sweeten the deal?"
-    rs "嗯……{w}来点酒能让这笔交易更显诱人吗？"
+    rs "嗯...{w}来点酒能让这笔交易更显诱人吗？"
 
 # game/script morocco wolf.rpy:7392
 translate Chinese day15_james_plan_d1f8745a:
@@ -14986,7 +14986,7 @@ translate Chinese day15_james_plan_d1f8745a:
 translate Chinese day15_james_plan_7a81b9c8:
 
     # p "No. I just..."
-    p "不。我只是……"
+    p "不。我只是..."
 
 # game/script morocco wolf.rpy:7396
 translate Chinese day15_james_plan_5799c4cd:
@@ -14998,7 +14998,7 @@ translate Chinese day15_james_plan_5799c4cd:
 translate Chinese day15_james_plan_1790a9c6:
 
     # p "I just want my money. That's why I came here... I don't want to be part of anything else."
-    p "我只想要我的钱。这就是我来这里的原因……我不想掺和任何其他事情。"
+    p "我只想要我的钱。这就是我来这里的原因...我不想掺和任何其他事情。"
 
 # game/script morocco wolf.rpy:7400
 translate Chinese day15_james_plan_96f7d1a2:
@@ -15022,7 +15022,7 @@ translate Chinese day15_james_plan_844a837a:
 translate Chinese day15_james_plan_6c204eb8:
 
     # rs "All this drama, all the excitement and betrayal and potential for monetary gain... You will miss it once you're old, and frail, and gazing at the horizon with {i}nostalgie{/i}."
-    rs "所有这些戏剧性，所有的兴奋、背叛和潜在的金钱收益……等你老了，虚弱了，用{i}怀旧之情{/i}凝视地平线时，你会怀念这一切的。"
+    rs "所有这些戏剧性，所有的兴奋、背叛和潜在的金钱收益...等你老了，虚弱了，用{i}怀旧之情{/i}凝视地平线时，你会怀念这一切的。"
 
 # game/script morocco wolf.rpy:7414
 translate Chinese day15_james_plan_77bf63b3:
@@ -15064,13 +15064,13 @@ translate Chinese day15_james_plan_ef83d33d:
 translate Chinese day15_james_plan_c8cc7fd9:
 
     # rs "Tomorrow, before dawn. Confirm that you know for certain that your friend, the wolf, spent time in France. That's all you have to do."
-    rs "明日，破晓前。只需确认你清楚知道：你的朋友，那只狼，曾在法国待过。你只需做到这点。"
+    rs "明日，破晓前。只需确认你清楚知道：你的朋友，那只狼，曾在法兰西待过。你只需做到这点。"
 
 # game/script morocco wolf.rpy:7432
 translate Chinese day15_james_plan_ba679c73:
 
     # rs "{i}Allons-y{/i}, then! Off you go! Chop chop!"
-    rs "{i}Allons-y{/i}！（法语：走吧）快走吧！快点快点！"
+    rs "{i}走吧{/i}！快走吧！快点快点！"
 
 # game/script morocco wolf.rpy:7441
 translate Chinese day15_james_plan_58136507:
@@ -15088,13 +15088,13 @@ translate Chinese day15_james_plan_6142c19d:
 translate Chinese day15_james_plan_f1f269b5:
 
     # "All right. That's done. Now for..."
-    "好了。完成了。现在该……"
+    "好了。完成了。现在该..."
 
 # game/script morocco wolf.rpy:7453
 translate Chinese day15_james_plan_50dbf593:
 
     # "... getting back on board, getting some sleep in, and keeping your fingers crossed the whole time."
-    "……回到船上，睡一会儿，并一直祈祷好运。"
+    "...回到船上，睡一会儿，并一直祈祷好运。"
 
 # game/script morocco wolf.rpy:7470
 translate Chinese day16_afterplan_b873939c:
